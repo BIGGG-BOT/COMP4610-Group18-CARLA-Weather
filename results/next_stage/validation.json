@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "trials": 28,
+  "issues": [],
+  "checks": [
+    "summary frame counts",
+    "RGB frame synchronization",
+    "continuous frames",
+    "runner hash",
+    "weather readback",
+    "diagnosis existence"
+  ],
+  "limits": "Does not verify naturalistic scenario quality or causal diagnosis accuracy."
+}

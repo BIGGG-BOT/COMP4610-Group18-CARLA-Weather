@@ -1,0 +1,55 @@
+{
+  "analysis_version": "triage_rules_v2",
+  "result": "single_suspect",
+  "suspected_modules": [
+    "control_execution"
+  ],
+  "all_candidate_modules": [
+    "control_execution",
+    "hazard_decision",
+    "perception"
+  ],
+  "findings": [
+    {
+      "module": "perception",
+      "rule": "detection_gap_candidate",
+      "reason": "Vehicle/pedestrian detections disappeared; visibility/occlusion must be checked before calling this a miss.",
+      "frame": 51227,
+      "sim_s": 0.9500000000000001,
+      "speed_m_s": 2.7372421035455994,
+      "brake": 0.0
+    },
+    {
+      "module": "control_execution",
+      "rule": "command_not_applied",
+      "reason": "Requested braking differs from applied command; inspect control interface.",
+      "frame": 51250,
+      "sim_s": 2.1,
+      "speed_m_s": 3.987960490653397,
+      "brake": 0.0
+    },
+    {
+      "module": "control_execution",
+      "rule": "hazard_without_brake",
+      "reason": "Hazard true without brake command.",
+      "frame": 51250,
+      "sim_s": 2.1,
+      "speed_m_s": 3.987960490653397,
+      "brake": 0.0
+    },
+    {
+      "module": "hazard_decision",
+      "rule": "early_release_candidate",
+      "reason": "Brake/hazard released while moving; verify target clearance from video.",
+      "frame": 51251,
+      "sim_s": 2.15,
+      "speed_m_s": 3.9709703439411754,
+      "brake": 0.0
+    }
+  ],
+  "collision_observed": false,
+  "scope": "Rule-based triage only; candidates are not confirmed root causes. No visibility ground truth or intervention proof.",
+  "next_step": "Replay the same config; replace or repair one candidate module at a time. Preserve unresolved cases.",
+  "analysis_wall_s": 0.006941999890841544,
+  "analyzer_sha256": "9543a0a549fe0d9470ce7b9915aadca04657007ddb283ef34b8140d2f7cab1ad"
+}

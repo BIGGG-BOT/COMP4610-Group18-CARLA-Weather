@@ -1,0 +1,9 @@
+{
+  "files": 4190,
+  "bytes": 789258701,
+  "sha256": "e1a3058bb9c81fcd6812aa0ab20ba878efc1a01d898eceeb976336bb6fbdbde4",
+  "development_trials": 28,
+  "four_model_driving_trials": 120,
+  "oracle_trials": 4,
+  "workflow_replays": "See workflow_runs/diagnostic_workflow.json; causal evidence is configuration-specific."
+}

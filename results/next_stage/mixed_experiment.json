@@ -1,0 +1,179 @@
+{
+  "status": "complete",
+  "dataset_audit": {
+    "status": "passed",
+    "images": 1200,
+    "pairs": 600,
+    "images_by_split": {
+      "clear/test": 100,
+      "rain/test": 100,
+      "rain/val": 120,
+      "clear/val": 120,
+      "clear/train": 380,
+      "rain/train": 380
+    },
+    "boxes_by_class": {
+      "clear/test/1": 477,
+      "clear/test/0": 239,
+      "rain/test/1": 477,
+      "rain/test/0": 239,
+      "rain/val/1": 529,
+      "rain/val/0": 235,
+      "clear/val/1": 529,
+      "clear/val/0": 235,
+      "clear/train/1": 1634,
+      "clear/train/0": 595,
+      "rain/train/1": 1633,
+      "rain/train/0": 596
+    },
+    "roads_by_split": {
+      "test": [
+        7,
+        8,
+        14
+      ],
+      "val": [
+        0,
+        12,
+        13
+      ],
+      "train": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        15,
+        16,
+        18,
+        19
+      ]
+    },
+    "manifest_sha256": "d34d48ba1dc1415f8ab33e3c4f9162576a2d7aaa7f6de574bc5121289f4e13d8",
+    "design_sha256": "da26dccbd7742ed839a851bcf3b42d061ac0ea7a4436252546151f64fc56bf96",
+    "checks": [
+      "all image and label hashes",
+      "image decode",
+      "label bounds",
+      "both classes in every split",
+      "road and group split isolation",
+      "no exact duplicate images across splits",
+      "paired camera poses and weather readback"
+    ],
+    "note": "Road holdout within one map, not proof of geographical independence or real-world generalisation."
+  },
+  "source_sha256": "308f1508b149b63e3b48adfabd36fc60a6b9ad30df4c5fdc21135f1188552f96",
+  "training_config": {
+    "epochs": 50,
+    "patience": 0,
+    "imgsz": 640,
+    "batch": 8,
+    "workers": 0,
+    "device": "0",
+    "cache": false,
+    "amp": true,
+    "seed": 18,
+    "deterministic": true,
+    "optimizer": "AdamW",
+    "lr0": 0.0005,
+    "lrf": 0.1,
+    "warmup_epochs": 3,
+    "weight_decay": 0.0005,
+    "cos_lr": true,
+    "mosaic": 0.2,
+    "close_mosaic": 10,
+    "scale": 0.2,
+    "translate": 0.05,
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.2,
+    "hsv_v": 0.1,
+    "mixup": 0.0,
+    "copy_paste": 0.0,
+    "save": true,
+    "save_period": 10,
+    "plots": true,
+    "verbose": false
+  },
+  "selection": "Ultralytics 8.3.40 default fitness: 0.1*mAP50+0.9*mAP50-95 on pooled balanced clear/rain validation. Not arithmetic mean of weather-specific AP.",
+  "limitations": [
+    "Pilot: same epochs, more optimizer updates than historical single-weather runs.",
+    "One seed; existing test images are historical, not an untouched confirmation set.",
+    "Offline detection metrics do not establish improved driving safety.",
+    "Selection differs from historic single-weather validation; formal matched-budget and common-selection experiments remain pending.",
+    "Selection differs from historic single-weather validation; formal matched-budget and common-selection experiments remain pending.",
+    "Selection differs from historic single-weather validation; formal matched-budget and common-selection experiments remain pending."
+  ],
+  "test_results": [
+    {
+      "model": "mixed_finetuned",
+      "test_weather": "clear",
+      "precision": 0.8389470020899,
+      "recall": 0.582442931944982,
+      "mAP50": 0.6614592910016259,
+      "mAP50_95": 0.3981356085384093,
+      "per_class": [
+        {
+          "class_id": 0,
+          "name": "vehicle",
+          "precision": 0.8525242439750911,
+          "recall": 0.6694560669456067,
+          "AP50": 0.7107140401562808,
+          "AP50_95": 0.4675228090828437
+        },
+        {
+          "class_id": 1,
+          "name": "pedestrian",
+          "precision": 0.825369760204709,
+          "recall": 0.4954297969443572,
+          "AP50": 0.612204541846971,
+          "AP50_95": 0.328748407993975
+        }
+      ],
+      "speed_ms_per_image": {
+        "preprocess": 0.21825313568115234,
+        "inference": 2.5586771965026855,
+        "loss": 0.0,
+        "postprocess": 1.3068222999572754
+      }
+    },
+    {
+      "model": "mixed_finetuned",
+      "test_weather": "rain",
+      "precision": 0.8507972890996169,
+      "recall": 0.5925677394454532,
+      "mAP50": 0.6835745747622755,
+      "mAP50_95": 0.3976217819250799,
+      "per_class": [
+        {
+          "class_id": 0,
+          "name": "vehicle",
+          "precision": 0.8180385844178291,
+          "recall": 0.6903765690376569,
+          "AP50": 0.7326220271248444,
+          "AP50_95": 0.46445625276412894
+        },
+        {
+          "class_id": 1,
+          "name": "pedestrian",
+          "precision": 0.8835559937814047,
+          "recall": 0.4947589098532495,
+          "AP50": 0.6345271223997065,
+          "AP50_95": 0.33078731108603077
+        }
+      ],
+      "speed_ms_per_image": {
+        "preprocess": 0.20025253295898438,
+        "inference": 1.7004728317260742,
+        "loss": 0.0,
+        "postprocess": 0.9809112548828125
+      }
+    }
+  ],
+  "epochs_completed": 50,
+  "best_sha256": "420edfd754350424872411ae70d795ca023a33553a2f387aa98db96d181e609b",
+  "best": "D:\\\u684c\u9762\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+  "elapsed_s": 1150.7301437854767
+}

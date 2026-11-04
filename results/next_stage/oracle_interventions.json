@@ -1,0 +1,30 @@
+[
+  {
+    "weather": "ClearNoon",
+    "controller": "reference",
+    "perception_source": "oracle_visible_instance_boxes",
+    "status": "completed",
+    "run_directory": "oracle_runs/ClearNoon_reference/20261105_023816_629801_vehicle_crossing_ClearNoon_reference_ORACLE"
+  },
+  {
+    "weather": "ClearNoon",
+    "controller": "hold",
+    "perception_source": "oracle_visible_instance_boxes",
+    "status": "completed",
+    "run_directory": "oracle_runs/ClearNoon_hold/20261105_023845_244998_vehicle_crossing_ClearNoon_hold_ORACLE"
+  },
+  {
+    "weather": "HardRainNoon",
+    "controller": "reference",
+    "perception_source": "oracle_visible_instance_boxes",
+    "status": "completed",
+    "run_directory": "oracle_runs/HardRainNoon_reference/20261105_023912_317500_vehicle_crossing_HardRainNoon_reference_ORACLE"
+  },
+  {
+    "weather": "HardRainNoon",
+    "controller": "hold",
+    "perception_source": "oracle_visible_instance_boxes",
+    "status": "completed",
+    "run_directory": "oracle_runs/HardRainNoon_hold/20261105_023938_217197_vehicle_crossing_HardRainNoon_hold_ORACLE"
+  }
+]

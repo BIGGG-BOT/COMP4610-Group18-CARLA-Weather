@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.ultralytics/
 .venv/
 venv/
 
@@ -16,6 +17,13 @@ Thumbs.db
 *.pth
 *.onnx
 datasets/
+assets/
+assets_checksums.json
+full_runs/
+development_runs/
+oracle_runs/
+workflow_runs/
+capture_runs/
 training_runs/
 outputs/
 downloads/

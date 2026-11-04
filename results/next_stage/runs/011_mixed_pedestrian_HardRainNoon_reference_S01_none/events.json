@@ -1,0 +1,92 @@
+[
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 0.0,
+    "frame": 29208,
+    "progress_m": 4.236707771987369e-05,
+    "speed_kmh": 0.0
+  },
+  {
+    "event": "crossing_started",
+    "sim_s": 3.9000000000000004,
+    "frame": 29286
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 5.45,
+    "frame": 29317,
+    "progress_m": 18.274991574738312,
+    "speed_kmh": 14.344853825499726
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 6.050000000000001,
+    "frame": 29329,
+    "progress_m": 19.93151754244651,
+    "speed_kmh": 0.0016999472570497485
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 8.65,
+    "frame": 29381,
+    "progress_m": 19.932372034532147,
+    "speed_kmh": 7.333822525145633e-07
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 8.700000000000001,
+    "frame": 29382,
+    "progress_m": 19.932372034532147,
+    "speed_kmh": 4.839170561206799e-07
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 8.9,
+    "frame": 29386,
+    "progress_m": 19.932372034532147,
+    "speed_kmh": 2.4047591052904586e-06
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 9.35,
+    "frame": 29395,
+    "progress_m": 20.0923756775676,
+    "speed_kmh": 3.6871423596551924
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 9.4,
+    "frame": 29396,
+    "progress_m": 20.120848281351037,
+    "speed_kmh": 0.641729668132704
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 9.450000000000001,
+    "frame": 29397,
+    "progress_m": 20.120695693478602,
+    "speed_kmh": 0.0006687674730894836
+  },
+  {
+    "event": "crossing_finished",
+    "sim_s": 10.65,
+    "frame": 29421
+  },
+  {
+    "event": "state",
+    "state": "GOAL",
+    "sim_s": 22.150000000000002,
+    "frame": 29651,
+    "progress_m": 68.1866358129067,
+    "speed_kmh": 14.344867636296685
+  }
+]

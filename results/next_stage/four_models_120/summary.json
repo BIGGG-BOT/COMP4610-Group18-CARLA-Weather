@@ -1,0 +1,90 @@
+[
+  {
+    "model": "original",
+    "weather": "ClearNoon",
+    "trials": 15,
+    "collisions": 1,
+    "task_successes": 14,
+    "route_completions": 11,
+    "safe_stops": 3,
+    "timeouts": 0,
+    "mean_trial_inference_ms": 13.465524156920536
+  },
+  {
+    "model": "original",
+    "weather": "HardRainNoon",
+    "trials": 15,
+    "collisions": 0,
+    "task_successes": 14,
+    "route_completions": 11,
+    "safe_stops": 3,
+    "timeouts": 1,
+    "mean_trial_inference_ms": 13.513256732385845
+  },
+  {
+    "model": "clear",
+    "weather": "ClearNoon",
+    "trials": 15,
+    "collisions": 2,
+    "task_successes": 13,
+    "route_completions": 10,
+    "safe_stops": 3,
+    "timeouts": 0,
+    "mean_trial_inference_ms": 11.400956282492833
+  },
+  {
+    "model": "clear",
+    "weather": "HardRainNoon",
+    "trials": 15,
+    "collisions": 2,
+    "task_successes": 13,
+    "route_completions": 10,
+    "safe_stops": 3,
+    "timeouts": 0,
+    "mean_trial_inference_ms": 11.091442751538771
+  },
+  {
+    "model": "rain",
+    "weather": "ClearNoon",
+    "trials": 15,
+    "collisions": 2,
+    "task_successes": 7,
+    "route_completions": 4,
+    "safe_stops": 3,
+    "timeouts": 6,
+    "mean_trial_inference_ms": 10.60383410012057
+  },
+  {
+    "model": "rain",
+    "weather": "HardRainNoon",
+    "trials": 15,
+    "collisions": 2,
+    "task_successes": 13,
+    "route_completions": 10,
+    "safe_stops": 3,
+    "timeouts": 0,
+    "mean_trial_inference_ms": 10.589038295422316
+  },
+  {
+    "model": "mixed",
+    "weather": "ClearNoon",
+    "trials": 15,
+    "collisions": 2,
+    "task_successes": 13,
+    "route_completions": 10,
+    "safe_stops": 3,
+    "timeouts": 0,
+    "mean_trial_inference_ms": 10.568133366864123
+  },
+  {
+    "model": "mixed",
+    "weather": "HardRainNoon",
+    "trials": 15,
+    "collisions": 2,
+    "task_successes": 13,
+    "route_completions": 10,
+    "safe_stops": 3,
+    "timeouts": 0,
+    "mean_trial_inference_ms": 10.406086261363043
+  }
+]

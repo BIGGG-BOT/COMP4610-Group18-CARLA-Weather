@@ -1,0 +1,34 @@
+{
+  "models": {
+    "original": "D:\\\u684c\u9762\\4610\\project\\models\\yolo_carla_best.pt",
+    "clear": "D:\\\u684c\u9762\\4610\\project\\training_runs\\weather_50epochs_20261016\\clear_50epochs\\weights\\best.pt",
+    "rain": "D:\\\u684c\u9762\\4610\\project\\training_runs\\weather_50epochs_20261016\\rain_50epochs\\weights\\best.pt",
+    "mixed": "D:\\\u684c\u9762\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt"
+  },
+  "final_deployed_model": "mixed",
+  "comparators": [
+    "original",
+    "clear",
+    "rain"
+  ],
+  "families": [
+    "pedestrian",
+    "stationary_vehicle",
+    "lead_brake",
+    "cut_in",
+    "vehicle_crossing"
+  ],
+  "weather": [
+    "ClearNoon",
+    "HardRainNoon"
+  ],
+  "target_speeds_kmh": [
+    10,
+    15,
+    20
+  ],
+  "controller": "reference",
+  "total_planned_trials": 120,
+  "seed": 18,
+  "interpretation": "Three distinct ego-speed settings on the same road, not independent towns or random-seed replicates."
+}

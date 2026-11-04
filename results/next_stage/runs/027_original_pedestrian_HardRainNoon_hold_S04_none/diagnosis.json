@@ -1,0 +1,24 @@
+{
+  "analysis_version": "triage_rules_v2",
+  "result": "no_collision_or_direct_fault",
+  "suspected_modules": [],
+  "all_candidate_modules": [
+    "perception"
+  ],
+  "findings": [
+    {
+      "module": "perception",
+      "rule": "detection_gap_candidate",
+      "reason": "Vehicle/pedestrian detections disappeared; visibility/occlusion must be checked before calling this a miss.",
+      "frame": 59462,
+      "sim_s": 4.5,
+      "speed_m_s": 3.9846769074718598,
+      "brake": 0.0
+    }
+  ],
+  "collision_observed": false,
+  "scope": "Rule-based triage only; candidates are not confirmed root causes. No visibility ground truth or intervention proof.",
+  "next_step": "Replay the same config; replace or repair one candidate module at a time. Preserve unresolved cases.",
+  "analysis_wall_s": 0.005997799918986857,
+  "analyzer_sha256": "9543a0a549fe0d9470ce7b9915aadca04657007ddb283ef34b8140d2f7cab1ad"
+}

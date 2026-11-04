@@ -1,0 +1,10 @@
+[
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 0.0,
+    "frame": 47797,
+    "progress_m": 4.236707771987369e-05,
+    "speed_kmh": 0.0
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "epochs_completed": 50,
+  "last_recorded_epoch": 50,
+  "best_validation_fitness_epoch": 45,
+  "best_validation_fitness": 0.40993700000000005,
+  "checkpoint_selection": "Ultralytics 8.3.40 default 0.1*mAP50 + 0.9*mAP50-95 on pooled validation; best epoch need not equal final epoch",
+  "initial_sha256_unchanged": true
+}

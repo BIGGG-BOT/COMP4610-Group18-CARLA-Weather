@@ -1,0 +1,48 @@
+{
+  "triage": {
+    "analysis_version": "triage_rules_v2",
+    "result": "multiple_suspects",
+    "suspected_modules": [
+      "geometry_or_hazard_policy",
+      "perception"
+    ],
+    "all_candidate_modules": [
+      "geometry_or_hazard_policy",
+      "perception"
+    ],
+    "findings": [
+      {
+        "module": "geometry_or_hazard_policy",
+        "rule": "lateral_boundary_candidate",
+        "reason": "Nearby detection lies just outside reference corridor; geometry and policy are not separable from this evidence.",
+        "frame": 8929,
+        "sim_s": 7.1000000000000005,
+        "speed_m_s": 3.9846790350142687,
+        "brake": 0.0
+      },
+      {
+        "module": "perception",
+        "rule": "detection_gap_candidate",
+        "reason": "Vehicle/pedestrian detections disappeared; visibility/occlusion must be checked before calling this a miss.",
+        "frame": 8932,
+        "sim_s": 7.25,
+        "speed_m_s": 3.9846784115403766,
+        "brake": 0.0
+      }
+    ],
+    "collision_observed": true,
+    "scope": "Rule-based triage only; candidates are not confirmed root causes. No visibility ground truth or intervention proof.",
+    "next_step": "Replay the same config; replace or repair one candidate module at a time. Preserve unresolved cases."
+  },
+  "intervention": "visible_instance_boxes_only",
+  "conclusion": "perception_output_contributes_in_this_configuration",
+  "reference_replay": {
+    "status": "collision",
+    "run": "workflow_runs/reference_replay/20261105_024042_580997_vehicle_crossing_HardRainNoon_reference"
+  },
+  "oracle_replay": {
+    "status": "completed",
+    "run": "workflow_runs/visible_box_substitution/20261105_024059_695998_vehicle_crossing_HardRainNoon_reference_ORACLE"
+  },
+  "limits": "One matched replay and one substitution provide local intervention evidence, not a globally unique root cause or a deployable truth-based repair."
+}

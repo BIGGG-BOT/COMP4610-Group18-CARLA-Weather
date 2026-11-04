@@ -10,3 +10,6 @@
 *.pptx binary
 *.docx binary
 *.pdf binary
+.github/**/*.yml text eol=lf
+# Preserve byte-identical experiment evidence and its recorded SHA256.
+results/**/runner_snapshot.py binary

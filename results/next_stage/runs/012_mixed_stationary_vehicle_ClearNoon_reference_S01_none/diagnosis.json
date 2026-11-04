@@ -1,0 +1,12 @@
+{
+  "analysis_version": "triage_rules_v2",
+  "result": "no_collision_or_direct_fault",
+  "suspected_modules": [],
+  "all_candidate_modules": [],
+  "findings": [],
+  "collision_observed": false,
+  "scope": "Rule-based triage only; candidates are not confirmed root causes. No visibility ground truth or intervention proof.",
+  "next_step": "Replay the same config; replace or repair one candidate module at a time. Preserve unresolved cases.",
+  "analysis_wall_s": 0.003762400010600686,
+  "analyzer_sha256": "9543a0a549fe0d9470ce7b9915aadca04657007ddb283ef34b8140d2f7cab1ad"
+}

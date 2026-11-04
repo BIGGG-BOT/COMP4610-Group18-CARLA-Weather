@@ -1,0 +1,208 @@
+[
+  {
+    "weather": "ClearNoon",
+    "status": "collision",
+    "samples": 18,
+    "run_directory": "capture_runs/ClearNoon/20261105_024004_970218_vehicle_crossing_ClearNoon_reference_CAPTURE",
+    "last_sample": {
+      "stem": "frame_00007093",
+      "frame": 7093,
+      "mask_frame": 7093,
+      "sim_s": 8.5,
+      "weather": "ClearNoon",
+      "ego_actor_id": 1082,
+      "target_actor_id": 1083,
+      "target_longitudinal_m_eval_only": 3.576345929095667,
+      "target_lateral_m_eval_only": 0.11568085086806335,
+      "labels": [
+        {
+          "class_id": 0,
+          "box": [
+            96,
+            361,
+            662,
+            450
+          ],
+          "visible_pixels": 33840,
+          "instance_id": 8526,
+          "semantic_tag": 14
+        }
+      ],
+      "image_sha256": "5571f5250d548645df8b139aed46c3151c06a8698d73c9d19b822cda40fe2114",
+      "label_sha256": "6ece7b34687f7b7e80f85177acaa016cefe7d8f3ff5f4e68fdbb4cf252a22cab"
+    },
+    "visibility_check": {
+      "run_status": "collision",
+      "window": "last 2 simulation seconds, sampled every 0.5s",
+      "min_visible_pixels": 100,
+      "min_box_width_height": 10,
+      "matching_iou": 0.5,
+      "instances": 4,
+      "no_same_class_prediction": 3,
+      "poor_box_overlap": 0,
+      "matched": 1,
+      "cases": [
+        {
+          "frame": 7063,
+          "sim_s": 7.0,
+          "class_id": 0,
+          "box": [
+            146,
+            265,
+            349,
+            357
+          ],
+          "visible_pixels": 14269,
+          "best_iou": 0.8909026867385561,
+          "status": "matched"
+        },
+        {
+          "frame": 7073,
+          "sim_s": 7.5,
+          "class_id": 0,
+          "box": [
+            126,
+            278,
+            398,
+            407
+          ],
+          "visible_pixels": 26827,
+          "best_iou": 0.0,
+          "status": "no_same_class_prediction"
+        },
+        {
+          "frame": 7083,
+          "sim_s": 8.0,
+          "class_id": 0,
+          "box": [
+            84,
+            301,
+            501,
+            450
+          ],
+          "visible_pixels": 49990,
+          "best_iou": 0.0,
+          "status": "no_same_class_prediction"
+        },
+        {
+          "frame": 7093,
+          "sim_s": 8.5,
+          "class_id": 0,
+          "box": [
+            96,
+            361,
+            662,
+            450
+          ],
+          "visible_pixels": 33840,
+          "best_iou": 0.0,
+          "status": "no_same_class_prediction"
+        }
+      ],
+      "scope": "Independent visible-mask labels confirm perception-output errors in sampled frames, not a globally unique collision cause. Instance rendering IDs are not actor IDs."
+    }
+  },
+  {
+    "weather": "HardRainNoon",
+    "status": "collision",
+    "samples": 18,
+    "run_directory": "capture_runs/HardRainNoon/20261105_024023_625425_vehicle_crossing_HardRainNoon_reference_CAPTURE",
+    "last_sample": {
+      "stem": "frame_00008405",
+      "frame": 8405,
+      "mask_frame": 8405,
+      "sim_s": 8.5,
+      "weather": "HardRainNoon",
+      "ego_actor_id": 1260,
+      "target_actor_id": 1261,
+      "target_longitudinal_m_eval_only": 3.576345929095667,
+      "target_lateral_m_eval_only": 0.11568085086806335,
+      "labels": [
+        {
+          "class_id": 0,
+          "box": [
+            96,
+            361,
+            662,
+            450
+          ],
+          "visible_pixels": 33840,
+          "instance_id": 52032,
+          "semantic_tag": 14
+        }
+      ],
+      "image_sha256": "097146b7edee907f54becebc7a1ab3a2b5fa7cedd333ce6a4b35f416f254ac43",
+      "label_sha256": "6ece7b34687f7b7e80f85177acaa016cefe7d8f3ff5f4e68fdbb4cf252a22cab"
+    },
+    "visibility_check": {
+      "run_status": "collision",
+      "window": "last 2 simulation seconds, sampled every 0.5s",
+      "min_visible_pixels": 100,
+      "min_box_width_height": 10,
+      "matching_iou": 0.5,
+      "instances": 4,
+      "no_same_class_prediction": 3,
+      "poor_box_overlap": 0,
+      "matched": 1,
+      "cases": [
+        {
+          "frame": 8375,
+          "sim_s": 7.0,
+          "class_id": 0,
+          "box": [
+            146,
+            265,
+            349,
+            357
+          ],
+          "visible_pixels": 14269,
+          "best_iou": 0.9044557151735436,
+          "status": "matched"
+        },
+        {
+          "frame": 8385,
+          "sim_s": 7.5,
+          "class_id": 0,
+          "box": [
+            126,
+            278,
+            398,
+            407
+          ],
+          "visible_pixels": 26827,
+          "best_iou": 0.0,
+          "status": "no_same_class_prediction"
+        },
+        {
+          "frame": 8395,
+          "sim_s": 8.0,
+          "class_id": 0,
+          "box": [
+            84,
+            301,
+            501,
+            450
+          ],
+          "visible_pixels": 49990,
+          "best_iou": 0.0,
+          "status": "no_same_class_prediction"
+        },
+        {
+          "frame": 8405,
+          "sim_s": 8.5,
+          "class_id": 0,
+          "box": [
+            96,
+            361,
+            662,
+            450
+          ],
+          "visible_pixels": 33840,
+          "best_iou": 0.0,
+          "status": "no_same_class_prediction"
+        }
+      ],
+      "scope": "Independent visible-mask labels confirm perception-output errors in sampled frames, not a globally unique collision cause. Instance rendering IDs are not actor IDs."
+    }
+  }
+]

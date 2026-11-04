@@ -1,0 +1,100 @@
+[
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 0.0,
+    "frame": 52848,
+    "progress_m": 4.236707771987369e-05,
+    "speed_kmh": 0.0
+  },
+  {
+    "event": "crossing_started",
+    "sim_s": 6.4,
+    "frame": 52976
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 7.45,
+    "frame": 52997,
+    "progress_m": 26.24374517981842,
+    "speed_kmh": 14.344841784131978
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 7.550000000000001,
+    "frame": 52999,
+    "progress_m": 26.63586563078027,
+    "speed_kmh": 13.769110586152093
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 7.6000000000000005,
+    "frame": 53000,
+    "progress_m": 26.823670852362458,
+    "speed_kmh": 13.412050378121528
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 7.75,
+    "frame": 53003,
+    "progress_m": 27.35568391932406,
+    "speed_kmh": 11.914433807303062
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 7.8500000000000005,
+    "frame": 53005,
+    "progress_m": 27.670716929399358,
+    "speed_kmh": 11.138786711809407
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 8.3,
+    "frame": 53014,
+    "progress_m": 28.656984058505746,
+    "speed_kmh": 0.0002149031263213656
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 11.8,
+    "frame": 53084,
+    "progress_m": 28.65786906816587,
+    "speed_kmh": 4.7821605151140476e-08
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 11.850000000000001,
+    "frame": 53085,
+    "progress_m": 28.65786906816587,
+    "speed_kmh": 5.444331403703191e-07
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 11.9,
+    "frame": 53086,
+    "progress_m": 28.65786906816587,
+    "speed_kmh": 5.865496077761092e-07
+  },
+  {
+    "event": "crossing_finished",
+    "sim_s": 13.15,
+    "frame": 53111
+  },
+  {
+    "event": "state",
+    "state": "GOAL",
+    "sim_s": 22.5,
+    "frame": 53298,
+    "progress_m": 68.10587102475118,
+    "speed_kmh": 14.340294527763099
+  }
+]

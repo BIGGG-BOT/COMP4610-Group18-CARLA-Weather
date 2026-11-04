@@ -31,8 +31,12 @@ RGB相机和CARLA实例分割相机使用相同位置、分辨率和模拟帧。
 - `masks/`：CARLA实例图
 - `labels/`：对应YOLO标签
 
-完整1,200张数据未上传。需要复现时使用`src/collect_weather_training.py`与`config/dataset_design.json`重新采集。
+完整1,200张数据通过仓库Release的`next-stage-assets.zip`提供。解压后先执行`src/prepare_assets.py --dataset assets/weather_paired_v3_20261016`重建本机路径。数据哈希与标签审核结果见`results/next_stage/reproduction_audit.json`。需要重新采集时使用`src/collect_weather_training.py`，采集参数与原始设计记录另存以便对照。
 
 ## 使用边界
 
 该数据集适合小规模合成图像检测实验。它不能证明真实道路可靠性，也不能直接证明车辆能够避免碰撞。
+
+## 追加碰撞开发样本
+
+本轮另有晴雨各18张，共36张车车碰撞重放原始RGB及同帧实例标签，位于Release的capture_runs，少量样本见results/next_stage/collision_samples。它们未参与已有50轮训练和已完成的120次对比；未分配train/val/test。未来须按完整运行/场景隔离并补充新的确认场景。该数据与原1,200张天气数据单独管理。

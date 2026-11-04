@@ -1,0 +1,31 @@
+[
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 0.0,
+    "frame": 57653,
+    "progress_m": 4.236707771987369e-05,
+    "speed_kmh": 0.0
+  },
+  {
+    "event": "crossing_started",
+    "sim_s": 6.4,
+    "frame": 57781
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 7.8500000000000005,
+    "frame": 57810,
+    "progress_m": 27.837495528522176,
+    "speed_kmh": 14.344841745424654
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 8.05,
+    "frame": 57814,
+    "progress_m": 28.5913103814067,
+    "speed_kmh": 12.332208299535203
+  }
+]

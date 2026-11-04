@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "trials": 120,
+  "distinct_runner_hashes": 1,
+  "issues": [],
+  "limits": "One town and three target speeds per family/weather. This is scenario coverage, not proof of real-world safety or statistical independence."
+}

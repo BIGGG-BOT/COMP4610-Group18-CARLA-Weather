@@ -1,0 +1,48 @@
+{
+  "analysis_version": "triage_rules_v2",
+  "result": "multiple_suspects",
+  "suspected_modules": [
+    "geometry_or_hazard_policy",
+    "hazard_decision",
+    "perception"
+  ],
+  "all_candidate_modules": [
+    "geometry_or_hazard_policy",
+    "hazard_decision",
+    "perception"
+  ],
+  "findings": [
+    {
+      "module": "perception",
+      "rule": "detection_gap_candidate",
+      "reason": "Vehicle/pedestrian detections disappeared; visibility/occlusion must be checked before calling this a miss.",
+      "frame": 57788,
+      "sim_s": 6.75,
+      "speed_m_s": 3.9846802694039654,
+      "brake": 0.0
+    },
+    {
+      "module": "geometry_or_hazard_policy",
+      "rule": "lateral_boundary_candidate",
+      "reason": "Nearby detection lies just outside reference corridor; geometry and policy are not separable from this evidence.",
+      "frame": 57800,
+      "sim_s": 7.3500000000000005,
+      "speed_m_s": 3.9846776286467382,
+      "brake": 0.0
+    },
+    {
+      "module": "hazard_decision",
+      "rule": "early_release_candidate",
+      "reason": "Brake/hazard released while moving; verify target clearance from video.",
+      "frame": 57814,
+      "sim_s": 8.05,
+      "speed_m_s": 3.4256134165375562,
+      "brake": 0.0
+    }
+  ],
+  "collision_observed": true,
+  "scope": "Rule-based triage only; candidates are not confirmed root causes. No visibility ground truth or intervention proof.",
+  "next_step": "Replay the same config; replace or repair one candidate module at a time. Preserve unresolved cases.",
+  "analysis_wall_s": 0.004644899978302419,
+  "analyzer_sha256": "9543a0a549fe0d9470ce7b9915aadca04657007ddb283ef34b8140d2f7cab1ad"
+}

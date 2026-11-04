@@ -1,0 +1,58 @@
+[
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 0.0,
+    "frame": 23302,
+    "progress_m": 4.236707771987369e-05,
+    "speed_kmh": 0.0
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 7.050000000000001,
+    "frame": 23443,
+    "progress_m": 24.649994797020128,
+    "speed_kmh": 14.344849946129852
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 7.65,
+    "frame": 23455,
+    "progress_m": 26.306520035105397,
+    "speed_kmh": 0.0017013830028931977
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 9.75,
+    "frame": 23497,
+    "progress_m": 26.307374527191033,
+    "speed_kmh": 7.0699848243502e-08
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 9.8,
+    "frame": 23498,
+    "progress_m": 26.307374527191033,
+    "speed_kmh": 1.7625955178708449e-07
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 9.9,
+    "frame": 23500,
+    "progress_m": 26.307374527191033,
+    "speed_kmh": 5.840399529431543e-07
+  },
+  {
+    "event": "state",
+    "state": "GOAL",
+    "sim_s": 21.1,
+    "frame": 23724,
+    "progress_m": 68.10449774071817,
+    "speed_kmh": 14.343368951266799
+  }
+]

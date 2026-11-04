@@ -1,0 +1,370 @@
+[
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 0.0,
+    "frame": 38683,
+    "progress_m": 4.236707771987369e-05,
+    "speed_kmh": 0.0
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 4.800000000000001,
+    "frame": 38779,
+    "progress_m": 15.685145133153156,
+    "speed_kmh": 14.344840436340657
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 5.4,
+    "frame": 38791,
+    "progress_m": 17.341610461208923,
+    "speed_kmh": 0.001703614482740726
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 12.450000000000001,
+    "frame": 38932,
+    "progress_m": 17.342495470869046,
+    "speed_kmh": 9.269736421800979e-07
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 13.100000000000001,
+    "frame": 38945,
+    "progress_m": 17.780087360116077,
+    "speed_kmh": 6.318596220196996
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 13.3,
+    "frame": 38949,
+    "progress_m": 18.09231268514951,
+    "speed_kmh": 0.6855022305190519
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 13.4,
+    "frame": 38951,
+    "progress_m": 18.092160097277073,
+    "speed_kmh": 0.00043001365621476154
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 15.3,
+    "frame": 38989,
+    "progress_m": 22.932556398431895,
+    "speed_kmh": 14.37710464146167
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 15.9,
+    "frame": 39001,
+    "progress_m": 24.58935628786864,
+    "speed_kmh": 0.0016897106078489327
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 16.85,
+    "frame": 39020,
+    "progress_m": 24.590210779954276,
+    "speed_kmh": 1.6534358536677077e-05
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 17.05,
+    "frame": 39024,
+    "progress_m": 24.599213484884665,
+    "speed_kmh": 0.6916517906997717
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 17.1,
+    "frame": 39025,
+    "progress_m": 24.60064780406665,
+    "speed_kmh": 0.00022474047413996375
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 18.25,
+    "frame": 39048,
+    "progress_m": 26.76291030700755,
+    "speed_kmh": 13.459849282607083
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 18.5,
+    "frame": 39053,
+    "progress_m": 27.6473709985546,
+    "speed_kmh": 11.231913106445615
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 18.55,
+    "frame": 39054,
+    "progress_m": 27.797151329144864,
+    "speed_kmh": 10.540662894705383
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 18.75,
+    "frame": 39058,
+    "progress_m": 28.31378365448641,
+    "speed_kmh": 7.872224067462706
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 19.0,
+    "frame": 39063,
+    "progress_m": 28.83859465569595,
+    "speed_kmh": 8.365598941072253
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 19.1,
+    "frame": 39065,
+    "progress_m": 29.07953097446004,
+    "speed_kmh": 8.776114717485191
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 19.700000000000003,
+    "frame": 39077,
+    "progress_m": 30.894960629654417,
+    "speed_kmh": 13.575918194739536
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 20.3,
+    "frame": 39089,
+    "progress_m": 32.48803954398712,
+    "speed_kmh": 0.0007234637491271152
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 21.75,
+    "frame": 39118,
+    "progress_m": 32.488924553647244,
+    "speed_kmh": 1.2724626249767546e-06
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 23.700000000000003,
+    "frame": 39157,
+    "progress_m": 37.4134549300845,
+    "speed_kmh": 14.360208541385571
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 24.3,
+    "frame": 39169,
+    "progress_m": 39.07275711061325,
+    "speed_kmh": 0.0017592787261803053
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 24.75,
+    "frame": 39178,
+    "progress_m": 39.07352004997543,
+    "speed_kmh": 0.00016696991715770028
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 25.650000000000002,
+    "frame": 39196,
+    "progress_m": 40.08188186209698,
+    "speed_kmh": 9.801177461774014
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 26.1,
+    "frame": 39205,
+    "progress_m": 41.02575986885481,
+    "speed_kmh": 0.0004390449456299324
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 26.35,
+    "frame": 39210,
+    "progress_m": 41.02627866762109,
+    "speed_kmh": 0.0005301829008739963
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 26.55,
+    "frame": 39214,
+    "progress_m": 41.0354339399672,
+    "speed_kmh": 0.7105355453483337
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 27.25,
+    "frame": 39228,
+    "progress_m": 41.03641050235078,
+    "speed_kmh": 5.281027229304441e-06
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 30.05,
+    "frame": 39284,
+    "progress_m": 49.36076772342931,
+    "speed_kmh": 14.335361945672183
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 30.650000000000002,
+    "frame": 39296,
+    "progress_m": 51.02991109892611,
+    "speed_kmh": 0.02022399603783612
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 31.400000000000002,
+    "frame": 39311,
+    "progress_m": 51.030735073437256,
+    "speed_kmh": 4.741970357371105e-05
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 31.8,
+    "frame": 39319,
+    "progress_m": 51.14136133550395,
+    "speed_kmh": 2.9268815743944225
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 31.85,
+    "frame": 39320,
+    "progress_m": 51.155795930031324,
+    "speed_kmh": 0.008209662404443529
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 32.45,
+    "frame": 39332,
+    "progress_m": 51.15576541245684,
+    "speed_kmh": 2.275716671929671e-05
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 34.7,
+    "frame": 39377,
+    "progress_m": 57.28506953550173,
+    "speed_kmh": 14.345243564488392
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 34.75,
+    "frame": 39378,
+    "progress_m": 57.48344905573023,
+    "speed_kmh": 14.202004135780205
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 34.85,
+    "frame": 39380,
+    "progress_m": 57.87338741147049,
+    "speed_kmh": 13.980750676132056
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 35.45,
+    "frame": 39392,
+    "progress_m": 59.436040038102306,
+    "speed_kmh": 6.644201407562394e-05
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 36.15,
+    "frame": 39406,
+    "progress_m": 59.436909788975186,
+    "speed_kmh": 5.446851278733943e-05
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 37.65,
+    "frame": 39436,
+    "progress_m": 62.579945807567015,
+    "speed_kmh": 14.214243091616096
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 38.050000000000004,
+    "frame": 39444,
+    "progress_m": 63.92125463691711,
+    "speed_kmh": 9.07108267069563
+  },
+  {
+    "event": "state",
+    "state": "BRAKE",
+    "sim_s": 38.300000000000004,
+    "frame": 39449,
+    "progress_m": 64.52675403688127,
+    "speed_kmh": 9.506614874491534
+  },
+  {
+    "event": "state",
+    "state": "WAIT",
+    "sim_s": 38.7,
+    "frame": 39457,
+    "progress_m": 65.36740687981143,
+    "speed_kmh": 0.0019565554554471986
+  },
+  {
+    "event": "state",
+    "state": "CRUISE",
+    "sim_s": 39.7,
+    "frame": 39477,
+    "progress_m": 65.36815456038636,
+    "speed_kmh": 1.2086176895422932e-05
+  },
+  {
+    "event": "state",
+    "state": "GOAL",
+    "sim_s": 41.1,
+    "frame": 39505,
+    "progress_m": 68.08969655343822,
+    "speed_kmh": 14.057992960325482
+  }
+]

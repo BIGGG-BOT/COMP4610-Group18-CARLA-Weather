@@ -1,0 +1,44 @@
+{
+  "analysis_version": "triage_rules_v2",
+  "result": "no_collision_or_direct_fault",
+  "suspected_modules": [],
+  "all_candidate_modules": [
+    "geometry_estimation",
+    "geometry_or_hazard_policy",
+    "perception"
+  ],
+  "findings": [
+    {
+      "module": "perception",
+      "rule": "detection_gap_candidate",
+      "reason": "Vehicle/pedestrian detections disappeared; visibility/occlusion must be checked before calling this a miss.",
+      "frame": 29223,
+      "sim_s": 0.75,
+      "speed_m_s": 1.6424072477698899,
+      "brake": 0.0
+    },
+    {
+      "module": "geometry_estimation",
+      "rule": "geometry_jump_candidate",
+      "reason": "All same-class previous boxes differ laterally by >4 m in one frame; correspondence remains uncertain.",
+      "frame": 29298,
+      "sim_s": 4.5,
+      "speed_m_s": 3.9846769074718598,
+      "brake": 0.0
+    },
+    {
+      "module": "geometry_or_hazard_policy",
+      "rule": "lateral_boundary_candidate",
+      "reason": "Nearby detection lies just outside reference corridor; geometry and policy are not separable from this evidence.",
+      "frame": 29307,
+      "sim_s": 4.95,
+      "speed_m_s": 3.9846834440026733,
+      "brake": 0.0
+    }
+  ],
+  "collision_observed": false,
+  "scope": "Rule-based triage only; candidates are not confirmed root causes. No visibility ground truth or intervention proof.",
+  "next_step": "Replay the same config; replace or repair one candidate module at a time. Preserve unresolved cases.",
+  "analysis_wall_s": 0.008472600020468235,
+  "analyzer_sha256": "9543a0a549fe0d9470ce7b9915aadca04657007ddb283ef34b8140d2f7cab1ad"
+}

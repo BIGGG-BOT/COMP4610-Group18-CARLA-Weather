@@ -1,0 +1,14 @@
+{
+  "injected_cases": 4,
+  "unique_cases": 2,
+  "correct_unique_cases": 2,
+  "overall_localization_accuracy": 0.5,
+  "single_module_coverage": 0.5,
+  "conditional_accuracy": 1.0,
+  "noninjected_trials": 24,
+  "passing_control_trials": 20,
+  "passing_controls_flagged": 0,
+  "passing_control_flag_rate": 0.0,
+  "control_flag_rate": 0.125,
+  "caution": "geometry_bias shifts detector boxes before geometry, so it tests perception-to-geometry input corruption, not a faulty geometry formula. Control flag rate is not a false-alarm estimate without independently verified fault-free runs."
+}
