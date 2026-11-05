@@ -1,0 +1,95 @@
+{
+  "batch": "repair_natural_workflow_20261105_v2",
+  "stage": "natural_workflow",
+  "planned": 16,
+  "valid": 16,
+  "scorer_sha256": "6978d7233ec73771a4aae64221020c63cdbbe19e89fadbf74b7d35a9bc85e70d",
+  "scoring_protocol": "Exact module plus supporting evidence within held-out injection window; all injected cases retained. Coverage counts single-module outputs; false positives count any module on no-injection controls.",
+  "status_counts": {
+    "collision": 8,
+    "completed": 8
+  },
+  "task_success": 8,
+  "collision_trials": 8,
+  "conditions": {
+    "best.pt@420edfd75435/reference/ClearNoon": {
+      "trials": 2,
+      "collision": 1,
+      "task_success": 1,
+      "collision_trials": 1,
+      "route_completed": 1,
+      "completed": 1
+    },
+    "best.pt@420edfd75435/hold/ClearNoon": {
+      "trials": 2,
+      "collision": 1,
+      "task_success": 1,
+      "collision_trials": 1,
+      "route_completed": 1,
+      "completed": 1
+    },
+    "best.pt@420edfd75435/footprint/ClearNoon": {
+      "trials": 2,
+      "completed": 2,
+      "task_success": 2,
+      "collision_trials": 0,
+      "route_completed": 2
+    },
+    "best.pt@c2431c869acc/reference/ClearNoon": {
+      "trials": 1,
+      "completed": 1,
+      "task_success": 1,
+      "collision_trials": 0,
+      "route_completed": 1
+    },
+    "best.pt@c2431c869acc/footprint/ClearNoon": {
+      "trials": 1,
+      "completed": 1,
+      "task_success": 1,
+      "collision_trials": 0,
+      "route_completed": 1
+    },
+    "best.pt@420edfd75435/reference/HardRainNoon": {
+      "trials": 2,
+      "collision": 2,
+      "task_success": 0,
+      "collision_trials": 2,
+      "route_completed": 0
+    },
+    "best.pt@420edfd75435/hold/HardRainNoon": {
+      "trials": 2,
+      "collision": 2,
+      "task_success": 0,
+      "collision_trials": 2,
+      "route_completed": 0
+    },
+    "best.pt@420edfd75435/footprint/HardRainNoon": {
+      "trials": 2,
+      "collision": 1,
+      "task_success": 1,
+      "collision_trials": 1,
+      "route_completed": 1,
+      "completed": 1
+    },
+    "best.pt@c2431c869acc/reference/HardRainNoon": {
+      "trials": 1,
+      "collision": 1,
+      "task_success": 0,
+      "collision_trials": 1,
+      "route_completed": 0
+    },
+    "best.pt@c2431c869acc/footprint/HardRainNoon": {
+      "trials": 1,
+      "completed": 1,
+      "task_success": 1,
+      "collision_trials": 0,
+      "route_completed": 1
+    }
+  },
+  "diagnosis_metrics": {},
+  "diagnosis_case_scoring": [],
+  "interaction_engagement": null,
+  "audited_frames": 4552,
+  "audited_capture_samples": 466,
+  "scope": "Observed simulator configurations only. Scripted traffic and map-assisted steering. No learned driving policy, real-road or population-safety claim."
+}

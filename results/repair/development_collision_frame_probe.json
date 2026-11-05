@@ -1,0 +1,140 @@
+{
+  "images": 8,
+  "models": {
+    "old_mixed": {
+      "sha256": "420edfd754350424872411ae70d795ca023a33553a2f387aa98db96d181e609b",
+      "vehicle_truth": 8,
+      "vehicle_matched": 2
+    },
+    "curriculum": {
+      "sha256": "c2431c869acc3d077e0e429fec349ac0c615b8f2bf41006f102ecaf4005696b0",
+      "vehicle_truth": 8,
+      "vehicle_matched": 8
+    }
+  },
+  "per_image": [
+    {
+      "model": "old_mixed",
+      "weather": "ClearNoon",
+      "sim_s": 7.0,
+      "image_sha256": "ebfcd810097de1d03bcf138e8f5aede40f22a79968f6856854d28c9934a63ac6",
+      "vehicle_truth": 1,
+      "vehicle_matched": 1
+    },
+    {
+      "model": "old_mixed",
+      "weather": "ClearNoon",
+      "sim_s": 7.5,
+      "image_sha256": "0348e7936212671a52ee53ec82c685de4f87d083abc341b56a6f87dbc21fa138",
+      "vehicle_truth": 1
+    },
+    {
+      "model": "old_mixed",
+      "weather": "ClearNoon",
+      "sim_s": 8.0,
+      "image_sha256": "3caf71b2bed69479c108a372f6033d76b2a91c29241d49e97f3819523a3285d7",
+      "vehicle_truth": 1
+    },
+    {
+      "model": "old_mixed",
+      "weather": "ClearNoon",
+      "sim_s": 8.5,
+      "image_sha256": "5571f5250d548645df8b139aed46c3151c06a8698d73c9d19b822cda40fe2114",
+      "vehicle_truth": 1
+    },
+    {
+      "model": "old_mixed",
+      "weather": "HardRainNoon",
+      "sim_s": 7.0,
+      "image_sha256": "eb98031f957d9ce02583133b28b967de7f182018c0b8116c02507f0dfa853c01",
+      "vehicle_truth": 1,
+      "vehicle_matched": 1
+    },
+    {
+      "model": "old_mixed",
+      "weather": "HardRainNoon",
+      "sim_s": 7.5,
+      "image_sha256": "c37eaa13e3044768f05238f47246ae31c909b38b8c0e41283c371b3c773c69e5",
+      "vehicle_truth": 1
+    },
+    {
+      "model": "old_mixed",
+      "weather": "HardRainNoon",
+      "sim_s": 8.0,
+      "image_sha256": "0e6e7ef543a34fe18f418ebd0d1e3795b1c271f868b60af9d37ca64288313fc5",
+      "vehicle_truth": 1
+    },
+    {
+      "model": "old_mixed",
+      "weather": "HardRainNoon",
+      "sim_s": 8.5,
+      "image_sha256": "097146b7edee907f54becebc7a1ab3a2b5fa7cedd333ce6a4b35f416f254ac43",
+      "vehicle_truth": 1
+    },
+    {
+      "model": "curriculum",
+      "weather": "ClearNoon",
+      "sim_s": 7.0,
+      "image_sha256": "ebfcd810097de1d03bcf138e8f5aede40f22a79968f6856854d28c9934a63ac6",
+      "vehicle_truth": 1,
+      "vehicle_matched": 1
+    },
+    {
+      "model": "curriculum",
+      "weather": "ClearNoon",
+      "sim_s": 7.5,
+      "image_sha256": "0348e7936212671a52ee53ec82c685de4f87d083abc341b56a6f87dbc21fa138",
+      "vehicle_truth": 1,
+      "vehicle_matched": 1
+    },
+    {
+      "model": "curriculum",
+      "weather": "ClearNoon",
+      "sim_s": 8.0,
+      "image_sha256": "3caf71b2bed69479c108a372f6033d76b2a91c29241d49e97f3819523a3285d7",
+      "vehicle_truth": 1,
+      "vehicle_matched": 1
+    },
+    {
+      "model": "curriculum",
+      "weather": "ClearNoon",
+      "sim_s": 8.5,
+      "image_sha256": "5571f5250d548645df8b139aed46c3151c06a8698d73c9d19b822cda40fe2114",
+      "vehicle_truth": 1,
+      "vehicle_matched": 1
+    },
+    {
+      "model": "curriculum",
+      "weather": "HardRainNoon",
+      "sim_s": 7.0,
+      "image_sha256": "eb98031f957d9ce02583133b28b967de7f182018c0b8116c02507f0dfa853c01",
+      "vehicle_truth": 1,
+      "vehicle_matched": 1
+    },
+    {
+      "model": "curriculum",
+      "weather": "HardRainNoon",
+      "sim_s": 7.5,
+      "image_sha256": "c37eaa13e3044768f05238f47246ae31c909b38b8c0e41283c371b3c773c69e5",
+      "vehicle_truth": 1,
+      "vehicle_matched": 1
+    },
+    {
+      "model": "curriculum",
+      "weather": "HardRainNoon",
+      "sim_s": 8.0,
+      "image_sha256": "0e6e7ef543a34fe18f418ebd0d1e3795b1c271f868b60af9d37ca64288313fc5",
+      "vehicle_truth": 1,
+      "vehicle_matched": 1
+    },
+    {
+      "model": "curriculum",
+      "weather": "HardRainNoon",
+      "sim_s": 8.5,
+      "image_sha256": "097146b7edee907f54becebc7a1ab3a2b5fa7cedd333ce6a4b35f416f254ac43",
+      "vehicle_truth": 1,
+      "vehicle_matched": 1
+    }
+  ],
+  "scope": "Biased development collision frames, fixed checkpoints, no selection or training. Box matching at IoU .5 and confidence .35, not mAP or driving safety."
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "case_id": "pedestrian_S04_ClearNoon_15_footprint_oracle",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_pedestrian_oracle_20261105_v2\\pedestrian_S04_ClearNoon_15_footprint_oracle\\20261105_150236_301612_pedestrian_ClearNoon_footprint_ORACLE",
+    "wall_s": 36.896098375320435,
+    "case": {
+      "id": "pedestrian_S04_ClearNoon_15_footprint_oracle",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18,
+      "scenario-id": "S04",
+      "oracle": true
+    }
+  },
+  {
+    "case_id": "pedestrian_S04_ClearNoon_15_predictive_oracle",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_pedestrian_oracle_20261105_v2\\pedestrian_S04_ClearNoon_15_predictive_oracle\\20261105_150330_165177_pedestrian_ClearNoon_predictive_ORACLE",
+    "wall_s": 37.12545895576477,
+    "case": {
+      "id": "pedestrian_S04_ClearNoon_15_predictive_oracle",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "predictive",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18,
+      "scenario-id": "S04",
+      "oracle": true
+    }
+  },
+  {
+    "case_id": "pedestrian_S04_ClearNoon_20_footprint_oracle",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "geometry_estimation",
+      "hazard_decision"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_pedestrian_oracle_20261105_v2\\pedestrian_S04_ClearNoon_20_footprint_oracle\\20261105_150424_096094_pedestrian_ClearNoon_footprint_ORACLE",
+    "wall_s": 24.64300537109375,
+    "case": {
+      "id": "pedestrian_S04_ClearNoon_20_footprint_oracle",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18,
+      "scenario-id": "S04",
+      "oracle": true
+    }
+  },
+  {
+    "case_id": "pedestrian_S04_ClearNoon_20_predictive_oracle",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_pedestrian_oracle_20261105_v2\\pedestrian_S04_ClearNoon_20_predictive_oracle\\20261105_150504_982617_pedestrian_ClearNoon_predictive_ORACLE",
+    "wall_s": 35.11010980606079,
+    "case": {
+      "id": "pedestrian_S04_ClearNoon_20_predictive_oracle",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18,
+      "scenario-id": "S04",
+      "oracle": true
+    }
+  }
+]

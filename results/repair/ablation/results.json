@@ -1,0 +1,332 @@
+[
+  {
+    "case_id": "curriculum_reference_ClearNoon_15",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [
+      "geometry_estimation"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\curriculum_reference_ClearNoon_15\\20261105_114754_266662_vehicle_crossing_ClearNoon_reference_MODEL",
+    "wall_s": 42.462897300720215,
+    "case": {
+      "id": "curriculum_reference_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "reference",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "curriculum_reference_ClearNoon_20",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "geometry_estimation"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\curriculum_reference_ClearNoon_20\\20261105_114834_192441_vehicle_crossing_ClearNoon_reference_MODEL",
+    "wall_s": 23.437841415405273,
+    "case": {
+      "id": "curriculum_reference_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "reference",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "curriculum_reference_HardRainNoon_15",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [
+      "geometry_estimation"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\curriculum_reference_HardRainNoon_15\\20261105_114857_009359_vehicle_crossing_HardRainNoon_reference_MODEL",
+    "wall_s": 35.11794352531433,
+    "case": {
+      "id": "curriculum_reference_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "reference",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "curriculum_reference_HardRainNoon_20",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\curriculum_reference_HardRainNoon_20\\20261105_114932_840117_vehicle_crossing_HardRainNoon_reference_MODEL",
+    "wall_s": 23.33518671989441,
+    "case": {
+      "id": "curriculum_reference_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "reference",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "curriculum_footprint_ClearNoon_15",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [
+      "geometry_estimation"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\curriculum_footprint_ClearNoon_15\\20261105_114956_147862_vehicle_crossing_ClearNoon_footprint_MODEL",
+    "wall_s": 37.312803506851196,
+    "case": {
+      "id": "curriculum_footprint_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "curriculum_footprint_ClearNoon_20",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [
+      "geometry_estimation"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\curriculum_footprint_ClearNoon_20\\20261105_115032_855448_vehicle_crossing_ClearNoon_footprint_MODEL",
+    "wall_s": 34.10263466835022,
+    "case": {
+      "id": "curriculum_footprint_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "curriculum_footprint_HardRainNoon_15",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\curriculum_footprint_HardRainNoon_15\\20261105_115107_179189_vehicle_crossing_HardRainNoon_footprint_MODEL",
+    "wall_s": 39.49858498573303,
+    "case": {
+      "id": "curriculum_footprint_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "curriculum_footprint_HardRainNoon_20",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\curriculum_footprint_HardRainNoon_20\\20261105_115146_530754_vehicle_crossing_HardRainNoon_footprint_MODEL",
+    "wall_s": 33.350996017456055,
+    "case": {
+      "id": "curriculum_footprint_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "old_mixed_reference_ClearNoon_15",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "geometry_estimation"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\old_mixed_reference_ClearNoon_15\\20261105_115219_909105_vehicle_crossing_ClearNoon_reference_MODEL",
+    "wall_s": 24.692116260528564,
+    "case": {
+      "id": "old_mixed_reference_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "reference",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "old_mixed_reference_ClearNoon_20",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\old_mixed_reference_ClearNoon_20\\20261105_115244_707308_vehicle_crossing_ClearNoon_reference_MODEL",
+    "wall_s": 23.22914457321167,
+    "case": {
+      "id": "old_mixed_reference_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "reference",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "old_mixed_reference_HardRainNoon_15",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\old_mixed_reference_HardRainNoon_15\\20261105_115328_483676_vehicle_crossing_HardRainNoon_reference_MODEL",
+    "wall_s": 31.250038623809814,
+    "case": {
+      "id": "old_mixed_reference_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "reference",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "old_mixed_reference_HardRainNoon_20",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\old_mixed_reference_HardRainNoon_20\\20261105_115357_699764_vehicle_crossing_HardRainNoon_reference_MODEL",
+    "wall_s": 23.521324157714844,
+    "case": {
+      "id": "old_mixed_reference_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "reference",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "old_mixed_footprint_ClearNoon_15",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [
+      "geometry_estimation"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\old_mixed_footprint_ClearNoon_15\\20261105_115420_388653_vehicle_crossing_ClearNoon_footprint_MODEL",
+    "wall_s": 35.55226445198059,
+    "case": {
+      "id": "old_mixed_footprint_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "old_mixed_footprint_ClearNoon_20",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\old_mixed_footprint_ClearNoon_20\\20261105_115456_228751_vehicle_crossing_ClearNoon_footprint_MODEL",
+    "wall_s": 23.274510860443115,
+    "case": {
+      "id": "old_mixed_footprint_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "old_mixed_footprint_HardRainNoon_15",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\old_mixed_footprint_HardRainNoon_15\\20261105_115519_398494_vehicle_crossing_HardRainNoon_footprint_MODEL",
+    "wall_s": 35.12407088279724,
+    "case": {
+      "id": "old_mixed_footprint_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "old_mixed_footprint_HardRainNoon_20",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_ablation_20261105\\old_mixed_footprint_HardRainNoon_20\\20261105_115554_329265_vehicle_crossing_HardRainNoon_footprint_MODEL",
+    "wall_s": 22.128512144088745,
+    "case": {
+      "id": "old_mixed_footprint_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01"
+    }
+  }
+]

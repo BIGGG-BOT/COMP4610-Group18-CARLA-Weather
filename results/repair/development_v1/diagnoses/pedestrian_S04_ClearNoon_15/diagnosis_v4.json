@@ -1,0 +1,56 @@
+{
+  "suspected_modules": [
+    "hazard_decision",
+    "perception"
+  ],
+  "result": "multiple_or_uncertain",
+  "evidence": {
+    "hazard_decision": [
+      {
+        "frame": 1021,
+        "sim_s": 8.05,
+        "reason": "Perception matches visible target, geometry has no large lateral error, predicted footprints overlap, but no hazard"
+      },
+      {
+        "frame": 1022,
+        "sim_s": 8.1,
+        "reason": "Perception matches visible target, geometry has no large lateral error, predicted footprints overlap, but no hazard"
+      },
+      {
+        "frame": 1023,
+        "sim_s": 8.15,
+        "reason": "Perception matches visible target, geometry has no large lateral error, predicted footprints overlap, but no hazard"
+      },
+      {
+        "frame": 1024,
+        "sim_s": 8.200000000000001,
+        "reason": "Perception matches visible target, geometry has no large lateral error, predicted footprints overlap, but no hazard"
+      }
+    ],
+    "perception": [
+      {
+        "frame": 1038,
+        "sim_s": 8.9,
+        "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+      },
+      {
+        "frame": 1039,
+        "sim_s": 8.950000000000001,
+        "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+      },
+      {
+        "frame": 1040,
+        "sim_s": 9.0,
+        "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+      },
+      {
+        "frame": 1041,
+        "sim_s": 9.05,
+        "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+      }
+    ]
+  },
+  "version": 4,
+  "source_sha256": "e21963b0a5b8810036598b6ebc2f05c2d09a9e745eecb3ec3109aef3da6b301a",
+  "scope": "Simulator-assisted post-run observer diagnosis. Direct command contradictions take precedence; other supported candidates are retained together. Geometry evidence must be risk-relevant. No injection answers read; no globally unique causal claim. Natural coupled cases require substitution reruns."
+}

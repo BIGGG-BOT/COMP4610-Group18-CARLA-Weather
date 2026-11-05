@@ -1,0 +1,483 @@
+{
+  "stage": "confirmation",
+  "cases": [
+    {
+      "id": "pedestrian_ClearNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "pedestrian_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "pedestrian_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "pedestrian_HardRainNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "pedestrian_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "pedestrian_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "stationary_vehicle_ClearNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "stationary_vehicle_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "stationary_vehicle_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "stationary_vehicle_HardRainNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "stationary_vehicle_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "stationary_vehicle_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "lead_brake_ClearNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "lead_brake",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "lead_brake_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "lead_brake",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "lead_brake_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "lead_brake",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "lead_brake_HardRainNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "lead_brake",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "lead_brake_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "lead_brake",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "lead_brake_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "lead_brake",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "cut_in_ClearNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "cut_in",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "cut_in_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "cut_in",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "cut_in_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "cut_in",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "cut_in_HardRainNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "cut_in",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "cut_in_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "cut_in",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "cut_in_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "cut_in",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "vehicle_crossing_ClearNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "vehicle_crossing_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "vehicle_crossing_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "vehicle_crossing_HardRainNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "vehicle_crossing_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "vehicle_crossing_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29
+    },
+    {
+      "id": "pedestrian_S04_ClearNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29,
+      "scenario-id": "S04"
+    },
+    {
+      "id": "pedestrian_S04_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29,
+      "scenario-id": "S04"
+    },
+    {
+      "id": "pedestrian_S04_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29,
+      "scenario-id": "S04"
+    },
+    {
+      "id": "pedestrian_S04_HardRainNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29,
+      "scenario-id": "S04"
+    },
+    {
+      "id": "pedestrian_S04_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29,
+      "scenario-id": "S04"
+    },
+    {
+      "id": "pedestrian_S04_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 2,
+      "seed": 29,
+      "scenario-id": "S04"
+    }
+  ],
+  "training_record": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\experiment.json",
+  "interpretation": "Closed-loop evaluation, not driving-policy training; oracle cases explicitly diagnostic only.",
+  "completion": "Historical 68/70m route completion; stationary vehicle task is sustained safe stop; no 98% claim.",
+  "confirmation_rule": "Run only after development review and freeze. Different map/route; seed alone is not independence.",
+  "failure_policy": "Keep every valid negative outcome. After any change, reserve a fresh independent confirmation design.",
+  "route_selection": {
+    "method": "Spawn/actor motion preflight only. Ego stationary; no YOLO, no candidate control or driving outcome used for route selection.",
+    "selected": {
+      "route_offset": 2,
+      "spawn_index": 58,
+      "road_id": 3,
+      "lane_id": 2,
+      "xy": [
+        -77.98506927490234,
+        -30.23978042602539
+      ],
+      "checks": {
+        "pedestrian": {
+          "ok": true,
+          "initial_lateral_m": -3.196312463534788,
+          "last_lateral_m": 4.735943360026511,
+          "max_lateral_m": 4.735943360026511,
+          "longitudinal_span_m": 0.0007152347514036705,
+          "relative_z_m": [
+            0.4540141075849533,
+            0.4540141075849533
+          ]
+        },
+        "stationary_vehicle": {
+          "ok": true,
+          "initial_lateral_m": -0.0005063756613097325,
+          "last_lateral_m": -0.0005063756613097325,
+          "max_lateral_m": -0.0005063756613097325,
+          "longitudinal_span_m": 0.0,
+          "relative_z_m": [
+            -0.5031090676784515,
+            -0.5031090676784515
+          ]
+        },
+        "lead_brake": {
+          "ok": true,
+          "initial_lateral_m": -0.00013514604555187049,
+          "last_lateral_m": 0.00025929934620805284,
+          "max_lateral_m": 0.00025929934620805284,
+          "longitudinal_span_m": 8.87533621947183,
+          "relative_z_m": [
+            -0.49014779925346375,
+            -0.35345926880836487
+          ]
+        },
+        "cut_in": {
+          "ok": true,
+          "initial_lateral_m": 3.4695443733026545,
+          "last_lateral_m": -0.050526681928960926,
+          "max_lateral_m": 3.4695443733026545,
+          "longitudinal_span_m": 18.9299800983813,
+          "relative_z_m": [
+            -0.5896779000759125,
+            -0.3540104925632477
+          ]
+        },
+        "vehicle_crossing": {
+          "ok": true,
+          "initial_lateral_m": -7.941610218989911,
+          "last_lateral_m": 6.913518716535002,
+          "max_lateral_m": 6.913518716535002,
+          "longitudinal_span_m": 0.020072763482893663,
+          "relative_z_m": [
+            -0.505044013261795,
+            -0.4959769546985626
+          ]
+        }
+      }
+    },
+    "previous_route_invalid_at_spawn": true
+  }
+}

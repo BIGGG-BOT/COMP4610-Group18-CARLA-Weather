@@ -1,0 +1,8 @@
+{
+  "suspected_modules": [],
+  "result": "no_supported_fault",
+  "evidence": {},
+  "version": 4,
+  "source_sha256": "e21963b0a5b8810036598b6ebc2f05c2d09a9e745eecb3ec3109aef3da6b301a",
+  "scope": "Simulator-assisted post-run observer diagnosis. Direct command contradictions take precedence; other supported candidates are retained together. Geometry evidence must be risk-relevant. No injection answers read; no globally unique causal claim. Natural coupled cases require substitution reruns."
+}

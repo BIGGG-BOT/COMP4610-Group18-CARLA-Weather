@@ -1,0 +1,33 @@
+{
+  "suspected_modules": [
+    "geometry_estimation"
+  ],
+  "result": "single_supported_module",
+  "evidence": {
+    "geometry_estimation": [
+      {
+        "frame": 788,
+        "sim_s": 4.8500000000000005,
+        "reason": "Matched target lateral error >3m during predicted overlap or near collision, moving ego and no hazard"
+      },
+      {
+        "frame": 789,
+        "sim_s": 4.9,
+        "reason": "Matched target lateral error >3m during predicted overlap or near collision, moving ego and no hazard"
+      },
+      {
+        "frame": 790,
+        "sim_s": 4.95,
+        "reason": "Matched target lateral error >3m during predicted overlap or near collision, moving ego and no hazard"
+      },
+      {
+        "frame": 791,
+        "sim_s": 5.0,
+        "reason": "Matched target lateral error >3m during predicted overlap or near collision, moving ego and no hazard"
+      }
+    ]
+  },
+  "version": 4,
+  "source_sha256": "e21963b0a5b8810036598b6ebc2f05c2d09a9e745eecb3ec3109aef3da6b301a",
+  "scope": "Simulator-assisted post-run observer diagnosis. Direct command contradictions take precedence; other supported candidates are retained together. Geometry evidence must be risk-relevant. No injection answers read; no globally unique causal claim. Natural coupled cases require substitution reruns."
+}

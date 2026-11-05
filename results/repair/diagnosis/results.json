@@ -1,0 +1,1069 @@
+[
+  {
+    "case_id": "oracle_ClearNoon_10_none",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_ClearNoon_10_none\\20261105_142115_711615_stationary_vehicle_ClearNoon_predictive_ORACLE",
+    "wall_s": 30.56049156188965,
+    "case": {
+      "id": "oracle_ClearNoon_10_none",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "none",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_ClearNoon_10_detection_drop",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_ClearNoon_10_detection_drop\\20261105_142200_299664_stationary_vehicle_ClearNoon_predictive_ORACLE",
+    "wall_s": 29.40415382385254,
+    "case": {
+      "id": "oracle_ClearNoon_10_detection_drop",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "detection_drop",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_ClearNoon_10_geometry_bias",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "geometry_estimation"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_ClearNoon_10_geometry_bias\\20261105_142247_111242_stationary_vehicle_ClearNoon_predictive_ORACLE",
+    "wall_s": 29.339998245239258,
+    "case": {
+      "id": "oracle_ClearNoon_10_geometry_bias",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "geometry_bias",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_ClearNoon_10_hazard_clear",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "hazard_decision"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_ClearNoon_10_hazard_clear\\20261105_142333_807734_stationary_vehicle_ClearNoon_predictive_ORACLE",
+    "wall_s": 28.883063554763794,
+    "case": {
+      "id": "oracle_ClearNoon_10_hazard_clear",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "hazard_clear",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_ClearNoon_10_brake_delay",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [
+      "control_execution"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_ClearNoon_10_brake_delay\\20261105_142418_868135_stationary_vehicle_ClearNoon_predictive_ORACLE",
+    "wall_s": 27.66213583946228,
+    "case": {
+      "id": "oracle_ClearNoon_10_brake_delay",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "brake_delay",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_ClearNoon_20_none",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_ClearNoon_20_none\\20261105_142503_761794_stationary_vehicle_ClearNoon_predictive_ORACLE",
+    "wall_s": 24.278636693954468,
+    "case": {
+      "id": "oracle_ClearNoon_20_none",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "none",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_ClearNoon_20_detection_drop",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_ClearNoon_20_detection_drop\\20261105_142545_223567_stationary_vehicle_ClearNoon_predictive_ORACLE",
+    "wall_s": 25.84082841873169,
+    "case": {
+      "id": "oracle_ClearNoon_20_detection_drop",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "detection_drop",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_ClearNoon_20_geometry_bias",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "geometry_estimation"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_ClearNoon_20_geometry_bias\\20261105_142627_947115_stationary_vehicle_ClearNoon_predictive_ORACLE",
+    "wall_s": 25.213252305984497,
+    "case": {
+      "id": "oracle_ClearNoon_20_geometry_bias",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "geometry_bias",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_ClearNoon_20_hazard_clear",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "hazard_decision"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_ClearNoon_20_hazard_clear\\20261105_142711_480224_stationary_vehicle_ClearNoon_predictive_ORACLE",
+    "wall_s": 25.440629959106445,
+    "case": {
+      "id": "oracle_ClearNoon_20_hazard_clear",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "hazard_clear",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_ClearNoon_20_brake_delay",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [
+      "control_execution"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_ClearNoon_20_brake_delay\\20261105_142753_372088_stationary_vehicle_ClearNoon_predictive_ORACLE",
+    "wall_s": 27.038193225860596,
+    "case": {
+      "id": "oracle_ClearNoon_20_brake_delay",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "brake_delay",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_HardRainNoon_10_none",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_HardRainNoon_10_none\\20261105_142837_051650_stationary_vehicle_HardRainNoon_predictive_ORACLE",
+    "wall_s": 24.25647258758545,
+    "case": {
+      "id": "oracle_HardRainNoon_10_none",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "none",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_HardRainNoon_10_detection_drop",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_HardRainNoon_10_detection_drop\\20261105_142917_742116_stationary_vehicle_HardRainNoon_predictive_ORACLE",
+    "wall_s": 28.777714490890503,
+    "case": {
+      "id": "oracle_HardRainNoon_10_detection_drop",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "detection_drop",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_HardRainNoon_10_geometry_bias",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "geometry_estimation"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_HardRainNoon_10_geometry_bias\\20261105_143003_015564_stationary_vehicle_HardRainNoon_predictive_ORACLE",
+    "wall_s": 28.17269778251648,
+    "case": {
+      "id": "oracle_HardRainNoon_10_geometry_bias",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "geometry_bias",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_HardRainNoon_10_hazard_clear",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "hazard_decision"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_HardRainNoon_10_hazard_clear\\20261105_143048_234786_stationary_vehicle_HardRainNoon_predictive_ORACLE",
+    "wall_s": 29.047284603118896,
+    "case": {
+      "id": "oracle_HardRainNoon_10_hazard_clear",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "hazard_clear",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_HardRainNoon_10_brake_delay",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [
+      "control_execution"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_HardRainNoon_10_brake_delay\\20261105_143133_748031_stationary_vehicle_HardRainNoon_predictive_ORACLE",
+    "wall_s": 27.14700961112976,
+    "case": {
+      "id": "oracle_HardRainNoon_10_brake_delay",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "brake_delay",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_HardRainNoon_20_none",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_HardRainNoon_20_none\\20261105_143216_829799_stationary_vehicle_HardRainNoon_predictive_ORACLE",
+    "wall_s": 22.977864027023315,
+    "case": {
+      "id": "oracle_HardRainNoon_20_none",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "none",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_HardRainNoon_20_detection_drop",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_HardRainNoon_20_detection_drop\\20261105_143257_009410_stationary_vehicle_HardRainNoon_predictive_ORACLE",
+    "wall_s": 25.11965537071228,
+    "case": {
+      "id": "oracle_HardRainNoon_20_detection_drop",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "detection_drop",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_HardRainNoon_20_geometry_bias",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "geometry_estimation"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_HardRainNoon_20_geometry_bias\\20261105_143339_962623_stationary_vehicle_HardRainNoon_predictive_ORACLE",
+    "wall_s": 25.21206521987915,
+    "case": {
+      "id": "oracle_HardRainNoon_20_geometry_bias",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "geometry_bias",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_HardRainNoon_20_hazard_clear",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "hazard_decision"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_HardRainNoon_20_hazard_clear\\20261105_143421_520797_stationary_vehicle_HardRainNoon_predictive_ORACLE",
+    "wall_s": 25.02499532699585,
+    "case": {
+      "id": "oracle_HardRainNoon_20_hazard_clear",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "hazard_clear",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "oracle_HardRainNoon_20_brake_delay",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [
+      "control_execution"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\oracle_HardRainNoon_20_brake_delay\\20261105_143503_241525_stationary_vehicle_HardRainNoon_predictive_ORACLE",
+    "wall_s": 27.416093111038208,
+    "case": {
+      "id": "oracle_HardRainNoon_20_brake_delay",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": true,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "brake_delay",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_ClearNoon_10_none",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_ClearNoon_10_none\\20261105_143547_560201_stationary_vehicle_ClearNoon_predictive_MODEL",
+    "wall_s": 23.99380874633789,
+    "case": {
+      "id": "model_ClearNoon_10_none",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "none",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_ClearNoon_10_detection_drop",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_ClearNoon_10_detection_drop\\20261105_143628_468874_stationary_vehicle_ClearNoon_predictive_MODEL",
+    "wall_s": 28.144049167633057,
+    "case": {
+      "id": "model_ClearNoon_10_detection_drop",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "detection_drop",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_ClearNoon_10_geometry_bias",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "geometry_estimation",
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_ClearNoon_10_geometry_bias\\20261105_143713_637190_stationary_vehicle_ClearNoon_predictive_MODEL",
+    "wall_s": 28.784475564956665,
+    "case": {
+      "id": "model_ClearNoon_10_geometry_bias",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "geometry_bias",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_ClearNoon_10_hazard_clear",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "hazard_decision"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_ClearNoon_10_hazard_clear\\20261105_143758_863137_stationary_vehicle_ClearNoon_predictive_MODEL",
+    "wall_s": 28.07313084602356,
+    "case": {
+      "id": "model_ClearNoon_10_hazard_clear",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "hazard_clear",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_ClearNoon_10_brake_delay",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [
+      "control_execution"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_ClearNoon_10_brake_delay\\20261105_143843_402076_stationary_vehicle_ClearNoon_predictive_MODEL",
+    "wall_s": 27.17635941505432,
+    "case": {
+      "id": "model_ClearNoon_10_brake_delay",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "brake_delay",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_ClearNoon_20_none",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_ClearNoon_20_none\\20261105_143927_637931_stationary_vehicle_ClearNoon_predictive_MODEL",
+    "wall_s": 23.45805811882019,
+    "case": {
+      "id": "model_ClearNoon_20_none",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "none",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_ClearNoon_20_detection_drop",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_ClearNoon_20_detection_drop\\20261105_144007_459079_stationary_vehicle_ClearNoon_predictive_MODEL",
+    "wall_s": 24.705683708190918,
+    "case": {
+      "id": "model_ClearNoon_20_detection_drop",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "detection_drop",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_ClearNoon_20_geometry_bias",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "geometry_estimation"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_ClearNoon_20_geometry_bias\\20261105_144048_801583_stationary_vehicle_ClearNoon_predictive_MODEL",
+    "wall_s": 25.484055042266846,
+    "case": {
+      "id": "model_ClearNoon_20_geometry_bias",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "geometry_bias",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_ClearNoon_20_hazard_clear",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "hazard_decision"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_ClearNoon_20_hazard_clear\\20261105_144131_185818_stationary_vehicle_ClearNoon_predictive_MODEL",
+    "wall_s": 24.990654230117798,
+    "case": {
+      "id": "model_ClearNoon_20_hazard_clear",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "hazard_clear",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_ClearNoon_20_brake_delay",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [
+      "control_execution"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_ClearNoon_20_brake_delay\\20261105_144212_050440_stationary_vehicle_ClearNoon_predictive_MODEL",
+    "wall_s": 27.341888189315796,
+    "case": {
+      "id": "model_ClearNoon_20_brake_delay",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "brake_delay",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_HardRainNoon_10_none",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_HardRainNoon_10_none\\20261105_144256_178776_stationary_vehicle_HardRainNoon_predictive_MODEL",
+    "wall_s": 23.928152322769165,
+    "case": {
+      "id": "model_HardRainNoon_10_none",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "none",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_HardRainNoon_10_detection_drop",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_HardRainNoon_10_detection_drop\\20261105_144336_838720_stationary_vehicle_HardRainNoon_predictive_MODEL",
+    "wall_s": 27.970924139022827,
+    "case": {
+      "id": "model_HardRainNoon_10_detection_drop",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "detection_drop",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_HardRainNoon_10_geometry_bias",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "geometry_estimation",
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_HardRainNoon_10_geometry_bias\\20261105_144420_775661_stationary_vehicle_HardRainNoon_predictive_MODEL",
+    "wall_s": 28.435903787612915,
+    "case": {
+      "id": "model_HardRainNoon_10_geometry_bias",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "geometry_bias",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_HardRainNoon_10_hazard_clear",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "hazard_decision"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_HardRainNoon_10_hazard_clear\\20261105_144506_117576_stationary_vehicle_HardRainNoon_predictive_MODEL",
+    "wall_s": 28.180815935134888,
+    "case": {
+      "id": "model_HardRainNoon_10_hazard_clear",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "hazard_clear",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_HardRainNoon_10_brake_delay",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [
+      "control_execution"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_HardRainNoon_10_brake_delay\\20261105_144550_926926_stationary_vehicle_HardRainNoon_predictive_MODEL",
+    "wall_s": 26.994436264038086,
+    "case": {
+      "id": "model_HardRainNoon_10_brake_delay",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "brake_delay",
+      "fault-start": 2.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_HardRainNoon_20_none",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_HardRainNoon_20_none\\20261105_144635_225507_stationary_vehicle_HardRainNoon_predictive_MODEL",
+    "wall_s": 23.305133819580078,
+    "case": {
+      "id": "model_HardRainNoon_20_none",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "none",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_HardRainNoon_20_detection_drop",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_HardRainNoon_20_detection_drop\\20261105_144715_035628_stationary_vehicle_HardRainNoon_predictive_MODEL",
+    "wall_s": 25.492841482162476,
+    "case": {
+      "id": "model_HardRainNoon_20_detection_drop",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "detection_drop",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_HardRainNoon_20_geometry_bias",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "geometry_estimation",
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_HardRainNoon_20_geometry_bias\\20261105_144756_895482_stationary_vehicle_HardRainNoon_predictive_MODEL",
+    "wall_s": 24.8585045337677,
+    "case": {
+      "id": "model_HardRainNoon_20_geometry_bias",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "geometry_bias",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_HardRainNoon_20_hazard_clear",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "hazard_decision"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_HardRainNoon_20_hazard_clear\\20261105_144838_451182_stationary_vehicle_HardRainNoon_predictive_MODEL",
+    "wall_s": 24.97119951248169,
+    "case": {
+      "id": "model_HardRainNoon_20_hazard_clear",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "hazard_clear",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  },
+  {
+    "case_id": "model_HardRainNoon_20_brake_delay",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [
+      "control_execution"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_diagnosis_20261105_v3\\model_HardRainNoon_20_brake_delay\\20261105_144920_135937_stationary_vehicle_HardRainNoon_predictive_MODEL",
+    "wall_s": 27.66124415397644,
+    "case": {
+      "id": "model_HardRainNoon_20_brake_delay",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "predictive",
+      "map": "Town03",
+      "oracle": false,
+      "route-offset": 9,
+      "seed": 71,
+      "fault": "brake_delay",
+      "fault-start": 1.0,
+      "fault-duration": 24.0
+    }
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "suspected_modules": [
+    "geometry_estimation",
+    "hazard_decision"
+  ],
+  "result": "multiple_or_uncertain",
+  "evidence": {
+    "hazard_decision": [
+      {
+        "frame": 848,
+        "sim_s": 5.050000000000001,
+        "reason": "Perception matches visible target, geometry has no large lateral error, predicted footprints overlap, but no hazard"
+      },
+      {
+        "frame": 849,
+        "sim_s": 5.1000000000000005,
+        "reason": "Perception matches visible target, geometry has no large lateral error, predicted footprints overlap, but no hazard"
+      },
+      {
+        "frame": 850,
+        "sim_s": 5.15,
+        "reason": "Perception matches visible target, geometry has no large lateral error, predicted footprints overlap, but no hazard"
+      },
+      {
+        "frame": 851,
+        "sim_s": 5.2,
+        "reason": "Perception matches visible target, geometry has no large lateral error, predicted footprints overlap, but no hazard"
+      }
+    ],
+    "geometry_estimation": [
+      {
+        "frame": 888,
+        "sim_s": 7.050000000000001,
+        "reason": "Matched target lateral error >3m during predicted overlap or near collision, moving ego and no hazard"
+      }
+    ]
+  },
+  "version": 4,
+  "source_sha256": "e21963b0a5b8810036598b6ebc2f05c2d09a9e745eecb3ec3109aef3da6b301a",
+  "scope": "Simulator-assisted post-run observer diagnosis. Direct command contradictions take precedence; other supported candidates are retained together. Geometry evidence must be risk-relevant. No injection answers read; no globally unique causal claim. Natural coupled cases require substitution reruns."
+}

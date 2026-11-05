@@ -1,0 +1,33 @@
+{
+  "suspected_modules": [
+    "perception"
+  ],
+  "result": "single_supported_module",
+  "evidence": {
+    "perception": [
+      {
+        "frame": 1097,
+        "sim_s": 7.0,
+        "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+      },
+      {
+        "frame": 1098,
+        "sim_s": 7.050000000000001,
+        "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+      },
+      {
+        "frame": 1099,
+        "sim_s": 7.1000000000000005,
+        "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+      },
+      {
+        "frame": 1100,
+        "sim_s": 7.15,
+        "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+      }
+    ]
+  },
+  "version": 4,
+  "source_sha256": "e21963b0a5b8810036598b6ebc2f05c2d09a9e745eecb3ec3109aef3da6b301a",
+  "scope": "Simulator-assisted post-run observer diagnosis. Direct command contradictions take precedence; other supported candidates are retained together. Geometry evidence must be risk-relevant. No injection answers read; no globally unique causal claim. Natural coupled cases require substitution reruns."
+}

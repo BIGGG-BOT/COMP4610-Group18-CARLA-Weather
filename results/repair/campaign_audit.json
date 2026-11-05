@@ -1,0 +1,1571 @@
+{
+  "ablation": {
+    "batch": "repair_ablation_20261105",
+    "stage": "ablation",
+    "planned": 16,
+    "valid": 16,
+    "scorer_sha256": "6978d7233ec73771a4aae64221020c63cdbbe19e89fadbf74b7d35a9bc85e70d",
+    "scoring_protocol": "Exact module plus supporting evidence within held-out injection window; all injected cases retained. Coverage counts single-module outputs; false positives count any module on no-injection controls.",
+    "status_counts": {
+      "completed": 8,
+      "collision": 8
+    },
+    "task_success": 8,
+    "collision_trials": 8,
+    "conditions": {
+      "best.pt@c2431c869acc/reference/ClearNoon": {
+        "trials": 2,
+        "completed": 1,
+        "task_success": 1,
+        "collision_trials": 1,
+        "route_completed": 1,
+        "collision": 1
+      },
+      "best.pt@c2431c869acc/reference/HardRainNoon": {
+        "trials": 2,
+        "completed": 1,
+        "task_success": 1,
+        "collision_trials": 1,
+        "route_completed": 1,
+        "collision": 1
+      },
+      "best.pt@c2431c869acc/footprint/ClearNoon": {
+        "trials": 2,
+        "completed": 2,
+        "task_success": 2,
+        "collision_trials": 0,
+        "route_completed": 2
+      },
+      "best.pt@c2431c869acc/footprint/HardRainNoon": {
+        "trials": 2,
+        "completed": 2,
+        "task_success": 2,
+        "collision_trials": 0,
+        "route_completed": 2
+      },
+      "best.pt@420edfd75435/reference/ClearNoon": {
+        "trials": 2,
+        "collision": 2,
+        "task_success": 0,
+        "collision_trials": 2,
+        "route_completed": 0
+      },
+      "best.pt@420edfd75435/reference/HardRainNoon": {
+        "trials": 2,
+        "collision": 2,
+        "task_success": 0,
+        "collision_trials": 2,
+        "route_completed": 0
+      },
+      "best.pt@420edfd75435/footprint/ClearNoon": {
+        "trials": 2,
+        "completed": 1,
+        "task_success": 1,
+        "collision_trials": 1,
+        "route_completed": 1,
+        "collision": 1
+      },
+      "best.pt@420edfd75435/footprint/HardRainNoon": {
+        "trials": 2,
+        "completed": 1,
+        "task_success": 1,
+        "collision_trials": 1,
+        "route_completed": 1,
+        "collision": 1
+      }
+    },
+    "diagnosis_metrics": {},
+    "diagnosis_case_scoring": [],
+    "interaction_engagement": null,
+    "audited_frames": 4652,
+    "audited_capture_samples": 475,
+    "scope": "Observed simulator configurations only. Scripted traffic and map-assisted steering. No learned driving policy, real-road or population-safety claim."
+  },
+  "development_v1": {
+    "batch": "repair_development_20261105",
+    "stage": "development",
+    "planned": 36,
+    "valid": 36,
+    "scorer_sha256": "6978d7233ec73771a4aae64221020c63cdbbe19e89fadbf74b7d35a9bc85e70d",
+    "scoring_protocol": "Exact module plus supporting evidence within held-out injection window; all injected cases retained. Coverage counts single-module outputs; false positives count any module on no-injection controls.",
+    "status_counts": {
+      "completed": 27,
+      "safe_stop": 6,
+      "collision": 3
+    },
+    "task_success": 33,
+    "collision_trials": 3,
+    "conditions": {
+      "best.pt@c2431c869acc/footprint/ClearNoon": {
+        "trials": 18,
+        "completed": 13,
+        "task_success": 16,
+        "collision_trials": 2,
+        "route_completed": 13,
+        "safe_stop": 3,
+        "collision": 2
+      },
+      "best.pt@c2431c869acc/footprint/HardRainNoon": {
+        "trials": 18,
+        "completed": 14,
+        "task_success": 17,
+        "collision_trials": 1,
+        "route_completed": 14,
+        "safe_stop": 3,
+        "collision": 1
+      }
+    },
+    "diagnosis_metrics": {},
+    "diagnosis_case_scoring": [],
+    "interaction_engagement": null,
+    "audited_frames": 18408,
+    "audited_capture_samples": 1854,
+    "scope": "Observed simulator configurations only. Scripted traffic and map-assisted steering. No learned driving policy, real-road or population-safety claim."
+  },
+  "pedestrian_repair": {
+    "batch": "repair_pedestrian_repair_20261105_v2",
+    "stage": "pedestrian_repair",
+    "planned": 4,
+    "valid": 4,
+    "scorer_sha256": "6978d7233ec73771a4aae64221020c63cdbbe19e89fadbf74b7d35a9bc85e70d",
+    "scoring_protocol": "Exact module plus supporting evidence within held-out injection window; all injected cases retained. Coverage counts single-module outputs; false positives count any module on no-injection controls.",
+    "status_counts": {
+      "completed": 4
+    },
+    "task_success": 4,
+    "collision_trials": 0,
+    "conditions": {
+      "best.pt@c2431c869acc/predictive/ClearNoon": {
+        "trials": 2,
+        "completed": 2,
+        "task_success": 2,
+        "collision_trials": 0,
+        "route_completed": 2
+      },
+      "best.pt@c2431c869acc/predictive/HardRainNoon": {
+        "trials": 2,
+        "completed": 2,
+        "task_success": 2,
+        "collision_trials": 0,
+        "route_completed": 2
+      }
+    },
+    "diagnosis_metrics": {},
+    "diagnosis_case_scoring": [],
+    "interaction_engagement": null,
+    "audited_frames": 1857,
+    "audited_capture_samples": 187,
+    "scope": "Observed simulator configurations only. Scripted traffic and map-assisted steering. No learned driving policy, real-road or population-safety claim."
+  },
+  "development": {
+    "batch": "repair_development_20261105_v2",
+    "stage": "development",
+    "planned": 36,
+    "valid": 36,
+    "scorer_sha256": "6978d7233ec73771a4aae64221020c63cdbbe19e89fadbf74b7d35a9bc85e70d",
+    "scoring_protocol": "Exact module plus supporting evidence within held-out injection window; all injected cases retained. Coverage counts single-module outputs; false positives count any module on no-injection controls.",
+    "status_counts": {
+      "completed": 30,
+      "safe_stop": 6
+    },
+    "task_success": 36,
+    "collision_trials": 0,
+    "conditions": {
+      "best.pt@c2431c869acc/predictive/ClearNoon": {
+        "trials": 18,
+        "completed": 15,
+        "task_success": 18,
+        "collision_trials": 0,
+        "route_completed": 15,
+        "safe_stop": 3
+      },
+      "best.pt@c2431c869acc/predictive/HardRainNoon": {
+        "trials": 18,
+        "completed": 15,
+        "task_success": 18,
+        "collision_trials": 0,
+        "route_completed": 15,
+        "safe_stop": 3
+      }
+    },
+    "diagnosis_metrics": {},
+    "diagnosis_case_scoring": [],
+    "interaction_engagement": {
+      "batch": "repair_development_20261105_v2",
+      "checked": 36,
+      "observed": 36,
+      "checks": [
+        {
+          "case_id": "pedestrian_ClearNoon_10",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.1999972213877896,
+          "maximum_directed_lateral_m": 3.2601700170397736,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_ClearNoon_15",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.1999972213877896,
+          "maximum_directed_lateral_m": 3.2601700170397736,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_ClearNoon_20",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.1999972213877896,
+          "maximum_directed_lateral_m": 3.2601700170397736,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_HardRainNoon_10",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.1999972213877896,
+          "maximum_directed_lateral_m": 3.2601700170397736,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_HardRainNoon_15",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.1999972213877896,
+          "maximum_directed_lateral_m": 3.2601700170397736,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_HardRainNoon_20",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.1999972213877896,
+          "maximum_directed_lateral_m": 3.2601700170397736,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "stationary_vehicle_ClearNoon_10",
+          "family": "stationary_vehicle",
+          "interaction_observed": true,
+          "first_lateral_m": 0.24664661661300347,
+          "minimum_lateral_m": 0.03736054910740805,
+          "maximum_lateral_m": 0.24664661661300347,
+          "target_longitudinal_span_m": 7.105427357601002e-15
+        },
+        {
+          "case_id": "stationary_vehicle_ClearNoon_15",
+          "family": "stationary_vehicle",
+          "interaction_observed": true,
+          "first_lateral_m": 0.24664661661300347,
+          "minimum_lateral_m": 0.03052894857073163,
+          "maximum_lateral_m": 0.24664661661300347,
+          "target_longitudinal_span_m": 7.105427357601002e-15
+        },
+        {
+          "case_id": "stationary_vehicle_ClearNoon_20",
+          "family": "stationary_vehicle",
+          "interaction_observed": true,
+          "first_lateral_m": 0.24664661661300347,
+          "minimum_lateral_m": 0.03143481638635848,
+          "maximum_lateral_m": 0.24664661661300347,
+          "target_longitudinal_span_m": 7.105427357601002e-15
+        },
+        {
+          "case_id": "stationary_vehicle_HardRainNoon_10",
+          "family": "stationary_vehicle",
+          "interaction_observed": true,
+          "first_lateral_m": 0.24664661661300347,
+          "minimum_lateral_m": 0.029721978317800435,
+          "maximum_lateral_m": 0.24664661661300347,
+          "target_longitudinal_span_m": 7.105427357601002e-15
+        },
+        {
+          "case_id": "stationary_vehicle_HardRainNoon_15",
+          "family": "stationary_vehicle",
+          "interaction_observed": true,
+          "first_lateral_m": 0.24664661661300347,
+          "minimum_lateral_m": 0.024252744745813182,
+          "maximum_lateral_m": 0.24664661661300347,
+          "target_longitudinal_span_m": 7.105427357601002e-15
+        },
+        {
+          "case_id": "stationary_vehicle_HardRainNoon_20",
+          "family": "stationary_vehicle",
+          "interaction_observed": true,
+          "first_lateral_m": 0.24664661661300347,
+          "minimum_lateral_m": 0.01759975636788358,
+          "maximum_lateral_m": 0.24664661661300347,
+          "target_longitudinal_span_m": 7.105427357601002e-15
+        },
+        {
+          "case_id": "lead_brake_ClearNoon_10",
+          "family": "lead_brake",
+          "interaction_observed": true,
+          "first_lateral_m": 0.24664463011104676,
+          "minimum_lateral_m": -0.022542454792418454,
+          "maximum_lateral_m": 0.24665414160715837,
+          "target_longitudinal_span_m": 70.52335688353953,
+          "trigger_s": 5.25,
+          "brake_plateau_span_m": 3.0524393395126026e-05
+        },
+        {
+          "case_id": "lead_brake_ClearNoon_15",
+          "family": "lead_brake",
+          "interaction_observed": true,
+          "first_lateral_m": 0.24664463011104676,
+          "minimum_lateral_m": -0.021867155622110168,
+          "maximum_lateral_m": 0.24665414160715837,
+          "target_longitudinal_span_m": 68.02384525136847,
+          "trigger_s": 4.25,
+          "brake_plateau_span_m": 3.0524393395126026e-05
+        },
+        {
+          "case_id": "lead_brake_ClearNoon_20",
+          "family": "lead_brake",
+          "interaction_observed": true,
+          "first_lateral_m": 0.24664463011104676,
+          "minimum_lateral_m": -0.025913781987647155,
+          "maximum_lateral_m": 0.24665414160715837,
+          "target_longitudinal_span_m": 70.62334772316517,
+          "trigger_s": 6.550000000000001,
+          "brake_plateau_span_m": 0.0
+        },
+        {
+          "case_id": "lead_brake_HardRainNoon_10",
+          "family": "lead_brake",
+          "interaction_observed": true,
+          "first_lateral_m": 0.24664463011104676,
+          "minimum_lateral_m": -0.02168814344284442,
+          "maximum_lateral_m": 0.24665414160715837,
+          "target_longitudinal_span_m": 68.32378725948978,
+          "trigger_s": 4.45,
+          "brake_plateau_span_m": 6.8189009994057415e-09
+        },
+        {
+          "case_id": "lead_brake_HardRainNoon_15",
+          "family": "lead_brake",
+          "interaction_observed": true,
+          "first_lateral_m": 0.24664463011104676,
+          "minimum_lateral_m": -0.02247925470882217,
+          "maximum_lateral_m": 0.24665414160715837,
+          "target_longitudinal_span_m": 69.72352170562013,
+          "trigger_s": 5.45,
+          "brake_plateau_span_m": 3.051757449412662e-05
+        },
+        {
+          "case_id": "lead_brake_HardRainNoon_20",
+          "family": "lead_brake",
+          "interaction_observed": true,
+          "first_lateral_m": 0.24664463011104676,
+          "minimum_lateral_m": -0.02222367600603503,
+          "maximum_lateral_m": 0.24665414160715837,
+          "target_longitudinal_span_m": 69.6235308728134,
+          "trigger_s": 3.0500000000000003,
+          "brake_plateau_span_m": 3.0517574487021193e-05
+        },
+        {
+          "case_id": "cut_in_ClearNoon_10",
+          "family": "cut_in",
+          "interaction_observed": true,
+          "first_lateral_m": 3.746652551438367,
+          "minimum_lateral_m": -0.07265148505119567,
+          "maximum_lateral_m": 3.7466571571704934,
+          "target_longitudinal_span_m": 76.80089529390122
+        },
+        {
+          "case_id": "cut_in_ClearNoon_15",
+          "family": "cut_in",
+          "interaction_observed": true,
+          "first_lateral_m": 3.746652551438367,
+          "minimum_lateral_m": -0.4982266428165816,
+          "maximum_lateral_m": 3.7466571571704934,
+          "target_longitudinal_span_m": 76.15000231601232
+        },
+        {
+          "case_id": "cut_in_ClearNoon_20",
+          "family": "cut_in",
+          "interaction_observed": true,
+          "first_lateral_m": 3.746652551438367,
+          "minimum_lateral_m": -0.26919467739824965,
+          "maximum_lateral_m": 3.7466571571704934,
+          "target_longitudinal_span_m": 78.08225734450544
+        },
+        {
+          "case_id": "cut_in_HardRainNoon_10",
+          "family": "cut_in",
+          "interaction_observed": true,
+          "first_lateral_m": 3.746652551438367,
+          "minimum_lateral_m": -0.07361309337653932,
+          "maximum_lateral_m": 3.7466571571704934,
+          "target_longitudinal_span_m": 77.19496526242902
+        },
+        {
+          "case_id": "cut_in_HardRainNoon_15",
+          "family": "cut_in",
+          "interaction_observed": true,
+          "first_lateral_m": 3.746652551438367,
+          "minimum_lateral_m": -0.497936280401023,
+          "maximum_lateral_m": 3.7466571571704934,
+          "target_longitudinal_span_m": 77.3026792967147
+        },
+        {
+          "case_id": "cut_in_HardRainNoon_20",
+          "family": "cut_in",
+          "interaction_observed": true,
+          "first_lateral_m": 3.746652551438367,
+          "minimum_lateral_m": -0.2709247857324688,
+          "maximum_lateral_m": 3.7466571571704934,
+          "target_longitudinal_span_m": 72.94061701277998
+        },
+        {
+          "case_id": "vehicle_crossing_ClearNoon_10",
+          "family": "vehicle_crossing",
+          "interaction_observed": true,
+          "first_lateral_m": -7.753002909576315,
+          "minimum_lateral_m": -7.979590606924756,
+          "maximum_lateral_m": 4.232442959777633,
+          "target_longitudinal_span_m": 0.005422929682175948
+        },
+        {
+          "case_id": "vehicle_crossing_ClearNoon_15",
+          "family": "vehicle_crossing",
+          "interaction_observed": true,
+          "first_lateral_m": -7.753002909576315,
+          "minimum_lateral_m": -7.980500897239647,
+          "maximum_lateral_m": 4.232899367225799,
+          "target_longitudinal_span_m": 0.005422929682175948
+        },
+        {
+          "case_id": "vehicle_crossing_ClearNoon_20",
+          "family": "vehicle_crossing",
+          "interaction_observed": true,
+          "first_lateral_m": -7.753002909576315,
+          "minimum_lateral_m": -7.980026390237741,
+          "maximum_lateral_m": 4.238135991727698,
+          "target_longitudinal_span_m": 0.005422929682175948
+        },
+        {
+          "case_id": "vehicle_crossing_HardRainNoon_10",
+          "family": "vehicle_crossing",
+          "interaction_observed": true,
+          "first_lateral_m": -7.753002909576315,
+          "minimum_lateral_m": -7.979590606924756,
+          "maximum_lateral_m": 4.232865950400851,
+          "target_longitudinal_span_m": 0.005422929682175948
+        },
+        {
+          "case_id": "vehicle_crossing_HardRainNoon_15",
+          "family": "vehicle_crossing",
+          "interaction_observed": true,
+          "first_lateral_m": -7.753002909576315,
+          "minimum_lateral_m": -7.980500897239647,
+          "maximum_lateral_m": 4.232377324293873,
+          "target_longitudinal_span_m": 0.005422929682175948
+        },
+        {
+          "case_id": "vehicle_crossing_HardRainNoon_20",
+          "family": "vehicle_crossing",
+          "interaction_observed": true,
+          "first_lateral_m": -7.753002909576315,
+          "minimum_lateral_m": -7.980026390237741,
+          "maximum_lateral_m": 4.237615709612461,
+          "target_longitudinal_span_m": 0.005422929682175948
+        },
+        {
+          "case_id": "pedestrian_S04_ClearNoon_10",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.1999972213877896,
+          "maximum_directed_lateral_m": 3.2601700170397736,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_S04_ClearNoon_15",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.1999972213877896,
+          "maximum_directed_lateral_m": 3.2601700170397736,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_S04_ClearNoon_20",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.1999972213877896,
+          "maximum_directed_lateral_m": 3.2601700170397736,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_S04_HardRainNoon_10",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.1999972213877896,
+          "maximum_directed_lateral_m": 3.2601700170397736,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_S04_HardRainNoon_15",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.1999972213877896,
+          "maximum_directed_lateral_m": 3.2601700170397736,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_S04_HardRainNoon_20",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.1999972213877896,
+          "maximum_directed_lateral_m": 3.2601700170397736,
+          "trigger_logged": true
+        }
+      ],
+      "scope": "Independent actor-state observations validate scenario engagement; never controller inputs."
+    },
+    "audited_frames": 19526,
+    "audited_capture_samples": 1967,
+    "scope": "Observed simulator configurations only. Scripted traffic and map-assisted steering. No learned driving policy, real-road or population-safety claim."
+  },
+  "confirmation": {
+    "batch": "repair_confirmation_20261105_v3",
+    "stage": "confirmation",
+    "planned": 36,
+    "valid": 36,
+    "scorer_sha256": "6978d7233ec73771a4aae64221020c63cdbbe19e89fadbf74b7d35a9bc85e70d",
+    "scoring_protocol": "Exact module plus supporting evidence within held-out injection window; all injected cases retained. Coverage counts single-module outputs; false positives count any module on no-injection controls.",
+    "status_counts": {
+      "completed": 30,
+      "safe_stop": 6
+    },
+    "task_success": 36,
+    "collision_trials": 0,
+    "conditions": {
+      "best.pt@c2431c869acc/predictive/ClearNoon": {
+        "trials": 18,
+        "completed": 15,
+        "task_success": 18,
+        "collision_trials": 0,
+        "route_completed": 15,
+        "safe_stop": 3
+      },
+      "best.pt@c2431c869acc/predictive/HardRainNoon": {
+        "trials": 18,
+        "completed": 15,
+        "task_success": 18,
+        "collision_trials": 0,
+        "route_completed": 15,
+        "safe_stop": 3
+      }
+    },
+    "diagnosis_metrics": {},
+    "diagnosis_case_scoring": [],
+    "interaction_engagement": {
+      "batch": "repair_confirmation_20261105_v3",
+      "checked": 36,
+      "observed": 36,
+      "checks": [
+        {
+          "case_id": "pedestrian_ClearNoon_10",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.2000012947987955,
+          "maximum_directed_lateral_m": 3.2601882215291162,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_ClearNoon_15",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.2000012947987955,
+          "maximum_directed_lateral_m": 3.2601882215291162,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_ClearNoon_20",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.2000012947987955,
+          "maximum_directed_lateral_m": 3.2601882215291162,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_HardRainNoon_10",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.2000012947987955,
+          "maximum_directed_lateral_m": 3.2601882215291162,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_HardRainNoon_15",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.2000012947987955,
+          "maximum_directed_lateral_m": 3.2601882215291162,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_HardRainNoon_20",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.2000012947987955,
+          "maximum_directed_lateral_m": 3.2601882215291162,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "stationary_vehicle_ClearNoon_10",
+          "family": "stationary_vehicle",
+          "interaction_observed": true,
+          "first_lateral_m": 0.03711817628337144,
+          "minimum_lateral_m": 0.004670527890180409,
+          "maximum_lateral_m": 0.037125805649708354,
+          "target_longitudinal_span_m": 9.494077666261092e-06
+        },
+        {
+          "case_id": "stationary_vehicle_ClearNoon_15",
+          "family": "stationary_vehicle",
+          "interaction_observed": true,
+          "first_lateral_m": 0.03711817628337144,
+          "minimum_lateral_m": 0.003583623189097551,
+          "maximum_lateral_m": 0.037125805649708354,
+          "target_longitudinal_span_m": 9.494077666261092e-06
+        },
+        {
+          "case_id": "stationary_vehicle_ClearNoon_20",
+          "family": "stationary_vehicle",
+          "interaction_observed": true,
+          "first_lateral_m": 0.03711817628337144,
+          "minimum_lateral_m": 0.001973437793623134,
+          "maximum_lateral_m": 0.037125805649708354,
+          "target_longitudinal_span_m": 9.494077666261092e-06
+        },
+        {
+          "case_id": "stationary_vehicle_HardRainNoon_10",
+          "family": "stationary_vehicle",
+          "interaction_observed": true,
+          "first_lateral_m": 0.03711817628337144,
+          "minimum_lateral_m": 0.0038061843431727027,
+          "maximum_lateral_m": 0.037125805649708354,
+          "target_longitudinal_span_m": 9.494077666261092e-06
+        },
+        {
+          "case_id": "stationary_vehicle_HardRainNoon_15",
+          "family": "stationary_vehicle",
+          "interaction_observed": true,
+          "first_lateral_m": 0.03711817628337144,
+          "minimum_lateral_m": 0.002877463105839695,
+          "maximum_lateral_m": 0.037125805649708354,
+          "target_longitudinal_span_m": 9.494077666261092e-06
+        },
+        {
+          "case_id": "stationary_vehicle_HardRainNoon_20",
+          "family": "stationary_vehicle",
+          "interaction_observed": true,
+          "first_lateral_m": 0.03711817628337144,
+          "minimum_lateral_m": 0.002927983783630239,
+          "maximum_lateral_m": 0.037125805649708354,
+          "target_longitudinal_span_m": 9.494077666261092e-06
+        },
+        {
+          "case_id": "lead_brake_ClearNoon_10",
+          "family": "lead_brake",
+          "interaction_observed": true,
+          "first_lateral_m": 0.03749064789233625,
+          "minimum_lateral_m": 0.0002859914993358359,
+          "maximum_lateral_m": 0.037517063112668225,
+          "target_longitudinal_span_m": 68.80259277226884,
+          "trigger_s": 6.2,
+          "brake_plateau_span_m": 7.6285473369352985e-06
+        },
+        {
+          "case_id": "lead_brake_ClearNoon_15",
+          "family": "lead_brake",
+          "interaction_observed": true,
+          "first_lateral_m": 0.03749064789233625,
+          "minimum_lateral_m": 0.0012272568290576658,
+          "maximum_lateral_m": 0.037517063112668225,
+          "target_longitudinal_span_m": 70.99596865867774,
+          "trigger_s": 5.6000000000000005,
+          "brake_plateau_span_m": 7.628547344040726e-06
+        },
+        {
+          "case_id": "lead_brake_ClearNoon_20",
+          "family": "lead_brake",
+          "interaction_observed": true,
+          "first_lateral_m": 0.03749064789233625,
+          "minimum_lateral_m": 0.0010479942090011463,
+          "maximum_lateral_m": 0.037517063112668225,
+          "target_longitudinal_span_m": 70.69714091403775,
+          "trigger_s": 5.5,
+          "brake_plateau_span_m": 1.5257094673870597e-05
+        },
+        {
+          "case_id": "lead_brake_HardRainNoon_10",
+          "family": "lead_brake",
+          "interaction_observed": true,
+          "first_lateral_m": 0.03749064789233625,
+          "minimum_lateral_m": 0.0006996942092420966,
+          "maximum_lateral_m": 0.0376516333972674,
+          "target_longitudinal_span_m": 68.5038413963152,
+          "trigger_s": 5.75,
+          "brake_plateau_span_m": 7.6285473369352985e-06
+        },
+        {
+          "case_id": "lead_brake_HardRainNoon_15",
+          "family": "lead_brake",
+          "interaction_observed": true,
+          "first_lateral_m": 0.03749064789233625,
+          "minimum_lateral_m": 0.0007164198136724309,
+          "maximum_lateral_m": 0.0376454644144566,
+          "target_longitudinal_span_m": 67.60658034181233,
+          "trigger_s": 4.7,
+          "brake_plateau_span_m": 1.5257094673870597e-05
+        },
+        {
+          "case_id": "lead_brake_HardRainNoon_20",
+          "family": "lead_brake",
+          "interaction_observed": true,
+          "first_lateral_m": 0.03749064789233625,
+          "minimum_lateral_m": 0.0008066609037662431,
+          "maximum_lateral_m": 0.03763929543164579,
+          "target_longitudinal_span_m": 68.00487733927615,
+          "trigger_s": 6.8500000000000005,
+          "brake_plateau_span_m": 2.2885642017911323e-05
+        },
+        {
+          "case_id": "cut_in_ClearNoon_10",
+          "family": "cut_in",
+          "interaction_observed": true,
+          "first_lateral_m": 3.5374884826116775,
+          "minimum_lateral_m": -1.6546919315012936,
+          "maximum_lateral_m": 3.5375148978320095,
+          "target_longitudinal_span_m": 68.10677414097019
+        },
+        {
+          "case_id": "cut_in_ClearNoon_15",
+          "family": "cut_in",
+          "interaction_observed": true,
+          "first_lateral_m": 3.5374884826116775,
+          "minimum_lateral_m": -1.6905842758623386,
+          "maximum_lateral_m": 3.5375148978320095,
+          "target_longitudinal_span_m": 68.4041208220319
+        },
+        {
+          "case_id": "cut_in_ClearNoon_20",
+          "family": "cut_in",
+          "interaction_observed": true,
+          "first_lateral_m": 3.5374884826116775,
+          "minimum_lateral_m": -1.7070850969852351,
+          "maximum_lateral_m": 3.5375148978320095,
+          "target_longitudinal_span_m": 68.60292915976751
+        },
+        {
+          "case_id": "cut_in_HardRainNoon_10",
+          "family": "cut_in",
+          "interaction_observed": true,
+          "first_lateral_m": 3.5374884826116775,
+          "minimum_lateral_m": -1.6395291858450562,
+          "maximum_lateral_m": 3.5375148978320095,
+          "target_longitudinal_span_m": 67.60889049798584
+        },
+        {
+          "case_id": "cut_in_HardRainNoon_15",
+          "family": "cut_in",
+          "interaction_observed": true,
+          "first_lateral_m": 3.5374884826116775,
+          "minimum_lateral_m": -1.6455114859370568,
+          "maximum_lateral_m": 3.5375148978320095,
+          "target_longitudinal_span_m": 66.91046288862903
+        },
+        {
+          "case_id": "cut_in_HardRainNoon_20",
+          "family": "cut_in",
+          "interaction_observed": true,
+          "first_lateral_m": 3.5374884826116775,
+          "minimum_lateral_m": -1.7070900026312898,
+          "maximum_lateral_m": 3.5375148978320095,
+          "target_longitudinal_span_m": 68.60292915976751
+        },
+        {
+          "case_id": "vehicle_crossing_ClearNoon_10",
+          "family": "vehicle_crossing",
+          "interaction_observed": true,
+          "first_lateral_m": -7.961985129407147,
+          "minimum_lateral_m": -7.997104107156961,
+          "maximum_lateral_m": 24.776452061619562,
+          "target_longitudinal_span_m": 2.368667942149983
+        },
+        {
+          "case_id": "vehicle_crossing_ClearNoon_15",
+          "family": "vehicle_crossing",
+          "interaction_observed": true,
+          "first_lateral_m": -7.961985129407147,
+          "minimum_lateral_m": -7.996661905588931,
+          "maximum_lateral_m": 17.97731842814663,
+          "target_longitudinal_span_m": 1.873014199509825
+        },
+        {
+          "case_id": "vehicle_crossing_ClearNoon_20",
+          "family": "vehicle_crossing",
+          "interaction_observed": true,
+          "first_lateral_m": -7.961985129407147,
+          "minimum_lateral_m": -7.996948336658496,
+          "maximum_lateral_m": 13.123393974887485,
+          "target_longitudinal_span_m": 1.8739202824644394
+        },
+        {
+          "case_id": "vehicle_crossing_HardRainNoon_10",
+          "family": "vehicle_crossing",
+          "interaction_observed": true,
+          "first_lateral_m": -7.961985129407147,
+          "minimum_lateral_m": -7.997104107156961,
+          "maximum_lateral_m": 23.427963837187676,
+          "target_longitudinal_span_m": 2.046403463342486
+        },
+        {
+          "case_id": "vehicle_crossing_HardRainNoon_15",
+          "family": "vehicle_crossing",
+          "interaction_observed": true,
+          "first_lateral_m": -7.961985129407147,
+          "minimum_lateral_m": -7.996661905588931,
+          "maximum_lateral_m": 15.413068602051663,
+          "target_longitudinal_span_m": 1.873014199509818
+        },
+        {
+          "case_id": "vehicle_crossing_HardRainNoon_20",
+          "family": "vehicle_crossing",
+          "interaction_observed": true,
+          "first_lateral_m": -7.961985129407147,
+          "minimum_lateral_m": -7.996948336658496,
+          "maximum_lateral_m": 11.647291572731389,
+          "target_longitudinal_span_m": 1.8482556373651349
+        },
+        {
+          "case_id": "pedestrian_S04_ClearNoon_10",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.2000012947987955,
+          "maximum_directed_lateral_m": 3.2601882215291162,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_S04_ClearNoon_15",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.2000012947987955,
+          "maximum_directed_lateral_m": 3.2601882215291162,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_S04_ClearNoon_20",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.2000012947987955,
+          "maximum_directed_lateral_m": 3.2601882215291162,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_S04_HardRainNoon_10",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.2000012947987955,
+          "maximum_directed_lateral_m": 3.2601882215291162,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_S04_HardRainNoon_15",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.2000012947987955,
+          "maximum_directed_lateral_m": 3.2601882215291162,
+          "trigger_logged": true
+        },
+        {
+          "case_id": "pedestrian_S04_HardRainNoon_20",
+          "family": "pedestrian",
+          "interaction_observed": true,
+          "first_directed_lateral_m": -3.2000012947987955,
+          "maximum_directed_lateral_m": 3.2601882215291162,
+          "trigger_logged": true
+        }
+      ],
+      "scope": "Independent actor-state observations validate scenario engagement; never controller inputs."
+    },
+    "audited_frames": 18324,
+    "audited_capture_samples": 1847,
+    "scope": "Observed simulator configurations only. Scripted traffic and map-assisted steering. No learned driving policy, real-road or population-safety claim."
+  },
+  "diagnosis": {
+    "batch": "repair_diagnosis_20261105_v3",
+    "stage": "diagnosis",
+    "planned": 40,
+    "valid": 40,
+    "scorer_sha256": "6978d7233ec73771a4aae64221020c63cdbbe19e89fadbf74b7d35a9bc85e70d",
+    "scoring_protocol": "Exact module plus supporting evidence within held-out injection window; all injected cases retained. Coverage counts single-module outputs; false positives count any module on no-injection controls.",
+    "status_counts": {
+      "safe_stop": 16,
+      "collision": 24
+    },
+    "task_success": 16,
+    "collision_trials": 24,
+    "conditions": {
+      "best.pt@c2431c869acc/predictive/ClearNoon": {
+        "trials": 20,
+        "safe_stop": 8,
+        "task_success": 8,
+        "collision_trials": 12,
+        "route_completed": 0,
+        "collision": 12
+      },
+      "best.pt@c2431c869acc/predictive/HardRainNoon": {
+        "trials": 20,
+        "safe_stop": 8,
+        "task_success": 8,
+        "collision_trials": 12,
+        "route_completed": 0,
+        "collision": 12
+      }
+    },
+    "diagnosis_metrics": {
+      "oracle_diagnostic": {
+        "fault_counts": {
+          "trials": 16,
+          "exact_correct": 16,
+          "single_supported": 16,
+          "uncertain_or_no_support": 0,
+          "wrong_single": 0,
+          "with_in_window_evidence": 16,
+          "with_observed_interface_signature": 16
+        },
+        "control_counts": {
+          "trials": 4,
+          "false_positive": 0,
+          "negative_correct": 4
+        },
+        "accuracy": 1.0,
+        "single_module_coverage": 1.0,
+        "false_positive_rate": 0.0,
+        "per_fault": {
+          "detection_drop": {
+            "trials": 4,
+            "exact_correct": 4,
+            "single_supported": 4,
+            "uncertain_or_no_support": 0,
+            "wrong_single": 0,
+            "with_in_window_evidence": 4,
+            "with_observed_interface_signature": 4
+          },
+          "geometry_bias": {
+            "trials": 4,
+            "exact_correct": 4,
+            "single_supported": 4,
+            "uncertain_or_no_support": 0,
+            "wrong_single": 0,
+            "with_in_window_evidence": 4,
+            "with_observed_interface_signature": 4
+          },
+          "hazard_clear": {
+            "trials": 4,
+            "exact_correct": 4,
+            "single_supported": 4,
+            "uncertain_or_no_support": 0,
+            "wrong_single": 0,
+            "with_in_window_evidence": 4,
+            "with_observed_interface_signature": 4
+          },
+          "brake_delay": {
+            "trials": 4,
+            "exact_correct": 4,
+            "single_supported": 4,
+            "uncertain_or_no_support": 0,
+            "wrong_single": 0,
+            "with_in_window_evidence": 4,
+            "with_observed_interface_signature": 4
+          }
+        }
+      },
+      "ordinary_model": {
+        "fault_counts": {
+          "trials": 16,
+          "exact_correct": 13,
+          "single_supported": 13,
+          "uncertain_or_no_support": 3,
+          "wrong_single": 0,
+          "with_in_window_evidence": 16,
+          "with_observed_interface_signature": 16
+        },
+        "control_counts": {
+          "trials": 4,
+          "false_positive": 0,
+          "negative_correct": 4
+        },
+        "accuracy": 0.8125,
+        "single_module_coverage": 0.8125,
+        "false_positive_rate": 0.0,
+        "per_fault": {
+          "detection_drop": {
+            "trials": 4,
+            "exact_correct": 4,
+            "single_supported": 4,
+            "uncertain_or_no_support": 0,
+            "wrong_single": 0,
+            "with_in_window_evidence": 4,
+            "with_observed_interface_signature": 4
+          },
+          "geometry_bias": {
+            "trials": 4,
+            "exact_correct": 1,
+            "single_supported": 1,
+            "uncertain_or_no_support": 3,
+            "wrong_single": 0,
+            "with_in_window_evidence": 4,
+            "with_observed_interface_signature": 4
+          },
+          "hazard_clear": {
+            "trials": 4,
+            "exact_correct": 4,
+            "single_supported": 4,
+            "uncertain_or_no_support": 0,
+            "wrong_single": 0,
+            "with_in_window_evidence": 4,
+            "with_observed_interface_signature": 4
+          },
+          "brake_delay": {
+            "trials": 4,
+            "exact_correct": 4,
+            "single_supported": 4,
+            "uncertain_or_no_support": 0,
+            "wrong_single": 0,
+            "with_in_window_evidence": 4,
+            "with_observed_interface_signature": 4
+          }
+        }
+      }
+    },
+    "diagnosis_case_scoring": [
+      {
+        "case_id": "oracle_ClearNoon_10_detection_drop",
+        "source": "oracle_diagnostic",
+        "fault_answer": "detection_drop",
+        "suspected_modules": [
+          "perception"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 197,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "oracle_ClearNoon_10_geometry_bias",
+        "source": "oracle_diagnostic",
+        "fault_answer": "geometry_bias",
+        "suspected_modules": [
+          "geometry_estimation"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 197,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "oracle_ClearNoon_10_hazard_clear",
+        "source": "oracle_diagnostic",
+        "fault_answer": "hazard_clear",
+        "suspected_modules": [
+          "hazard_decision"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 145,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "oracle_ClearNoon_10_brake_delay",
+        "source": "oracle_diagnostic",
+        "fault_answer": "brake_delay",
+        "suspected_modules": [
+          "control_execution"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 123,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "oracle_ClearNoon_20_detection_drop",
+        "source": "oracle_diagnostic",
+        "fault_answer": "detection_drop",
+        "suspected_modules": [
+          "perception"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 119,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "oracle_ClearNoon_20_geometry_bias",
+        "source": "oracle_diagnostic",
+        "fault_answer": "geometry_bias",
+        "suspected_modules": [
+          "geometry_estimation"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 119,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "oracle_ClearNoon_20_hazard_clear",
+        "source": "oracle_diagnostic",
+        "fault_answer": "hazard_clear",
+        "suspected_modules": [
+          "hazard_decision"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 78,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "oracle_ClearNoon_20_brake_delay",
+        "source": "oracle_diagnostic",
+        "fault_answer": "brake_delay",
+        "suspected_modules": [
+          "control_execution"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 144,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "oracle_HardRainNoon_10_detection_drop",
+        "source": "oracle_diagnostic",
+        "fault_answer": "detection_drop",
+        "suspected_modules": [
+          "perception"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 197,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "oracle_HardRainNoon_10_geometry_bias",
+        "source": "oracle_diagnostic",
+        "fault_answer": "geometry_bias",
+        "suspected_modules": [
+          "geometry_estimation"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 197,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "oracle_HardRainNoon_10_hazard_clear",
+        "source": "oracle_diagnostic",
+        "fault_answer": "hazard_clear",
+        "suspected_modules": [
+          "hazard_decision"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 145,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "oracle_HardRainNoon_10_brake_delay",
+        "source": "oracle_diagnostic",
+        "fault_answer": "brake_delay",
+        "suspected_modules": [
+          "control_execution"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 123,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "oracle_HardRainNoon_20_detection_drop",
+        "source": "oracle_diagnostic",
+        "fault_answer": "detection_drop",
+        "suspected_modules": [
+          "perception"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 119,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "oracle_HardRainNoon_20_geometry_bias",
+        "source": "oracle_diagnostic",
+        "fault_answer": "geometry_bias",
+        "suspected_modules": [
+          "geometry_estimation"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 119,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "oracle_HardRainNoon_20_hazard_clear",
+        "source": "oracle_diagnostic",
+        "fault_answer": "hazard_clear",
+        "suspected_modules": [
+          "hazard_decision"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 78,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "oracle_HardRainNoon_20_brake_delay",
+        "source": "oracle_diagnostic",
+        "fault_answer": "brake_delay",
+        "suspected_modules": [
+          "control_execution"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 144,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_ClearNoon_10_detection_drop",
+        "source": "ordinary_model",
+        "fault_answer": "detection_drop",
+        "suspected_modules": [
+          "perception"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 197,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_ClearNoon_10_geometry_bias",
+        "source": "ordinary_model",
+        "fault_answer": "geometry_bias",
+        "suspected_modules": [
+          "geometry_estimation",
+          "perception"
+        ],
+        "exact_label_and_in_window_evidence": false,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 198,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_ClearNoon_10_hazard_clear",
+        "source": "ordinary_model",
+        "fault_answer": "hazard_clear",
+        "suspected_modules": [
+          "hazard_decision"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 153,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_ClearNoon_10_brake_delay",
+        "source": "ordinary_model",
+        "fault_answer": "brake_delay",
+        "suspected_modules": [
+          "control_execution"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 124,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_ClearNoon_20_detection_drop",
+        "source": "ordinary_model",
+        "fault_answer": "detection_drop",
+        "suspected_modules": [
+          "perception"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 119,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_ClearNoon_20_geometry_bias",
+        "source": "ordinary_model",
+        "fault_answer": "geometry_bias",
+        "suspected_modules": [
+          "geometry_estimation"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 119,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_ClearNoon_20_hazard_clear",
+        "source": "ordinary_model",
+        "fault_answer": "hazard_clear",
+        "suspected_modules": [
+          "hazard_decision"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 82,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_ClearNoon_20_brake_delay",
+        "source": "ordinary_model",
+        "fault_answer": "brake_delay",
+        "suspected_modules": [
+          "control_execution"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 146,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_HardRainNoon_10_detection_drop",
+        "source": "ordinary_model",
+        "fault_answer": "detection_drop",
+        "suspected_modules": [
+          "perception"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 197,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_HardRainNoon_10_geometry_bias",
+        "source": "ordinary_model",
+        "fault_answer": "geometry_bias",
+        "suspected_modules": [
+          "geometry_estimation",
+          "perception"
+        ],
+        "exact_label_and_in_window_evidence": false,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 196,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_HardRainNoon_10_hazard_clear",
+        "source": "ordinary_model",
+        "fault_answer": "hazard_clear",
+        "suspected_modules": [
+          "hazard_decision"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 151,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_HardRainNoon_10_brake_delay",
+        "source": "ordinary_model",
+        "fault_answer": "brake_delay",
+        "suspected_modules": [
+          "control_execution"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 125,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_HardRainNoon_20_detection_drop",
+        "source": "ordinary_model",
+        "fault_answer": "detection_drop",
+        "suspected_modules": [
+          "perception"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 119,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_HardRainNoon_20_geometry_bias",
+        "source": "ordinary_model",
+        "fault_answer": "geometry_bias",
+        "suspected_modules": [
+          "geometry_estimation",
+          "perception"
+        ],
+        "exact_label_and_in_window_evidence": false,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 118,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_HardRainNoon_20_hazard_clear",
+        "source": "ordinary_model",
+        "fault_answer": "hazard_clear",
+        "suspected_modules": [
+          "hazard_decision"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 81,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      },
+      {
+        "case_id": "model_HardRainNoon_20_brake_delay",
+        "source": "ordinary_model",
+        "fault_answer": "brake_delay",
+        "suspected_modules": [
+          "control_execution"
+        ],
+        "exact_label_and_in_window_evidence": true,
+        "in_window_evidence_entries": 4,
+        "observed_interface_signature_frames_or_boxes": 148,
+        "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+      }
+    ],
+    "interaction_engagement": null,
+    "audited_frames": 6974,
+    "audited_capture_samples": 710,
+    "scope": "Observed simulator configurations only. Scripted traffic and map-assisted steering. No learned driving policy, real-road or population-safety claim."
+  },
+  "natural_workflow": {
+    "batch": "repair_natural_workflow_20261105_v2",
+    "stage": "natural_workflow",
+    "planned": 16,
+    "valid": 16,
+    "scorer_sha256": "6978d7233ec73771a4aae64221020c63cdbbe19e89fadbf74b7d35a9bc85e70d",
+    "scoring_protocol": "Exact module plus supporting evidence within held-out injection window; all injected cases retained. Coverage counts single-module outputs; false positives count any module on no-injection controls.",
+    "status_counts": {
+      "collision": 8,
+      "completed": 8
+    },
+    "task_success": 8,
+    "collision_trials": 8,
+    "conditions": {
+      "best.pt@420edfd75435/reference/ClearNoon": {
+        "trials": 2,
+        "collision": 1,
+        "task_success": 1,
+        "collision_trials": 1,
+        "route_completed": 1,
+        "completed": 1
+      },
+      "best.pt@420edfd75435/hold/ClearNoon": {
+        "trials": 2,
+        "collision": 1,
+        "task_success": 1,
+        "collision_trials": 1,
+        "route_completed": 1,
+        "completed": 1
+      },
+      "best.pt@420edfd75435/footprint/ClearNoon": {
+        "trials": 2,
+        "completed": 2,
+        "task_success": 2,
+        "collision_trials": 0,
+        "route_completed": 2
+      },
+      "best.pt@c2431c869acc/reference/ClearNoon": {
+        "trials": 1,
+        "completed": 1,
+        "task_success": 1,
+        "collision_trials": 0,
+        "route_completed": 1
+      },
+      "best.pt@c2431c869acc/footprint/ClearNoon": {
+        "trials": 1,
+        "completed": 1,
+        "task_success": 1,
+        "collision_trials": 0,
+        "route_completed": 1
+      },
+      "best.pt@420edfd75435/reference/HardRainNoon": {
+        "trials": 2,
+        "collision": 2,
+        "task_success": 0,
+        "collision_trials": 2,
+        "route_completed": 0
+      },
+      "best.pt@420edfd75435/hold/HardRainNoon": {
+        "trials": 2,
+        "collision": 2,
+        "task_success": 0,
+        "collision_trials": 2,
+        "route_completed": 0
+      },
+      "best.pt@420edfd75435/footprint/HardRainNoon": {
+        "trials": 2,
+        "collision": 1,
+        "task_success": 1,
+        "collision_trials": 1,
+        "route_completed": 1,
+        "completed": 1
+      },
+      "best.pt@c2431c869acc/reference/HardRainNoon": {
+        "trials": 1,
+        "collision": 1,
+        "task_success": 0,
+        "collision_trials": 1,
+        "route_completed": 0
+      },
+      "best.pt@c2431c869acc/footprint/HardRainNoon": {
+        "trials": 1,
+        "completed": 1,
+        "task_success": 1,
+        "collision_trials": 0,
+        "route_completed": 1
+      }
+    },
+    "diagnosis_metrics": {},
+    "diagnosis_case_scoring": [],
+    "interaction_engagement": null,
+    "audited_frames": 4552,
+    "audited_capture_samples": 466,
+    "scope": "Observed simulator configurations only. Scripted traffic and map-assisted steering. No learned driving policy, real-road or population-safety claim."
+  },
+  "pedestrian_oracle": {
+    "batch": "repair_pedestrian_oracle_20261105_v2",
+    "stage": "pedestrian_oracle",
+    "planned": 4,
+    "valid": 4,
+    "scorer_sha256": "6978d7233ec73771a4aae64221020c63cdbbe19e89fadbf74b7d35a9bc85e70d",
+    "scoring_protocol": "Exact module plus supporting evidence within held-out injection window; all injected cases retained. Coverage counts single-module outputs; false positives count any module on no-injection controls.",
+    "status_counts": {
+      "completed": 3,
+      "collision": 1
+    },
+    "task_success": 3,
+    "collision_trials": 1,
+    "conditions": {
+      "best.pt@c2431c869acc/footprint/ClearNoon": {
+        "trials": 2,
+        "completed": 1,
+        "task_success": 1,
+        "collision_trials": 1,
+        "route_completed": 1,
+        "collision": 1
+      },
+      "best.pt@c2431c869acc/predictive/ClearNoon": {
+        "trials": 2,
+        "completed": 2,
+        "task_success": 2,
+        "collision_trials": 0,
+        "route_completed": 2
+      }
+    },
+    "diagnosis_metrics": {},
+    "diagnosis_case_scoring": [],
+    "interaction_engagement": null,
+    "audited_frames": 1519,
+    "audited_capture_samples": 153,
+    "scope": "Observed simulator configurations only. Scripted traffic and map-assisted steering. No learned driving policy, real-road or population-safety claim."
+  }
+}

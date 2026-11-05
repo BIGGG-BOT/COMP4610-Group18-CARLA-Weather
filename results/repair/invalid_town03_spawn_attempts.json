@@ -1,0 +1,56 @@
+[
+  {
+    "case_id": "pedestrian_ClearNoon_10",
+    "status": "error",
+    "error": "AssertionError(\"RuntimeError('Spawn failed because of collision at spawn position')\")",
+    "case": {
+      "id": "pedestrian_ClearNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 0,
+      "seed": 29
+    },
+    "wall_s": 44.273751974105835,
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_confirmation_20261105_v2\\pedestrian_ClearNoon_10"
+  },
+  {
+    "case_id": "pedestrian_ClearNoon_10",
+    "status": "error",
+    "error": "AssertionError(\"RuntimeError('Spawn failed because of collision at spawn position')\")",
+    "case": {
+      "id": "pedestrian_ClearNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 0,
+      "seed": 29
+    },
+    "wall_s": 41.665361404418945,
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_confirmation_20261105_v2\\pedestrian_ClearNoon_10"
+  },
+  {
+    "case_id": "pedestrian_ClearNoon_10",
+    "status": "error",
+    "error": "AssertionError(\"RuntimeError('Spawn failed because of collision at spawn position')\")",
+    "case": {
+      "id": "pedestrian_ClearNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "predictive",
+      "map": "Town03",
+      "route-offset": 0,
+      "seed": 29
+    },
+    "wall_s": 35.63718628883362,
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_confirmation_20261105_v2\\pedestrian_ClearNoon_10"
+  }
+]

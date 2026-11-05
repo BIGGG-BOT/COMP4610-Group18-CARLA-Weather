@@ -24,6 +24,13 @@ development_runs/
 oracle_runs/
 workflow_runs/
 capture_runs/
+repair_runs/
+repair_training/
+repair_asset_checksums.json
+run_checksums.json
+video_derivations.json
+training_checksums.json
+collision_checksums.json
 training_runs/
 outputs/
 downloads/

@@ -1,0 +1,541 @@
+{
+  "batch": "repair_diagnosis_20261105_v3",
+  "stage": "diagnosis",
+  "planned": 40,
+  "valid": 40,
+  "scorer_sha256": "6978d7233ec73771a4aae64221020c63cdbbe19e89fadbf74b7d35a9bc85e70d",
+  "scoring_protocol": "Exact module plus supporting evidence within held-out injection window; all injected cases retained. Coverage counts single-module outputs; false positives count any module on no-injection controls.",
+  "status_counts": {
+    "safe_stop": 16,
+    "collision": 24
+  },
+  "task_success": 16,
+  "collision_trials": 24,
+  "conditions": {
+    "best.pt@c2431c869acc/predictive/ClearNoon": {
+      "trials": 20,
+      "safe_stop": 8,
+      "task_success": 8,
+      "collision_trials": 12,
+      "route_completed": 0,
+      "collision": 12
+    },
+    "best.pt@c2431c869acc/predictive/HardRainNoon": {
+      "trials": 20,
+      "safe_stop": 8,
+      "task_success": 8,
+      "collision_trials": 12,
+      "route_completed": 0,
+      "collision": 12
+    }
+  },
+  "diagnosis_metrics": {
+    "oracle_diagnostic": {
+      "fault_counts": {
+        "trials": 16,
+        "exact_correct": 16,
+        "single_supported": 16,
+        "uncertain_or_no_support": 0,
+        "wrong_single": 0,
+        "with_in_window_evidence": 16,
+        "with_observed_interface_signature": 16
+      },
+      "control_counts": {
+        "trials": 4,
+        "false_positive": 0,
+        "negative_correct": 4
+      },
+      "accuracy": 1.0,
+      "single_module_coverage": 1.0,
+      "false_positive_rate": 0.0,
+      "per_fault": {
+        "detection_drop": {
+          "trials": 4,
+          "exact_correct": 4,
+          "single_supported": 4,
+          "uncertain_or_no_support": 0,
+          "wrong_single": 0,
+          "with_in_window_evidence": 4,
+          "with_observed_interface_signature": 4
+        },
+        "geometry_bias": {
+          "trials": 4,
+          "exact_correct": 4,
+          "single_supported": 4,
+          "uncertain_or_no_support": 0,
+          "wrong_single": 0,
+          "with_in_window_evidence": 4,
+          "with_observed_interface_signature": 4
+        },
+        "hazard_clear": {
+          "trials": 4,
+          "exact_correct": 4,
+          "single_supported": 4,
+          "uncertain_or_no_support": 0,
+          "wrong_single": 0,
+          "with_in_window_evidence": 4,
+          "with_observed_interface_signature": 4
+        },
+        "brake_delay": {
+          "trials": 4,
+          "exact_correct": 4,
+          "single_supported": 4,
+          "uncertain_or_no_support": 0,
+          "wrong_single": 0,
+          "with_in_window_evidence": 4,
+          "with_observed_interface_signature": 4
+        }
+      }
+    },
+    "ordinary_model": {
+      "fault_counts": {
+        "trials": 16,
+        "exact_correct": 13,
+        "single_supported": 13,
+        "uncertain_or_no_support": 3,
+        "wrong_single": 0,
+        "with_in_window_evidence": 16,
+        "with_observed_interface_signature": 16
+      },
+      "control_counts": {
+        "trials": 4,
+        "false_positive": 0,
+        "negative_correct": 4
+      },
+      "accuracy": 0.8125,
+      "single_module_coverage": 0.8125,
+      "false_positive_rate": 0.0,
+      "per_fault": {
+        "detection_drop": {
+          "trials": 4,
+          "exact_correct": 4,
+          "single_supported": 4,
+          "uncertain_or_no_support": 0,
+          "wrong_single": 0,
+          "with_in_window_evidence": 4,
+          "with_observed_interface_signature": 4
+        },
+        "geometry_bias": {
+          "trials": 4,
+          "exact_correct": 1,
+          "single_supported": 1,
+          "uncertain_or_no_support": 3,
+          "wrong_single": 0,
+          "with_in_window_evidence": 4,
+          "with_observed_interface_signature": 4
+        },
+        "hazard_clear": {
+          "trials": 4,
+          "exact_correct": 4,
+          "single_supported": 4,
+          "uncertain_or_no_support": 0,
+          "wrong_single": 0,
+          "with_in_window_evidence": 4,
+          "with_observed_interface_signature": 4
+        },
+        "brake_delay": {
+          "trials": 4,
+          "exact_correct": 4,
+          "single_supported": 4,
+          "uncertain_or_no_support": 0,
+          "wrong_single": 0,
+          "with_in_window_evidence": 4,
+          "with_observed_interface_signature": 4
+        }
+      }
+    }
+  },
+  "diagnosis_case_scoring": [
+    {
+      "case_id": "oracle_ClearNoon_10_detection_drop",
+      "source": "oracle_diagnostic",
+      "fault_answer": "detection_drop",
+      "suspected_modules": [
+        "perception"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 197,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "oracle_ClearNoon_10_geometry_bias",
+      "source": "oracle_diagnostic",
+      "fault_answer": "geometry_bias",
+      "suspected_modules": [
+        "geometry_estimation"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 197,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "oracle_ClearNoon_10_hazard_clear",
+      "source": "oracle_diagnostic",
+      "fault_answer": "hazard_clear",
+      "suspected_modules": [
+        "hazard_decision"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 145,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "oracle_ClearNoon_10_brake_delay",
+      "source": "oracle_diagnostic",
+      "fault_answer": "brake_delay",
+      "suspected_modules": [
+        "control_execution"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 123,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "oracle_ClearNoon_20_detection_drop",
+      "source": "oracle_diagnostic",
+      "fault_answer": "detection_drop",
+      "suspected_modules": [
+        "perception"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 119,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "oracle_ClearNoon_20_geometry_bias",
+      "source": "oracle_diagnostic",
+      "fault_answer": "geometry_bias",
+      "suspected_modules": [
+        "geometry_estimation"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 119,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "oracle_ClearNoon_20_hazard_clear",
+      "source": "oracle_diagnostic",
+      "fault_answer": "hazard_clear",
+      "suspected_modules": [
+        "hazard_decision"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 78,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "oracle_ClearNoon_20_brake_delay",
+      "source": "oracle_diagnostic",
+      "fault_answer": "brake_delay",
+      "suspected_modules": [
+        "control_execution"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 144,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "oracle_HardRainNoon_10_detection_drop",
+      "source": "oracle_diagnostic",
+      "fault_answer": "detection_drop",
+      "suspected_modules": [
+        "perception"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 197,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "oracle_HardRainNoon_10_geometry_bias",
+      "source": "oracle_diagnostic",
+      "fault_answer": "geometry_bias",
+      "suspected_modules": [
+        "geometry_estimation"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 197,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "oracle_HardRainNoon_10_hazard_clear",
+      "source": "oracle_diagnostic",
+      "fault_answer": "hazard_clear",
+      "suspected_modules": [
+        "hazard_decision"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 145,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "oracle_HardRainNoon_10_brake_delay",
+      "source": "oracle_diagnostic",
+      "fault_answer": "brake_delay",
+      "suspected_modules": [
+        "control_execution"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 123,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "oracle_HardRainNoon_20_detection_drop",
+      "source": "oracle_diagnostic",
+      "fault_answer": "detection_drop",
+      "suspected_modules": [
+        "perception"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 119,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "oracle_HardRainNoon_20_geometry_bias",
+      "source": "oracle_diagnostic",
+      "fault_answer": "geometry_bias",
+      "suspected_modules": [
+        "geometry_estimation"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 119,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "oracle_HardRainNoon_20_hazard_clear",
+      "source": "oracle_diagnostic",
+      "fault_answer": "hazard_clear",
+      "suspected_modules": [
+        "hazard_decision"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 78,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "oracle_HardRainNoon_20_brake_delay",
+      "source": "oracle_diagnostic",
+      "fault_answer": "brake_delay",
+      "suspected_modules": [
+        "control_execution"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 144,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_ClearNoon_10_detection_drop",
+      "source": "ordinary_model",
+      "fault_answer": "detection_drop",
+      "suspected_modules": [
+        "perception"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 197,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_ClearNoon_10_geometry_bias",
+      "source": "ordinary_model",
+      "fault_answer": "geometry_bias",
+      "suspected_modules": [
+        "geometry_estimation",
+        "perception"
+      ],
+      "exact_label_and_in_window_evidence": false,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 198,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_ClearNoon_10_hazard_clear",
+      "source": "ordinary_model",
+      "fault_answer": "hazard_clear",
+      "suspected_modules": [
+        "hazard_decision"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 153,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_ClearNoon_10_brake_delay",
+      "source": "ordinary_model",
+      "fault_answer": "brake_delay",
+      "suspected_modules": [
+        "control_execution"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 124,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_ClearNoon_20_detection_drop",
+      "source": "ordinary_model",
+      "fault_answer": "detection_drop",
+      "suspected_modules": [
+        "perception"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 119,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_ClearNoon_20_geometry_bias",
+      "source": "ordinary_model",
+      "fault_answer": "geometry_bias",
+      "suspected_modules": [
+        "geometry_estimation"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 119,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_ClearNoon_20_hazard_clear",
+      "source": "ordinary_model",
+      "fault_answer": "hazard_clear",
+      "suspected_modules": [
+        "hazard_decision"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 82,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_ClearNoon_20_brake_delay",
+      "source": "ordinary_model",
+      "fault_answer": "brake_delay",
+      "suspected_modules": [
+        "control_execution"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 146,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_HardRainNoon_10_detection_drop",
+      "source": "ordinary_model",
+      "fault_answer": "detection_drop",
+      "suspected_modules": [
+        "perception"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 197,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_HardRainNoon_10_geometry_bias",
+      "source": "ordinary_model",
+      "fault_answer": "geometry_bias",
+      "suspected_modules": [
+        "geometry_estimation",
+        "perception"
+      ],
+      "exact_label_and_in_window_evidence": false,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 196,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_HardRainNoon_10_hazard_clear",
+      "source": "ordinary_model",
+      "fault_answer": "hazard_clear",
+      "suspected_modules": [
+        "hazard_decision"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 151,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_HardRainNoon_10_brake_delay",
+      "source": "ordinary_model",
+      "fault_answer": "brake_delay",
+      "suspected_modules": [
+        "control_execution"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 125,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_HardRainNoon_20_detection_drop",
+      "source": "ordinary_model",
+      "fault_answer": "detection_drop",
+      "suspected_modules": [
+        "perception"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 119,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_HardRainNoon_20_geometry_bias",
+      "source": "ordinary_model",
+      "fault_answer": "geometry_bias",
+      "suspected_modules": [
+        "geometry_estimation",
+        "perception"
+      ],
+      "exact_label_and_in_window_evidence": false,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 118,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_HardRainNoon_20_hazard_clear",
+      "source": "ordinary_model",
+      "fault_answer": "hazard_clear",
+      "suspected_modules": [
+        "hazard_decision"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 81,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    },
+    {
+      "case_id": "model_HardRainNoon_20_brake_delay",
+      "source": "ordinary_model",
+      "fault_answer": "brake_delay",
+      "suspected_modules": [
+        "control_execution"
+      ],
+      "exact_label_and_in_window_evidence": true,
+      "in_window_evidence_entries": 4,
+      "observed_interface_signature_frames_or_boxes": 148,
+      "signature_scope": "For model detection_drop, zero post-interface output with a visible class is an observed signature; it alone cannot prove the pre-drop detector would have produced a box. Oracle input is known visible truth."
+    }
+  ],
+  "interaction_engagement": null,
+  "audited_frames": 6974,
+  "audited_capture_samples": 710,
+  "scope": "Observed simulator configurations only. Scripted traffic and map-assisted steering. No learned driving policy, real-road or population-safety claim."
+}

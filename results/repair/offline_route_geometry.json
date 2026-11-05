@@ -1,0 +1,116 @@
+[
+  {
+    "town": "Town01",
+    "opendrive_sha256": "97a7f6ac67812567e5c8ee0599cd823b23f80f30f3f97c502212e38b72e2b709",
+    "valid_straight_70m_waypoint_starts": 1202,
+    "sample": [
+      {
+        "road_id": 1,
+        "lane_id": -1,
+        "s": 2.220446049250313e-15,
+        "start_xyz": [
+          325.6310729980469,
+          -2.011321544647217,
+          0.0
+        ]
+      },
+      {
+        "road_id": 1,
+        "lane_id": -1,
+        "s": 2.000000000000002,
+        "start_xyz": [
+          323.6310729980469,
+          -2.0123839378356934,
+          0.0
+        ]
+      },
+      {
+        "road_id": 1,
+        "lane_id": -1,
+        "s": 4.000000000000002,
+        "start_xyz": [
+          321.6310729980469,
+          -2.01344633102417,
+          0.0
+        ]
+      }
+    ],
+    "scope": "Road geometry only; actual simulator spawn availability and physical scene still require live validation."
+  },
+  {
+    "town": "Town03",
+    "opendrive_sha256": "abf177bcd9b66cfefb7ac4919f6456815f1384f4229f1343c8a6a90bbb7713c9",
+    "valid_straight_70m_waypoint_starts": 482,
+    "sample": [
+      {
+        "road_id": 3,
+        "lane_id": -2,
+        "s": 2.220446049250313e-15,
+        "start_xyz": [
+          -88.70565795898438,
+          -124.90894317626953,
+          -0.06209462508559227
+        ]
+      },
+      {
+        "road_id": 3,
+        "lane_id": -1,
+        "s": 2.220446049250313e-15,
+        "start_xyz": [
+          -85.20567321777344,
+          -124.91848754882812,
+          -0.06209462508559227
+        ]
+      },
+      {
+        "road_id": 3,
+        "lane_id": -2,
+        "s": 2.000000000000002,
+        "start_xyz": [
+          -88.70020294189453,
+          -122.90895080566406,
+          -0.0830678939819336
+        ]
+      }
+    ],
+    "scope": "Road geometry only; actual simulator spawn availability and physical scene still require live validation."
+  },
+  {
+    "town": "Town04",
+    "opendrive_sha256": "4dddd1560ab7812b0e89cd4a523d8b6f2b93947eafb496d9eeb83cc772116c85",
+    "valid_straight_70m_waypoint_starts": 2486,
+    "sample": [
+      {
+        "road_id": 6,
+        "lane_id": -4,
+        "s": 2.220446049250313e-15,
+        "start_xyz": [
+          -514.2296752929688,
+          177.521728515625,
+          0.0
+        ]
+      },
+      {
+        "road_id": 6,
+        "lane_id": -3,
+        "s": 2.220446049250313e-15,
+        "start_xyz": [
+          -510.729736328125,
+          177.54356384277344,
+          0.0
+        ]
+      },
+      {
+        "road_id": 6,
+        "lane_id": -2,
+        "s": 2.220446049250313e-15,
+        "start_xyz": [
+          -507.2298278808594,
+          177.56539916992188,
+          0.0
+        ]
+      }
+    ],
+    "scope": "Road geometry only; actual simulator spawn availability and physical scene still require live validation."
+  }
+]

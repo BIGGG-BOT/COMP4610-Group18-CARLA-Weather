@@ -1,0 +1,333 @@
+[
+  {
+    "case_id": "source0_source_repeat",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "hazard_decision",
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_source_repeat\\20261105_145012_210917_vehicle_crossing_ClearNoon_reference_MODEL",
+    "wall_s": 26.1277973651886,
+    "case": {
+      "id": "source0_source_repeat",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "reference",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "source0_visible_mask_same_controller",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_visible_mask_same_controller\\20261105_145055_094608_vehicle_crossing_ClearNoon_reference_ORACLE",
+    "wall_s": 34.51676964759827,
+    "case": {
+      "id": "source0_visible_mask_same_controller",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "reference",
+      "map": "Town01",
+      "oracle": true
+    }
+  },
+  {
+    "case_id": "source0_source_model_center_hold",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "hazard_decision",
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_source_model_center_hold\\20261105_145145_924347_vehicle_crossing_ClearNoon_hold_MODEL",
+    "wall_s": 25.39682126045227,
+    "case": {
+      "id": "source0_source_model_center_hold",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "hold",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "source0_visible_mask_center_hold",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_visible_mask_center_hold\\20261105_145227_593578_vehicle_crossing_ClearNoon_hold_ORACLE",
+    "wall_s": 34.941234827041626,
+    "case": {
+      "id": "source0_visible_mask_center_hold",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "hold",
+      "map": "Town01",
+      "oracle": true
+    }
+  },
+  {
+    "case_id": "source0_source_model_footprint",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_source_model_footprint\\20261105_145318_874701_vehicle_crossing_ClearNoon_footprint_MODEL",
+    "wall_s": 34.864227533340454,
+    "case": {
+      "id": "source0_source_model_footprint",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "source0_visible_mask_footprint",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_visible_mask_footprint\\20261105_145409_891687_vehicle_crossing_ClearNoon_footprint_ORACLE",
+    "wall_s": 35.55104422569275,
+    "case": {
+      "id": "source0_visible_mask_footprint",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01",
+      "oracle": true
+    }
+  },
+  {
+    "case_id": "source0_curriculum_same_controller",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_curriculum_same_controller\\20261105_145502_409174_vehicle_crossing_ClearNoon_reference_MODEL",
+    "wall_s": 35.2883780002594,
+    "case": {
+      "id": "source0_curriculum_same_controller",
+      "weights": "project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "reference",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "source0_curriculum_footprint",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_curriculum_footprint\\20261105_145553_520461_vehicle_crossing_ClearNoon_footprint_MODEL",
+    "wall_s": 36.19377040863037,
+    "case": {
+      "id": "source0_curriculum_footprint",
+      "weights": "project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "source1_source_repeat",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_source_repeat\\20261105_145646_744370_vehicle_crossing_HardRainNoon_reference_MODEL",
+    "wall_s": 24.359619140625,
+    "case": {
+      "id": "source1_source_repeat",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "reference",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "source1_visible_mask_same_controller",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "geometry_estimation",
+      "hazard_decision"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_visible_mask_same_controller\\20261105_145727_404327_vehicle_crossing_HardRainNoon_reference_ORACLE",
+    "wall_s": 23.81109619140625,
+    "case": {
+      "id": "source1_visible_mask_same_controller",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "reference",
+      "map": "Town01",
+      "oracle": true
+    }
+  },
+  {
+    "case_id": "source1_source_model_center_hold",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_source_model_center_hold\\20261105_145808_148165_vehicle_crossing_HardRainNoon_hold_MODEL",
+    "wall_s": 24.117718935012817,
+    "case": {
+      "id": "source1_source_model_center_hold",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "hold",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "source1_visible_mask_center_hold",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "geometry_estimation",
+      "hazard_decision"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_visible_mask_center_hold\\20261105_145849_017849_vehicle_crossing_HardRainNoon_hold_ORACLE",
+    "wall_s": 24.076398134231567,
+    "case": {
+      "id": "source1_visible_mask_center_hold",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "hold",
+      "map": "Town01",
+      "oracle": true
+    }
+  },
+  {
+    "case_id": "source1_source_model_footprint",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_source_model_footprint\\20261105_145929_276771_vehicle_crossing_HardRainNoon_footprint_MODEL",
+    "wall_s": 24.522332906723022,
+    "case": {
+      "id": "source1_source_model_footprint",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "source1_visible_mask_footprint",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_visible_mask_footprint\\20261105_150009_901419_vehicle_crossing_HardRainNoon_footprint_ORACLE",
+    "wall_s": 32.832953214645386,
+    "case": {
+      "id": "source1_visible_mask_footprint",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01",
+      "oracle": true
+    }
+  },
+  {
+    "case_id": "source1_curriculum_same_controller",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "hazard_decision",
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_curriculum_same_controller\\20261105_150059_434048_vehicle_crossing_HardRainNoon_reference_MODEL",
+    "wall_s": 23.9138925075531,
+    "case": {
+      "id": "source1_curriculum_same_controller",
+      "weights": "project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "reference",
+      "map": "Town01"
+    }
+  },
+  {
+    "case_id": "source1_curriculum_footprint",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_curriculum_footprint\\20261105_150139_487587_vehicle_crossing_HardRainNoon_footprint_MODEL",
+    "wall_s": 33.22313976287842,
+    "case": {
+      "id": "source1_curriculum_footprint",
+      "weights": "project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01"
+    }
+  }
+]

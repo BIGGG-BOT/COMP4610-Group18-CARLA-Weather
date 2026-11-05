@@ -1,0 +1,33 @@
+{
+  "suspected_modules": [
+    "hazard_decision"
+  ],
+  "result": "single_supported_module",
+  "evidence": {
+    "hazard_decision": [
+      {
+        "frame": 751,
+        "sim_s": 2.85,
+        "reason": "Risk filter is true but final hazard is cleared"
+      },
+      {
+        "frame": 752,
+        "sim_s": 2.9000000000000004,
+        "reason": "Risk filter is true but final hazard is cleared"
+      },
+      {
+        "frame": 753,
+        "sim_s": 2.95,
+        "reason": "Risk filter is true but final hazard is cleared"
+      },
+      {
+        "frame": 754,
+        "sim_s": 3.0,
+        "reason": "Risk filter is true but final hazard is cleared"
+      }
+    ]
+  },
+  "version": 4,
+  "source_sha256": "e21963b0a5b8810036598b6ebc2f05c2d09a9e745eecb3ec3109aef3da6b301a",
+  "scope": "Simulator-assisted post-run observer diagnosis. Direct command contradictions take precedence; other supported candidates are retained together. Geometry evidence must be risk-relevant. No injection answers read; no globally unique causal claim. Natural coupled cases require substitution reruns."
+}

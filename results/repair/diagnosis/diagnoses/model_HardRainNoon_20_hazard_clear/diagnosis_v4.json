@@ -1,0 +1,55 @@
+{
+  "suspected_modules": [
+    "hazard_decision"
+  ],
+  "result": "single_supported_module",
+  "evidence": {
+    "hazard_decision": [
+      {
+        "frame": 691,
+        "sim_s": 2.7,
+        "reason": "Risk filter is true but final hazard is cleared"
+      },
+      {
+        "frame": 692,
+        "sim_s": 2.75,
+        "reason": "Risk filter is true but final hazard is cleared"
+      },
+      {
+        "frame": 693,
+        "sim_s": 2.8000000000000003,
+        "reason": "Risk filter is true but final hazard is cleared"
+      },
+      {
+        "frame": 694,
+        "sim_s": 2.85,
+        "reason": "Risk filter is true but final hazard is cleared"
+      }
+    ],
+    "perception": [
+      {
+        "frame": 770,
+        "sim_s": 6.65,
+        "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+      },
+      {
+        "frame": 771,
+        "sim_s": 6.7,
+        "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+      },
+      {
+        "frame": 772,
+        "sim_s": 6.75,
+        "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+      },
+      {
+        "frame": 773,
+        "sim_s": 6.800000000000001,
+        "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+      }
+    ]
+  },
+  "version": 4,
+  "source_sha256": "e21963b0a5b8810036598b6ebc2f05c2d09a9e745eecb3ec3109aef3da6b301a",
+  "scope": "Simulator-assisted post-run observer diagnosis. Direct command contradictions take precedence; other supported candidates are retained together. Geometry evidence must be risk-relevant. No injection answers read; no globally unique causal claim. Natural coupled cases require substitution reruns."
+}

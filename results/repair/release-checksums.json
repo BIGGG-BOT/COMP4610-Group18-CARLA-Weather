@@ -1,0 +1,121 @@
+{
+  "assets": [
+    {
+      "file": "repair-assets.zip",
+      "sha256": "60dd15076d518d81579f707f7a31c6cb7f6a59403a034516b6267b028bd49ce1",
+      "bytes": 263444534,
+      "files": 5395,
+      "original_upstream": "Pinned download with prepare_assets.py; not redistributed.",
+      "images": 2000,
+      "final_checkpoint": "c2431c869acc3d077e0e429fec349ac0c615b8f2bf41006f102ecaf4005696b0"
+    },
+    {
+      "file": "repair-training.zip",
+      "sha256": "602be8f4f44baaf033ffc350778b01820c2f9a6943095ea4f6ec9ec34a182c83",
+      "bytes": 62385814,
+      "files": 75,
+      "epochs_completed": 50,
+      "includes": "All saved checkpoints, logs, evaluations, curves, configuration, executed trainer snapshot and independent audit"
+    },
+    {
+      "file": "repair-vehicle-collisions.zip",
+      "sha256": "19aaceea78d09986c16c7d068a6e2e32eda04ef4ea0aed97ad84afedce170f30",
+      "bytes": 3519473,
+      "files": 98,
+      "natural_collision_runs": 8,
+      "rgb_mask_label_samples": 32,
+      "used_for_training": false
+    },
+    {
+      "file": "repair-ablation.zip",
+      "sha256": "3c65694405302a3fa0b4348cd4731757e040e590e45500af0fe16e0891577ceb",
+      "bytes": 124082658,
+      "files": 1890,
+      "videos": 16,
+      "batch": "repair_ablation_20261105",
+      "includes": "All attempts, negative outcomes, RGB, instance masks, labels, logs, module snapshots, blind diagnoses, frozen protocol."
+    },
+    {
+      "file": "repair-development-v1.zip",
+      "sha256": "491af552b0c3d80a84b2ae97733e6d8cdd0b0dca90d32cafadaf5e0696c8cd28",
+      "bytes": 426101317,
+      "files": 6785,
+      "videos": 37,
+      "batch": "repair_development_20261105",
+      "unplayable_interrupted_attempt_videos_retained": 1,
+      "includes": "All attempts, negative outcomes, RGB, instance masks, labels, logs, module snapshots, blind diagnoses, frozen protocol."
+    },
+    {
+      "file": "repair-pedestrian-repair-v2.zip",
+      "sha256": "c61599c89a92e3f8ecc57f909d85cbaee8461074d6eb61aa3f91c00ca234804b",
+      "bytes": 45418314,
+      "files": 712,
+      "videos": 4,
+      "batch": "repair_pedestrian_repair_20261105_v2",
+      "unplayable_interrupted_attempt_videos_retained": 0,
+      "includes": "All attempts, negative outcomes, RGB, instance masks, labels, logs, module snapshots, blind diagnoses, frozen protocol."
+    },
+    {
+      "file": "repair-development-v2.zip",
+      "sha256": "36bc65846b2b525ddd0b187224d6e60e152bd7d8caef4bc5a9f3605ddab6b4bb",
+      "bytes": 440101790,
+      "files": 7091,
+      "videos": 36,
+      "batch": "repair_development_20261105_v2",
+      "unplayable_interrupted_attempt_videos_retained": 0,
+      "includes": "All attempts, negative outcomes, RGB, instance masks, labels, logs, module snapshots, blind diagnoses, frozen protocol."
+    },
+    {
+      "file": "repair-confirmation-invalid-route.zip",
+      "sha256": "7a770e7cf13e75d737e9b37ac852d76392061b193132fc913446ae474c2f36a0",
+      "bytes": 85361,
+      "files": 44,
+      "videos": 0,
+      "batch": "repair_confirmation_20261105_v2",
+      "unplayable_interrupted_attempt_videos_retained": 0,
+      "includes": "All attempts, negative outcomes, RGB, instance masks, labels, logs, module snapshots, blind diagnoses, frozen protocol."
+    },
+    {
+      "file": "repair-confirmation-v3.zip",
+      "sha256": "37a787d2295bcb76ab4529f9dfad6c985836276a2c8be62533ce35c160af48b9",
+      "bytes": 374710310,
+      "files": 6731,
+      "videos": 36,
+      "batch": "repair_confirmation_20261105_v3",
+      "unplayable_interrupted_attempt_videos_retained": 0,
+      "includes": "All attempts, negative outcomes, RGB, instance masks, labels, logs, module snapshots, blind diagnoses, frozen protocol."
+    },
+    {
+      "file": "repair-diagnosis-v3.zip",
+      "sha256": "28044f83bb578eadef95ea870b379cf57f1cccde83124c246024ad5b86093156",
+      "bytes": 202114999,
+      "files": 3199,
+      "videos": 40,
+      "batch": "repair_diagnosis_20261105_v3",
+      "unplayable_interrupted_attempt_videos_retained": 0,
+      "includes": "All attempts, negative outcomes, RGB, instance masks, labels, logs, module snapshots, blind diagnoses, frozen protocol."
+    },
+    {
+      "file": "repair-natural-workflow-v2.zip",
+      "sha256": "afd5af76bfeb44e8900b49b7b2c5b93fe421aa637c6f4477dd878a0cc0686518",
+      "bytes": 124043371,
+      "files": 1879,
+      "videos": 16,
+      "batch": "repair_natural_workflow_20261105_v2",
+      "unplayable_interrupted_attempt_videos_retained": 0,
+      "includes": "All attempts, negative outcomes, RGB, instance masks, labels, logs, module snapshots, blind diagnoses, frozen protocol."
+    },
+    {
+      "file": "repair-pedestrian-oracle-v2.zip",
+      "sha256": "546ad92f83f78bce90dd6a2272257bf1b616096233e85b6a24c01482eceb91c2",
+      "bytes": 39927287,
+      "files": 600,
+      "videos": 4,
+      "batch": "repair_pedestrian_oracle_20261105_v2",
+      "unplayable_interrupted_attempt_videos_retained": 0,
+      "includes": "All attempts, negative outcomes, RGB, instance masks, labels, logs, module snapshots, blind diagnoses, frozen protocol."
+    }
+  ],
+  "baseline_retained": "next-stage-20261105 at 1d42b0c",
+  "local_hashes_verified": true
+}

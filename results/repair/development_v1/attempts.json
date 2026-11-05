@@ -1,0 +1,794 @@
+[
+  {
+    "case_id": "pedestrian_ClearNoon_10",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\pedestrian_ClearNoon_10\\20261105_115650_784835_pedestrian_ClearNoon_footprint_MODEL",
+    "wall_s": 52.25599932670593,
+    "case": {
+      "id": "pedestrian_ClearNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "pedestrian_ClearNoon_15",
+    "status": "error",
+    "error": "AssertionError('Missing or ambiguous summary')",
+    "case": {
+      "id": "pedestrian_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    },
+    "wall_s": 94.68535161018372,
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\pedestrian_ClearNoon_15"
+  },
+  {
+    "case_id": "pedestrian_ClearNoon_15",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\pedestrian_ClearNoon_15\\20261105_120016_798825_pedestrian_ClearNoon_footprint_MODEL",
+    "wall_s": 36.72712445259094,
+    "case": {
+      "id": "pedestrian_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "pedestrian_ClearNoon_20",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\pedestrian_ClearNoon_20\\20261105_120110_488341_pedestrian_ClearNoon_footprint_MODEL",
+    "wall_s": 34.2297785282135,
+    "case": {
+      "id": "pedestrian_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "pedestrian_HardRainNoon_10",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\pedestrian_HardRainNoon_10\\20261105_120200_939898_pedestrian_HardRainNoon_footprint_MODEL",
+    "wall_s": 41.99456429481506,
+    "case": {
+      "id": "pedestrian_HardRainNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "pedestrian_HardRainNoon_15",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\pedestrian_HardRainNoon_15\\20261105_120258_667610_pedestrian_HardRainNoon_footprint_MODEL",
+    "wall_s": 35.87140083312988,
+    "case": {
+      "id": "pedestrian_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "pedestrian_HardRainNoon_20",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\pedestrian_HardRainNoon_20\\20261105_120350_503502_pedestrian_HardRainNoon_footprint_MODEL",
+    "wall_s": 33.37736535072327,
+    "case": {
+      "id": "pedestrian_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "stationary_vehicle_ClearNoon_10",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\stationary_vehicle_ClearNoon_10\\20261105_120440_621850_stationary_vehicle_ClearNoon_footprint_MODEL",
+    "wall_s": 23.510339498519897,
+    "case": {
+      "id": "stationary_vehicle_ClearNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "stationary_vehicle_ClearNoon_15",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\stationary_vehicle_ClearNoon_15\\20261105_120519_758465_stationary_vehicle_ClearNoon_footprint_MODEL",
+    "wall_s": 22.638466596603394,
+    "case": {
+      "id": "stationary_vehicle_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "stationary_vehicle_ClearNoon_20",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\stationary_vehicle_ClearNoon_20\\20261105_120557_883457_stationary_vehicle_ClearNoon_footprint_MODEL",
+    "wall_s": 21.538817644119263,
+    "case": {
+      "id": "stationary_vehicle_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "stationary_vehicle_HardRainNoon_10",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\stationary_vehicle_HardRainNoon_10\\20261105_120635_808315_stationary_vehicle_HardRainNoon_footprint_MODEL",
+    "wall_s": 23.171545028686523,
+    "case": {
+      "id": "stationary_vehicle_HardRainNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "stationary_vehicle_HardRainNoon_15",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\stationary_vehicle_HardRainNoon_15\\20261105_120714_477628_stationary_vehicle_HardRainNoon_footprint_MODEL",
+    "wall_s": 22.50943088531494,
+    "case": {
+      "id": "stationary_vehicle_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "stationary_vehicle_HardRainNoon_20",
+    "status": "safe_stop",
+    "task_success": true,
+    "collision": false,
+    "route_completed": false,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\stationary_vehicle_HardRainNoon_20\\20261105_120752_769565_stationary_vehicle_HardRainNoon_footprint_MODEL",
+    "wall_s": 21.881877183914185,
+    "case": {
+      "id": "stationary_vehicle_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "stationary_vehicle",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "lead_brake_ClearNoon_10",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\lead_brake_ClearNoon_10\\20261105_120830_201261_lead_brake_ClearNoon_footprint_MODEL",
+    "wall_s": 46.725032329559326,
+    "case": {
+      "id": "lead_brake_ClearNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "lead_brake",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "lead_brake_ClearNoon_15",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\lead_brake_ClearNoon_15\\20261105_120933_518288_lead_brake_ClearNoon_footprint_MODEL",
+    "wall_s": 46.88097858428955,
+    "case": {
+      "id": "lead_brake_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "lead_brake",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "lead_brake_ClearNoon_20",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\lead_brake_ClearNoon_20\\20261105_121035_986743_lead_brake_ClearNoon_footprint_MODEL",
+    "wall_s": 48.00561046600342,
+    "case": {
+      "id": "lead_brake_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "lead_brake",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "lead_brake_HardRainNoon_10",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\lead_brake_HardRainNoon_10\\20261105_121140_628927_lead_brake_HardRainNoon_footprint_MODEL",
+    "wall_s": 46.98702836036682,
+    "case": {
+      "id": "lead_brake_HardRainNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "lead_brake",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "lead_brake_HardRainNoon_15",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\lead_brake_HardRainNoon_15\\20261105_121243_662727_lead_brake_HardRainNoon_footprint_MODEL",
+    "wall_s": 47.75025773048401,
+    "case": {
+      "id": "lead_brake_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "lead_brake",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "lead_brake_HardRainNoon_20",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\lead_brake_HardRainNoon_20\\20261105_121346_846114_lead_brake_HardRainNoon_footprint_MODEL",
+    "wall_s": 47.269946336746216,
+    "case": {
+      "id": "lead_brake_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "lead_brake",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "cut_in_ClearNoon_10",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\cut_in_ClearNoon_10\\20261105_121450_180452_cut_in_ClearNoon_footprint_MODEL",
+    "wall_s": 52.08154535293579,
+    "case": {
+      "id": "cut_in_ClearNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "cut_in",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "cut_in_ClearNoon_15",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\cut_in_ClearNoon_15\\20261105_121558_243695_cut_in_ClearNoon_footprint_MODEL",
+    "wall_s": 50.897696018218994,
+    "case": {
+      "id": "cut_in_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "cut_in",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "cut_in_ClearNoon_20",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\cut_in_ClearNoon_20\\20261105_121705_528906_cut_in_ClearNoon_footprint_MODEL",
+    "wall_s": 51.885191440582275,
+    "case": {
+      "id": "cut_in_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "cut_in",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "cut_in_HardRainNoon_10",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\cut_in_HardRainNoon_10\\20261105_121813_179599_cut_in_HardRainNoon_footprint_MODEL",
+    "wall_s": 52.060099840164185,
+    "case": {
+      "id": "cut_in_HardRainNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "cut_in",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "cut_in_HardRainNoon_15",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\cut_in_HardRainNoon_15\\20261105_121921_246211_cut_in_HardRainNoon_footprint_MODEL",
+    "wall_s": 50.50897836685181,
+    "case": {
+      "id": "cut_in_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "cut_in",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "cut_in_HardRainNoon_20",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\cut_in_HardRainNoon_20\\20261105_122027_840388_cut_in_HardRainNoon_footprint_MODEL",
+    "wall_s": 52.60754203796387,
+    "case": {
+      "id": "cut_in_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "cut_in",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "vehicle_crossing_ClearNoon_10",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\vehicle_crossing_ClearNoon_10\\20261105_122136_495812_vehicle_crossing_ClearNoon_footprint_MODEL",
+    "wall_s": 40.37824082374573,
+    "case": {
+      "id": "vehicle_crossing_ClearNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "vehicle_crossing_ClearNoon_15",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\vehicle_crossing_ClearNoon_15\\20261105_122232_687373_vehicle_crossing_ClearNoon_footprint_MODEL",
+    "wall_s": 35.589375734329224,
+    "case": {
+      "id": "vehicle_crossing_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "vehicle_crossing_ClearNoon_20",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\vehicle_crossing_ClearNoon_20\\20261105_122324_568761_vehicle_crossing_ClearNoon_footprint_MODEL",
+    "wall_s": 33.292773723602295,
+    "case": {
+      "id": "vehicle_crossing_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "vehicle_crossing_HardRainNoon_10",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\vehicle_crossing_HardRainNoon_10\\20261105_122416_810345_vehicle_crossing_HardRainNoon_footprint_MODEL",
+    "wall_s": 52.29922437667847,
+    "case": {
+      "id": "vehicle_crossing_HardRainNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "vehicle_crossing_HardRainNoon_15",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\vehicle_crossing_HardRainNoon_15\\20261105_122532_218112_vehicle_crossing_HardRainNoon_footprint_MODEL",
+    "wall_s": 50.92425894737244,
+    "case": {
+      "id": "vehicle_crossing_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "vehicle_crossing_HardRainNoon_20",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\vehicle_crossing_HardRainNoon_20\\20261105_122638_645087_vehicle_crossing_HardRainNoon_footprint_MODEL",
+    "wall_s": 39.502798318862915,
+    "case": {
+      "id": "vehicle_crossing_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18
+    }
+  },
+  {
+    "case_id": "pedestrian_S04_ClearNoon_10",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\pedestrian_S04_ClearNoon_10\\20261105_122736_015525_pedestrian_ClearNoon_footprint_MODEL",
+    "wall_s": 52.85589075088501,
+    "case": {
+      "id": "pedestrian_S04_ClearNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 10,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18,
+      "scenario-id": "S04"
+    }
+  },
+  {
+    "case_id": "pedestrian_S04_ClearNoon_15",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "hazard_decision",
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\pedestrian_S04_ClearNoon_15\\20261105_122846_914311_pedestrian_ClearNoon_footprint_MODEL",
+    "wall_s": 32.31113386154175,
+    "case": {
+      "id": "pedestrian_S04_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18,
+      "scenario-id": "S04"
+    }
+  },
+  {
+    "case_id": "pedestrian_S04_ClearNoon_20",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "geometry_estimation",
+      "hazard_decision",
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\pedestrian_S04_ClearNoon_20\\20261105_122936_655603_pedestrian_ClearNoon_footprint_MODEL",
+    "wall_s": 27.365568161010742,
+    "case": {
+      "id": "pedestrian_S04_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18,
+      "scenario-id": "S04"
+    }
+  },
+  {
+    "case_id": "pedestrian_S04_HardRainNoon_10",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\pedestrian_S04_HardRainNoon_10\\20261105_123021_257827_pedestrian_HardRainNoon_footprint_MODEL",
+    "wall_s": 43.96781897544861,
+    "case": {
+      "id": "pedestrian_S04_HardRainNoon_10",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "HardRainNoon",
+      "speed": 10,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18,
+      "scenario-id": "S04"
+    }
+  },
+  {
+    "case_id": "pedestrian_S04_HardRainNoon_15",
+    "status": "completed",
+    "task_success": true,
+    "collision": false,
+    "route_completed": true,
+    "suspected_modules": [
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\pedestrian_S04_HardRainNoon_15\\20261105_123121_485451_pedestrian_HardRainNoon_footprint_MODEL",
+    "wall_s": 35.38294863700867,
+    "case": {
+      "id": "pedestrian_S04_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18,
+      "scenario-id": "S04"
+    }
+  },
+  {
+    "case_id": "pedestrian_S04_HardRainNoon_20",
+    "status": "collision",
+    "task_success": false,
+    "collision": true,
+    "route_completed": false,
+    "suspected_modules": [
+      "hazard_decision",
+      "perception"
+    ],
+    "run_directory": "D:\\桌面\\4610\\project\\outputs\\repair_development_20261105\\pedestrian_S04_HardRainNoon_20\\20261105_123212_897830_pedestrian_HardRainNoon_footprint_MODEL",
+    "wall_s": 25.24538779258728,
+    "case": {
+      "id": "pedestrian_S04_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "pedestrian",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01",
+      "route-offset": 0,
+      "seed": 18,
+      "scenario-id": "S04"
+    }
+  }
+]

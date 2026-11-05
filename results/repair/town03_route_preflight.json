@@ -1,0 +1,250 @@
+{
+  "map": "Town03",
+  "confirmation_route": {
+    "route_offset": 2,
+    "spawn_index": 58,
+    "road_id": 3,
+    "lane_id": 2,
+    "xy": [
+      -77.98506927490234,
+      -30.23978042602539
+    ],
+    "checks": {
+      "pedestrian": {
+        "ok": true,
+        "initial_lateral_m": -3.196312463534788,
+        "last_lateral_m": 4.735943360026511,
+        "max_lateral_m": 4.735943360026511,
+        "longitudinal_span_m": 0.0007152347514036705,
+        "relative_z_m": [
+          0.4540141075849533,
+          0.4540141075849533
+        ]
+      },
+      "stationary_vehicle": {
+        "ok": true,
+        "initial_lateral_m": -0.0005063756613097325,
+        "last_lateral_m": -0.0005063756613097325,
+        "max_lateral_m": -0.0005063756613097325,
+        "longitudinal_span_m": 0.0,
+        "relative_z_m": [
+          -0.5031090676784515,
+          -0.5031090676784515
+        ]
+      },
+      "lead_brake": {
+        "ok": true,
+        "initial_lateral_m": -0.00013514604555187049,
+        "last_lateral_m": 0.00025929934620805284,
+        "max_lateral_m": 0.00025929934620805284,
+        "longitudinal_span_m": 8.87533621947183,
+        "relative_z_m": [
+          -0.49014779925346375,
+          -0.35345926880836487
+        ]
+      },
+      "cut_in": {
+        "ok": true,
+        "initial_lateral_m": 3.4695443733026545,
+        "last_lateral_m": -0.050526681928960926,
+        "max_lateral_m": 3.4695443733026545,
+        "longitudinal_span_m": 18.9299800983813,
+        "relative_z_m": [
+          -0.5896779000759125,
+          -0.3540104925632477
+        ]
+      },
+      "vehicle_crossing": {
+        "ok": true,
+        "initial_lateral_m": -7.941610218989911,
+        "last_lateral_m": 6.913518716535002,
+        "max_lateral_m": 6.913518716535002,
+        "longitudinal_span_m": 0.020072763482893663,
+        "relative_z_m": [
+          -0.505044013261795,
+          -0.4959769546985626
+        ]
+      }
+    }
+  },
+  "diagnosis_route": {
+    "route_offset": 9,
+    "spawn_index": 170,
+    "road_id": 67,
+    "lane_id": 3,
+    "xy": [
+      22.490116119384766,
+      207.50567626953125
+    ],
+    "checks": {
+      "stationary_vehicle": {
+        "ok": true,
+        "initial_lateral_m": -1.2302630841176665e-05,
+        "last_lateral_m": -1.2302630841176665e-05,
+        "max_lateral_m": -1.2302630841176665e-05,
+        "longitudinal_span_m": 0.0,
+        "relative_z_m": [
+          0.3268105387687683,
+          0.3268105387687683
+        ]
+      }
+    }
+  },
+  "tested": [
+    {
+      "route_offset": 0,
+      "spawn_index": 27,
+      "road_id": 4,
+      "lane_id": 3,
+      "xy": [
+        -74.38717651367188,
+        99.71611022949219
+      ],
+      "checks": {
+        "pedestrian": {
+          "ok": false,
+          "reason": "spawn collision"
+        }
+      }
+    },
+    {
+      "route_offset": 1,
+      "spawn_index": 30,
+      "road_id": 4,
+      "lane_id": -2,
+      "xy": [
+        -88.16754913330078,
+        36.74227523803711
+      ],
+      "checks": {
+        "pedestrian": {
+          "ok": false,
+          "reason": "spawn collision"
+        }
+      }
+    },
+    {
+      "route_offset": 2,
+      "spawn_index": 58,
+      "road_id": 3,
+      "lane_id": 2,
+      "xy": [
+        -77.98506927490234,
+        -30.23978042602539
+      ],
+      "checks": {
+        "pedestrian": {
+          "ok": true,
+          "initial_lateral_m": -3.196312463534788,
+          "last_lateral_m": 4.735943360026511,
+          "max_lateral_m": 4.735943360026511,
+          "longitudinal_span_m": 0.0007152347514036705,
+          "relative_z_m": [
+            0.4540141075849533,
+            0.4540141075849533
+          ]
+        },
+        "stationary_vehicle": {
+          "ok": true,
+          "initial_lateral_m": -0.0005063756613097325,
+          "last_lateral_m": -0.0005063756613097325,
+          "max_lateral_m": -0.0005063756613097325,
+          "longitudinal_span_m": 0.0,
+          "relative_z_m": [
+            -0.5031090676784515,
+            -0.5031090676784515
+          ]
+        },
+        "lead_brake": {
+          "ok": true,
+          "initial_lateral_m": -0.00013514604555187049,
+          "last_lateral_m": 0.00025929934620805284,
+          "max_lateral_m": 0.00025929934620805284,
+          "longitudinal_span_m": 8.87533621947183,
+          "relative_z_m": [
+            -0.49014779925346375,
+            -0.35345926880836487
+          ]
+        },
+        "cut_in": {
+          "ok": true,
+          "initial_lateral_m": 3.4695443733026545,
+          "last_lateral_m": -0.050526681928960926,
+          "max_lateral_m": 3.4695443733026545,
+          "longitudinal_span_m": 18.9299800983813,
+          "relative_z_m": [
+            -0.5896779000759125,
+            -0.3540104925632477
+          ]
+        },
+        "vehicle_crossing": {
+          "ok": true,
+          "initial_lateral_m": -7.941610218989911,
+          "last_lateral_m": 6.913518716535002,
+          "max_lateral_m": 6.913518716535002,
+          "longitudinal_span_m": 0.020072763482893663,
+          "relative_z_m": [
+            -0.505044013261795,
+            -0.4959769546985626
+          ]
+        }
+      }
+    },
+    {
+      "route_offset": 7,
+      "spawn_index": 158,
+      "road_id": 4,
+      "lane_id": 2,
+      "xy": [
+        -77.52698516845703,
+        109.82638549804688
+      ],
+      "checks": {
+        "stationary_vehicle": {
+          "ok": false,
+          "reason": "spawn collision"
+        }
+      }
+    },
+    {
+      "route_offset": 8,
+      "spawn_index": 159,
+      "road_id": 4,
+      "lane_id": 3,
+      "xy": [
+        -74.0270004272461,
+        119.11683654785156
+      ],
+      "checks": {
+        "stationary_vehicle": {
+          "ok": false,
+          "reason": "spawn collision"
+        }
+      }
+    },
+    {
+      "route_offset": 9,
+      "spawn_index": 170,
+      "road_id": 67,
+      "lane_id": 3,
+      "xy": [
+        22.490116119384766,
+        207.50567626953125
+      ],
+      "checks": {
+        "stationary_vehicle": {
+          "ok": true,
+          "initial_lateral_m": -1.2302630841176665e-05,
+          "last_lateral_m": -1.2302630841176665e-05,
+          "max_lateral_m": -1.2302630841176665e-05,
+          "longitudinal_span_m": 0.0,
+          "relative_z_m": [
+            0.3268105387687683,
+            0.3268105387687683
+          ]
+        }
+      }
+    }
+  ],
+  "scope": "Spawn/actor motion preflight only. Ego stationary; no YOLO, no candidate control or driving outcome used for route selection."
+}

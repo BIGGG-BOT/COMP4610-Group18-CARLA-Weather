@@ -1,0 +1,17 @@
+{
+  "design": "2e264e94dbcf890add9e5cd3fae516582d9fd93e03b21e60980308ba8b32ef33",
+  "sources": {
+    "run_repair_batch_v5.py": "c6cbbc3f3dbd7cf1575a9bb70eef2a0ae178f66de4c5ded8184cb92f7800d404",
+    "run_predictive_scenarios.py": "5e6aae5f566e5adf99478b62e8afec42fc0cffd66c0f7573efa50ac9924096e8",
+    "predictive_control.py": "c40a55296e431e12534ee627e48fb397ea5a75c787377e87db49db0dffee77df",
+    "control_modules.py": "5bfc0de20a2cf7b324559219a8bc8b9d6902d142f0b2d2bb155d5dd096998d2e",
+    "diagnose_repaired_v4.py": "e21963b0a5b8810036598b6ebc2f05c2d09a9e745eecb3ec3109aef3da6b301a",
+    "collect_weather_training.py": "cda9460a904fdd1d6dbc41251c5af94c4646f24dc0750b3013d7acd323998f9e",
+    "verify_visible_misses.py": "caced73a67d74d695eb49023181834d57e244c134539dc3072d9b739dd411a0a",
+    "weather_suite_scenarios.json": "d3b6160565bfc76925ac7b076a73659e60396a2d82e201018455205395f4830f"
+  },
+  "weights": {
+    "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt": "c2431c869acc3d077e0e429fec349ac0c615b8f2bf41006f102ecaf4005696b0"
+  },
+  "runner_script": "run_predictive_scenarios.py"
+}

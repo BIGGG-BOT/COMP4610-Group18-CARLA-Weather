@@ -1,0 +1,154 @@
+{
+  "stage": "ablation",
+  "cases": [
+    {
+      "id": "curriculum_reference_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "reference",
+      "map": "Town01"
+    },
+    {
+      "id": "curriculum_reference_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "reference",
+      "map": "Town01"
+    },
+    {
+      "id": "curriculum_reference_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "reference",
+      "map": "Town01"
+    },
+    {
+      "id": "curriculum_reference_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "reference",
+      "map": "Town01"
+    },
+    {
+      "id": "curriculum_footprint_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01"
+    },
+    {
+      "id": "curriculum_footprint_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01"
+    },
+    {
+      "id": "curriculum_footprint_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01"
+    },
+    {
+      "id": "curriculum_footprint_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01"
+    },
+    {
+      "id": "old_mixed_reference_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "reference",
+      "map": "Town01"
+    },
+    {
+      "id": "old_mixed_reference_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "reference",
+      "map": "Town01"
+    },
+    {
+      "id": "old_mixed_reference_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "reference",
+      "map": "Town01"
+    },
+    {
+      "id": "old_mixed_reference_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "reference",
+      "map": "Town01"
+    },
+    {
+      "id": "old_mixed_footprint_ClearNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01"
+    },
+    {
+      "id": "old_mixed_footprint_ClearNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "ClearNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01"
+    },
+    {
+      "id": "old_mixed_footprint_HardRainNoon_15",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 15,
+      "controller": "footprint",
+      "map": "Town01"
+    },
+    {
+      "id": "old_mixed_footprint_HardRainNoon_20",
+      "weights": "D:\\桌面\\4610\\project\\training_runs\\mixed_weather_20261105\\mixed\\weights\\best.pt",
+      "scenario": "vehicle_crossing",
+      "weather": "HardRainNoon",
+      "speed": 20,
+      "controller": "footprint",
+      "map": "Town01"
+    }
+  ],
+  "training_record": "D:\\桌面\\4610\\project\\training_runs\\curriculum_repair_20261105\\experiment.json",
+  "interpretation": "Closed-loop evaluation, not driving-policy training; oracle cases explicitly diagnostic only.",
+  "completion": "Historical 68/70m route completion; stationary vehicle task is sustained safe stop; no 98% claim.",
+  "confirmation_rule": "Run only after development review and freeze. Different map/route; seed alone is not independence.",
+  "failure_policy": "Keep every valid negative outcome. After any change, reserve a fresh independent confirmation design."
+}

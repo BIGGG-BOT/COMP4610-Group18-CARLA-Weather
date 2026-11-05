@@ -1,0 +1,41 @@
+{
+  "batch": "repair_development_20261105",
+  "stage": "development",
+  "planned": 36,
+  "valid": 36,
+  "scorer_sha256": "6978d7233ec73771a4aae64221020c63cdbbe19e89fadbf74b7d35a9bc85e70d",
+  "scoring_protocol": "Exact module plus supporting evidence within held-out injection window; all injected cases retained. Coverage counts single-module outputs; false positives count any module on no-injection controls.",
+  "status_counts": {
+    "completed": 27,
+    "safe_stop": 6,
+    "collision": 3
+  },
+  "task_success": 33,
+  "collision_trials": 3,
+  "conditions": {
+    "best.pt@c2431c869acc/footprint/ClearNoon": {
+      "trials": 18,
+      "completed": 13,
+      "task_success": 16,
+      "collision_trials": 2,
+      "route_completed": 13,
+      "safe_stop": 3,
+      "collision": 2
+    },
+    "best.pt@c2431c869acc/footprint/HardRainNoon": {
+      "trials": 18,
+      "completed": 14,
+      "task_success": 17,
+      "collision_trials": 1,
+      "route_completed": 14,
+      "safe_stop": 3,
+      "collision": 1
+    }
+  },
+  "diagnosis_metrics": {},
+  "diagnosis_case_scoring": [],
+  "interaction_engagement": null,
+  "audited_frames": 18408,
+  "audited_capture_samples": 1854,
+  "scope": "Observed simulator configurations only. Scripted traffic and map-assisted steering. No learned driving policy, real-road or population-safety claim."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "release_file_hashes_verified": 5395,
+  "relocated_train_val_test_counts": {
+    "train": 1360,
+    "val": 340,
+    "test": 100
+  },
+  "training_started": false
+}

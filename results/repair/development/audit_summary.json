@@ -1,0 +1,369 @@
+{
+  "batch": "repair_development_20261105_v2",
+  "stage": "development",
+  "planned": 36,
+  "valid": 36,
+  "scorer_sha256": "6978d7233ec73771a4aae64221020c63cdbbe19e89fadbf74b7d35a9bc85e70d",
+  "scoring_protocol": "Exact module plus supporting evidence within held-out injection window; all injected cases retained. Coverage counts single-module outputs; false positives count any module on no-injection controls.",
+  "status_counts": {
+    "completed": 30,
+    "safe_stop": 6
+  },
+  "task_success": 36,
+  "collision_trials": 0,
+  "conditions": {
+    "best.pt@c2431c869acc/predictive/ClearNoon": {
+      "trials": 18,
+      "completed": 15,
+      "task_success": 18,
+      "collision_trials": 0,
+      "route_completed": 15,
+      "safe_stop": 3
+    },
+    "best.pt@c2431c869acc/predictive/HardRainNoon": {
+      "trials": 18,
+      "completed": 15,
+      "task_success": 18,
+      "collision_trials": 0,
+      "route_completed": 15,
+      "safe_stop": 3
+    }
+  },
+  "diagnosis_metrics": {},
+  "diagnosis_case_scoring": [],
+  "interaction_engagement": {
+    "batch": "repair_development_20261105_v2",
+    "checked": 36,
+    "observed": 36,
+    "checks": [
+      {
+        "case_id": "pedestrian_ClearNoon_10",
+        "family": "pedestrian",
+        "interaction_observed": true,
+        "first_directed_lateral_m": -3.1999972213877896,
+        "maximum_directed_lateral_m": 3.2601700170397736,
+        "trigger_logged": true
+      },
+      {
+        "case_id": "pedestrian_ClearNoon_15",
+        "family": "pedestrian",
+        "interaction_observed": true,
+        "first_directed_lateral_m": -3.1999972213877896,
+        "maximum_directed_lateral_m": 3.2601700170397736,
+        "trigger_logged": true
+      },
+      {
+        "case_id": "pedestrian_ClearNoon_20",
+        "family": "pedestrian",
+        "interaction_observed": true,
+        "first_directed_lateral_m": -3.1999972213877896,
+        "maximum_directed_lateral_m": 3.2601700170397736,
+        "trigger_logged": true
+      },
+      {
+        "case_id": "pedestrian_HardRainNoon_10",
+        "family": "pedestrian",
+        "interaction_observed": true,
+        "first_directed_lateral_m": -3.1999972213877896,
+        "maximum_directed_lateral_m": 3.2601700170397736,
+        "trigger_logged": true
+      },
+      {
+        "case_id": "pedestrian_HardRainNoon_15",
+        "family": "pedestrian",
+        "interaction_observed": true,
+        "first_directed_lateral_m": -3.1999972213877896,
+        "maximum_directed_lateral_m": 3.2601700170397736,
+        "trigger_logged": true
+      },
+      {
+        "case_id": "pedestrian_HardRainNoon_20",
+        "family": "pedestrian",
+        "interaction_observed": true,
+        "first_directed_lateral_m": -3.1999972213877896,
+        "maximum_directed_lateral_m": 3.2601700170397736,
+        "trigger_logged": true
+      },
+      {
+        "case_id": "stationary_vehicle_ClearNoon_10",
+        "family": "stationary_vehicle",
+        "interaction_observed": true,
+        "first_lateral_m": 0.24664661661300347,
+        "minimum_lateral_m": 0.03736054910740805,
+        "maximum_lateral_m": 0.24664661661300347,
+        "target_longitudinal_span_m": 7.105427357601002e-15
+      },
+      {
+        "case_id": "stationary_vehicle_ClearNoon_15",
+        "family": "stationary_vehicle",
+        "interaction_observed": true,
+        "first_lateral_m": 0.24664661661300347,
+        "minimum_lateral_m": 0.03052894857073163,
+        "maximum_lateral_m": 0.24664661661300347,
+        "target_longitudinal_span_m": 7.105427357601002e-15
+      },
+      {
+        "case_id": "stationary_vehicle_ClearNoon_20",
+        "family": "stationary_vehicle",
+        "interaction_observed": true,
+        "first_lateral_m": 0.24664661661300347,
+        "minimum_lateral_m": 0.03143481638635848,
+        "maximum_lateral_m": 0.24664661661300347,
+        "target_longitudinal_span_m": 7.105427357601002e-15
+      },
+      {
+        "case_id": "stationary_vehicle_HardRainNoon_10",
+        "family": "stationary_vehicle",
+        "interaction_observed": true,
+        "first_lateral_m": 0.24664661661300347,
+        "minimum_lateral_m": 0.029721978317800435,
+        "maximum_lateral_m": 0.24664661661300347,
+        "target_longitudinal_span_m": 7.105427357601002e-15
+      },
+      {
+        "case_id": "stationary_vehicle_HardRainNoon_15",
+        "family": "stationary_vehicle",
+        "interaction_observed": true,
+        "first_lateral_m": 0.24664661661300347,
+        "minimum_lateral_m": 0.024252744745813182,
+        "maximum_lateral_m": 0.24664661661300347,
+        "target_longitudinal_span_m": 7.105427357601002e-15
+      },
+      {
+        "case_id": "stationary_vehicle_HardRainNoon_20",
+        "family": "stationary_vehicle",
+        "interaction_observed": true,
+        "first_lateral_m": 0.24664661661300347,
+        "minimum_lateral_m": 0.01759975636788358,
+        "maximum_lateral_m": 0.24664661661300347,
+        "target_longitudinal_span_m": 7.105427357601002e-15
+      },
+      {
+        "case_id": "lead_brake_ClearNoon_10",
+        "family": "lead_brake",
+        "interaction_observed": true,
+        "first_lateral_m": 0.24664463011104676,
+        "minimum_lateral_m": -0.022542454792418454,
+        "maximum_lateral_m": 0.24665414160715837,
+        "target_longitudinal_span_m": 70.52335688353953,
+        "trigger_s": 5.25,
+        "brake_plateau_span_m": 3.0524393395126026e-05
+      },
+      {
+        "case_id": "lead_brake_ClearNoon_15",
+        "family": "lead_brake",
+        "interaction_observed": true,
+        "first_lateral_m": 0.24664463011104676,
+        "minimum_lateral_m": -0.021867155622110168,
+        "maximum_lateral_m": 0.24665414160715837,
+        "target_longitudinal_span_m": 68.02384525136847,
+        "trigger_s": 4.25,
+        "brake_plateau_span_m": 3.0524393395126026e-05
+      },
+      {
+        "case_id": "lead_brake_ClearNoon_20",
+        "family": "lead_brake",
+        "interaction_observed": true,
+        "first_lateral_m": 0.24664463011104676,
+        "minimum_lateral_m": -0.025913781987647155,
+        "maximum_lateral_m": 0.24665414160715837,
+        "target_longitudinal_span_m": 70.62334772316517,
+        "trigger_s": 6.550000000000001,
+        "brake_plateau_span_m": 0.0
+      },
+      {
+        "case_id": "lead_brake_HardRainNoon_10",
+        "family": "lead_brake",
+        "interaction_observed": true,
+        "first_lateral_m": 0.24664463011104676,
+        "minimum_lateral_m": -0.02168814344284442,
+        "maximum_lateral_m": 0.24665414160715837,
+        "target_longitudinal_span_m": 68.32378725948978,
+        "trigger_s": 4.45,
+        "brake_plateau_span_m": 6.8189009994057415e-09
+      },
+      {
+        "case_id": "lead_brake_HardRainNoon_15",
+        "family": "lead_brake",
+        "interaction_observed": true,
+        "first_lateral_m": 0.24664463011104676,
+        "minimum_lateral_m": -0.02247925470882217,
+        "maximum_lateral_m": 0.24665414160715837,
+        "target_longitudinal_span_m": 69.72352170562013,
+        "trigger_s": 5.45,
+        "brake_plateau_span_m": 3.051757449412662e-05
+      },
+      {
+        "case_id": "lead_brake_HardRainNoon_20",
+        "family": "lead_brake",
+        "interaction_observed": true,
+        "first_lateral_m": 0.24664463011104676,
+        "minimum_lateral_m": -0.02222367600603503,
+        "maximum_lateral_m": 0.24665414160715837,
+        "target_longitudinal_span_m": 69.6235308728134,
+        "trigger_s": 3.0500000000000003,
+        "brake_plateau_span_m": 3.0517574487021193e-05
+      },
+      {
+        "case_id": "cut_in_ClearNoon_10",
+        "family": "cut_in",
+        "interaction_observed": true,
+        "first_lateral_m": 3.746652551438367,
+        "minimum_lateral_m": -0.07265148505119567,
+        "maximum_lateral_m": 3.7466571571704934,
+        "target_longitudinal_span_m": 76.80089529390122
+      },
+      {
+        "case_id": "cut_in_ClearNoon_15",
+        "family": "cut_in",
+        "interaction_observed": true,
+        "first_lateral_m": 3.746652551438367,
+        "minimum_lateral_m": -0.4982266428165816,
+        "maximum_lateral_m": 3.7466571571704934,
+        "target_longitudinal_span_m": 76.15000231601232
+      },
+      {
+        "case_id": "cut_in_ClearNoon_20",
+        "family": "cut_in",
+        "interaction_observed": true,
+        "first_lateral_m": 3.746652551438367,
+        "minimum_lateral_m": -0.26919467739824965,
+        "maximum_lateral_m": 3.7466571571704934,
+        "target_longitudinal_span_m": 78.08225734450544
+      },
+      {
+        "case_id": "cut_in_HardRainNoon_10",
+        "family": "cut_in",
+        "interaction_observed": true,
+        "first_lateral_m": 3.746652551438367,
+        "minimum_lateral_m": -0.07361309337653932,
+        "maximum_lateral_m": 3.7466571571704934,
+        "target_longitudinal_span_m": 77.19496526242902
+      },
+      {
+        "case_id": "cut_in_HardRainNoon_15",
+        "family": "cut_in",
+        "interaction_observed": true,
+        "first_lateral_m": 3.746652551438367,
+        "minimum_lateral_m": -0.497936280401023,
+        "maximum_lateral_m": 3.7466571571704934,
+        "target_longitudinal_span_m": 77.3026792967147
+      },
+      {
+        "case_id": "cut_in_HardRainNoon_20",
+        "family": "cut_in",
+        "interaction_observed": true,
+        "first_lateral_m": 3.746652551438367,
+        "minimum_lateral_m": -0.2709247857324688,
+        "maximum_lateral_m": 3.7466571571704934,
+        "target_longitudinal_span_m": 72.94061701277998
+      },
+      {
+        "case_id": "vehicle_crossing_ClearNoon_10",
+        "family": "vehicle_crossing",
+        "interaction_observed": true,
+        "first_lateral_m": -7.753002909576315,
+        "minimum_lateral_m": -7.979590606924756,
+        "maximum_lateral_m": 4.232442959777633,
+        "target_longitudinal_span_m": 0.005422929682175948
+      },
+      {
+        "case_id": "vehicle_crossing_ClearNoon_15",
+        "family": "vehicle_crossing",
+        "interaction_observed": true,
+        "first_lateral_m": -7.753002909576315,
+        "minimum_lateral_m": -7.980500897239647,
+        "maximum_lateral_m": 4.232899367225799,
+        "target_longitudinal_span_m": 0.005422929682175948
+      },
+      {
+        "case_id": "vehicle_crossing_ClearNoon_20",
+        "family": "vehicle_crossing",
+        "interaction_observed": true,
+        "first_lateral_m": -7.753002909576315,
+        "minimum_lateral_m": -7.980026390237741,
+        "maximum_lateral_m": 4.238135991727698,
+        "target_longitudinal_span_m": 0.005422929682175948
+      },
+      {
+        "case_id": "vehicle_crossing_HardRainNoon_10",
+        "family": "vehicle_crossing",
+        "interaction_observed": true,
+        "first_lateral_m": -7.753002909576315,
+        "minimum_lateral_m": -7.979590606924756,
+        "maximum_lateral_m": 4.232865950400851,
+        "target_longitudinal_span_m": 0.005422929682175948
+      },
+      {
+        "case_id": "vehicle_crossing_HardRainNoon_15",
+        "family": "vehicle_crossing",
+        "interaction_observed": true,
+        "first_lateral_m": -7.753002909576315,
+        "minimum_lateral_m": -7.980500897239647,
+        "maximum_lateral_m": 4.232377324293873,
+        "target_longitudinal_span_m": 0.005422929682175948
+      },
+      {
+        "case_id": "vehicle_crossing_HardRainNoon_20",
+        "family": "vehicle_crossing",
+        "interaction_observed": true,
+        "first_lateral_m": -7.753002909576315,
+        "minimum_lateral_m": -7.980026390237741,
+        "maximum_lateral_m": 4.237615709612461,
+        "target_longitudinal_span_m": 0.005422929682175948
+      },
+      {
+        "case_id": "pedestrian_S04_ClearNoon_10",
+        "family": "pedestrian",
+        "interaction_observed": true,
+        "first_directed_lateral_m": -3.1999972213877896,
+        "maximum_directed_lateral_m": 3.2601700170397736,
+        "trigger_logged": true
+      },
+      {
+        "case_id": "pedestrian_S04_ClearNoon_15",
+        "family": "pedestrian",
+        "interaction_observed": true,
+        "first_directed_lateral_m": -3.1999972213877896,
+        "maximum_directed_lateral_m": 3.2601700170397736,
+        "trigger_logged": true
+      },
+      {
+        "case_id": "pedestrian_S04_ClearNoon_20",
+        "family": "pedestrian",
+        "interaction_observed": true,
+        "first_directed_lateral_m": -3.1999972213877896,
+        "maximum_directed_lateral_m": 3.2601700170397736,
+        "trigger_logged": true
+      },
+      {
+        "case_id": "pedestrian_S04_HardRainNoon_10",
+        "family": "pedestrian",
+        "interaction_observed": true,
+        "first_directed_lateral_m": -3.1999972213877896,
+        "maximum_directed_lateral_m": 3.2601700170397736,
+        "trigger_logged": true
+      },
+      {
+        "case_id": "pedestrian_S04_HardRainNoon_15",
+        "family": "pedestrian",
+        "interaction_observed": true,
+        "first_directed_lateral_m": -3.1999972213877896,
+        "maximum_directed_lateral_m": 3.2601700170397736,
+        "trigger_logged": true
+      },
+      {
+        "case_id": "pedestrian_S04_HardRainNoon_20",
+        "family": "pedestrian",
+        "interaction_observed": true,
+        "first_directed_lateral_m": -3.1999972213877896,
+        "maximum_directed_lateral_m": 3.2601700170397736,
+        "trigger_logged": true
+      }
+    ],
+    "scope": "Independent actor-state observations validate scenario engagement; never controller inputs."
+  },
+  "audited_frames": 19526,
+  "audited_capture_samples": 1967,
+  "scope": "Observed simulator configurations only. Scripted traffic and map-assisted steering. No learned driving policy, real-road or population-safety claim."
+}

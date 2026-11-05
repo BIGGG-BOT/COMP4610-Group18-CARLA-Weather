@@ -1,0 +1,33 @@
+{
+  "suspected_modules": [
+    "control_execution"
+  ],
+  "result": "single_supported_module",
+  "evidence": {
+    "control_execution": [
+      {
+        "frame": 834,
+        "sim_s": 2.85,
+        "reason": "Requested braking is not applied"
+      },
+      {
+        "frame": 835,
+        "sim_s": 2.9000000000000004,
+        "reason": "Requested braking is not applied"
+      },
+      {
+        "frame": 836,
+        "sim_s": 2.95,
+        "reason": "Requested braking is not applied"
+      },
+      {
+        "frame": 837,
+        "sim_s": 3.0,
+        "reason": "Requested braking is not applied"
+      }
+    ]
+  },
+  "version": 4,
+  "source_sha256": "e21963b0a5b8810036598b6ebc2f05c2d09a9e745eecb3ec3109aef3da6b301a",
+  "scope": "Simulator-assisted post-run observer diagnosis. Direct command contradictions take precedence; other supported candidates are retained together. Geometry evidence must be risk-relevant. No injection answers read; no globally unique causal claim. Natural coupled cases require substitution reruns."
+}

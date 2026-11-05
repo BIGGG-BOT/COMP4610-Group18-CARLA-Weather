@@ -1,5 +1,9 @@
 # 数据集说明
 
+修复版在下述 Town02 历史数据之外新增 800 张图。Town01 的 60 组提供 600 张训练图，10 组提供 100 张验证图。Town03 的 10 组提供 100 张选模后评价用的确认图。每组五个视角分别在晴天和雨天采样，组内样本一并划分。最终训练与验证合计 1,360 张与 340 张。新增图保留 RGB、可见框标签和实例元数据，原始实例掩码在采集时未保存。[数据审核](results/repair/training_audit.json)
+
+`repair-vehicle-collisions.zip` 单列 8 次自然车车碰撞的 32 张 RGB、同帧掩码与标签。这些是训练冻结后的分析样本。下载入口和哈希见[修复版 Release](https://github.com/BIGGG-BOT/COMP4610-Group18-CARLA-Weather/releases/tag/repair-20261105)与[资源清单](results/repair/release-checksums.json)。
+
 ## 构成
 
 - CARLA 0.9.15，Town02

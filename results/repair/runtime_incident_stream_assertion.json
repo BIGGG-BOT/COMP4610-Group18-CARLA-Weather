@@ -1,0 +1,14 @@
+{
+  "incident": "CARLA native streaming session assertion",
+  "expression": "session == _session.load()",
+  "source_header": "MultiStreamState.h:100 (compiled source path shown by CARLA)",
+  "observed_owned_server_launcher_pid": 3592,
+  "observed_owned_shipping_pid": 37000,
+  "affected_case": "pedestrian_ClearNoon_15",
+  "valid_cases_before_incident": 1,
+  "classification": "Simulator runtime error, not a driving collision or training failure",
+  "evidence": "User screenshot plus live process MainWindowTitle=Microsoft Visual C++ Runtime Library; trial did not save a summary",
+  "root_cause": "Not established; observed stream-session invariant failure during server reuse between trials",
+  "recovery": "Stopped only owned server PID tree and affected runner; dispatcher recorded error attempt. Restarted dispatcher with --chunk-size 1 to use a fresh server for each remaining trial. Existing results and partial evidence retained.",
+  "protocol": "Detector, controller, scenario, fixed simulation timestep and scoring unchanged; lifecycle-only change recorded explicitly"
+}

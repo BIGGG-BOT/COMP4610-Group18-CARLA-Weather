@@ -1,0 +1,37 @@
+{
+  "batch": "repair_pedestrian_oracle_20261105_v2",
+  "stage": "pedestrian_oracle",
+  "planned": 4,
+  "valid": 4,
+  "scorer_sha256": "6978d7233ec73771a4aae64221020c63cdbbe19e89fadbf74b7d35a9bc85e70d",
+  "scoring_protocol": "Exact module plus supporting evidence within held-out injection window; all injected cases retained. Coverage counts single-module outputs; false positives count any module on no-injection controls.",
+  "status_counts": {
+    "completed": 3,
+    "collision": 1
+  },
+  "task_success": 3,
+  "collision_trials": 1,
+  "conditions": {
+    "best.pt@c2431c869acc/footprint/ClearNoon": {
+      "trials": 2,
+      "completed": 1,
+      "task_success": 1,
+      "collision_trials": 1,
+      "route_completed": 1,
+      "collision": 1
+    },
+    "best.pt@c2431c869acc/predictive/ClearNoon": {
+      "trials": 2,
+      "completed": 2,
+      "task_success": 2,
+      "collision_trials": 0,
+      "route_completed": 2
+    }
+  },
+  "diagnosis_metrics": {},
+  "diagnosis_case_scoring": [],
+  "interaction_engagement": null,
+  "audited_frames": 1519,
+  "audited_capture_samples": 153,
+  "scope": "Observed simulator configurations only. Scripted traffic and map-assisted steering. No learned driving policy, real-road or population-safety claim."
+}

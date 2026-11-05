@@ -1,5 +1,7 @@
 # 模型来源
 
+修复版使用单份晴雨通用 `curriculum_best.pt`。从下述固定初始权重出发，冻结前 10 层并完成 50 轮检测训练。确认图在选模后评价。发布权重 SHA-256 为 `c2431c869acc3d077e0e429fec349ac0c615b8f2bf41006f102ecaf4005696b0`。[训练记录](results/repair/training_experiment.json)
+
 - 初始权重：`yolo_carla_best.pt`
 - 发布者：Jkdxbns
 - Hugging Face：https://huggingface.co/jkdxbns/autonomous-driving-carla

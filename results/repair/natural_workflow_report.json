@@ -1,0 +1,261 @@
+{
+  "sources": [
+    {
+      "source": {
+        "source_case": "old_mixed_reference_ClearNoon_15",
+        "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_ablation_20261105\\old_mixed_reference_ClearNoon_15\\20261105_115219_909105_vehicle_crossing_ClearNoon_reference_MODEL",
+        "diagnosis": {
+          "suspected_modules": [
+            "hazard_decision",
+            "perception"
+          ],
+          "result": "multiple_or_uncertain",
+          "evidence": {
+            "hazard_decision": [
+              {
+                "frame": 15647,
+                "sim_s": 6.6000000000000005,
+                "reason": "Perception matches visible target, geometry has no large lateral error, predicted footprints overlap, but no hazard"
+              },
+              {
+                "frame": 15648,
+                "sim_s": 6.65,
+                "reason": "Perception matches visible target, geometry has no large lateral error, predicted footprints overlap, but no hazard"
+              },
+              {
+                "frame": 15649,
+                "sim_s": 6.7,
+                "reason": "Perception matches visible target, geometry has no large lateral error, predicted footprints overlap, but no hazard"
+              },
+              {
+                "frame": 15650,
+                "sim_s": 6.75,
+                "reason": "Perception matches visible target, geometry has no large lateral error, predicted footprints overlap, but no hazard"
+              }
+            ],
+            "perception": [
+              {
+                "frame": 15664,
+                "sim_s": 7.45,
+                "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+              },
+              {
+                "frame": 15665,
+                "sim_s": 7.5,
+                "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+              },
+              {
+                "frame": 15666,
+                "sim_s": 7.550000000000001,
+                "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+              },
+              {
+                "frame": 15667,
+                "sim_s": 7.6000000000000005,
+                "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+              }
+            ]
+          },
+          "version": 4,
+          "source_sha256": "e21963b0a5b8810036598b6ebc2f05c2d09a9e745eecb3ec3109aef3da6b301a",
+          "scope": "Simulator-assisted post-run observer diagnosis. Direct command contradictions take precedence; other supported candidates are retained together. Geometry evidence must be risk-relevant. No injection answers read; no globally unique causal claim. Natural coupled cases require substitution reruns."
+        },
+        "intervention_selection": "Perception candidate -> visible-box substitution; hazard candidate -> footprint policy; both kept separate from the real-model repair."
+      },
+      "variants": {
+        "source_repeat": {
+          "status": "collision",
+          "collision": true,
+          "task_success": false,
+          "suspected_modules": [
+            "hazard_decision",
+            "perception"
+          ],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_source_repeat\\20261105_145012_210917_vehicle_crossing_ClearNoon_reference_MODEL"
+        },
+        "visible_mask_same_controller": {
+          "status": "completed",
+          "collision": false,
+          "task_success": true,
+          "suspected_modules": [],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_visible_mask_same_controller\\20261105_145055_094608_vehicle_crossing_ClearNoon_reference_ORACLE"
+        },
+        "source_model_center_hold": {
+          "status": "collision",
+          "collision": true,
+          "task_success": false,
+          "suspected_modules": [
+            "hazard_decision",
+            "perception"
+          ],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_source_model_center_hold\\20261105_145145_924347_vehicle_crossing_ClearNoon_hold_MODEL"
+        },
+        "visible_mask_center_hold": {
+          "status": "completed",
+          "collision": false,
+          "task_success": true,
+          "suspected_modules": [],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_visible_mask_center_hold\\20261105_145227_593578_vehicle_crossing_ClearNoon_hold_ORACLE"
+        },
+        "source_model_footprint": {
+          "status": "completed",
+          "collision": false,
+          "task_success": true,
+          "suspected_modules": [],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_source_model_footprint\\20261105_145318_874701_vehicle_crossing_ClearNoon_footprint_MODEL"
+        },
+        "visible_mask_footprint": {
+          "status": "completed",
+          "collision": false,
+          "task_success": true,
+          "suspected_modules": [],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_visible_mask_footprint\\20261105_145409_891687_vehicle_crossing_ClearNoon_footprint_ORACLE"
+        },
+        "curriculum_same_controller": {
+          "status": "completed",
+          "collision": false,
+          "task_success": true,
+          "suspected_modules": [],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_curriculum_same_controller\\20261105_145502_409174_vehicle_crossing_ClearNoon_reference_MODEL"
+        },
+        "curriculum_footprint": {
+          "status": "completed",
+          "collision": false,
+          "task_success": true,
+          "suspected_modules": [],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source0_curriculum_footprint\\20261105_145553_520461_vehicle_crossing_ClearNoon_footprint_MODEL"
+        }
+      },
+      "natural_collision_reproduced": true,
+      "perception_substitution_alone_prevented_collision": true,
+      "real_model_repair_task_success": true,
+      "automatically_resolved_local_findings": [
+        "Replacing only perception output prevented this reproduced collision and completed the task."
+      ],
+      "interpretation": "Only the changed interface is replaced in each comparison. Oracle success is evidence of local perception contribution, not proof that the learned detector is fixed. Ordinary-model task success is checked separately."
+    },
+    {
+      "source": {
+        "source_case": "old_mixed_reference_HardRainNoon_20",
+        "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_ablation_20261105\\old_mixed_reference_HardRainNoon_20\\20261105_115357_699764_vehicle_crossing_HardRainNoon_reference_MODEL",
+        "diagnosis": {
+          "suspected_modules": [
+            "perception"
+          ],
+          "result": "single_supported_module",
+          "evidence": {
+            "perception": [
+              {
+                "frame": 2171,
+                "sim_s": 5.050000000000001,
+                "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+              },
+              {
+                "frame": 2172,
+                "sim_s": 5.1000000000000005,
+                "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+              },
+              {
+                "frame": 2173,
+                "sim_s": 5.15,
+                "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+              },
+              {
+                "frame": 2174,
+                "sim_s": 5.2,
+                "reason": "Visible target lacks a matching predicted box during predicted overlap or near collision"
+              }
+            ]
+          },
+          "version": 4,
+          "source_sha256": "e21963b0a5b8810036598b6ebc2f05c2d09a9e745eecb3ec3109aef3da6b301a",
+          "scope": "Simulator-assisted post-run observer diagnosis. Direct command contradictions take precedence; other supported candidates are retained together. Geometry evidence must be risk-relevant. No injection answers read; no globally unique causal claim. Natural coupled cases require substitution reruns."
+        },
+        "intervention_selection": "Perception candidate -> visible-box substitution; hazard candidate -> footprint policy; both kept separate from the real-model repair."
+      },
+      "variants": {
+        "source_repeat": {
+          "status": "collision",
+          "collision": true,
+          "task_success": false,
+          "suspected_modules": [
+            "perception"
+          ],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_source_repeat\\20261105_145646_744370_vehicle_crossing_HardRainNoon_reference_MODEL"
+        },
+        "visible_mask_same_controller": {
+          "status": "collision",
+          "collision": true,
+          "task_success": false,
+          "suspected_modules": [
+            "geometry_estimation",
+            "hazard_decision"
+          ],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_visible_mask_same_controller\\20261105_145727_404327_vehicle_crossing_HardRainNoon_reference_ORACLE"
+        },
+        "source_model_center_hold": {
+          "status": "collision",
+          "collision": true,
+          "task_success": false,
+          "suspected_modules": [
+            "perception"
+          ],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_source_model_center_hold\\20261105_145808_148165_vehicle_crossing_HardRainNoon_hold_MODEL"
+        },
+        "visible_mask_center_hold": {
+          "status": "collision",
+          "collision": true,
+          "task_success": false,
+          "suspected_modules": [
+            "geometry_estimation",
+            "hazard_decision"
+          ],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_visible_mask_center_hold\\20261105_145849_017849_vehicle_crossing_HardRainNoon_hold_ORACLE"
+        },
+        "source_model_footprint": {
+          "status": "collision",
+          "collision": true,
+          "task_success": false,
+          "suspected_modules": [
+            "perception"
+          ],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_source_model_footprint\\20261105_145929_276771_vehicle_crossing_HardRainNoon_footprint_MODEL"
+        },
+        "visible_mask_footprint": {
+          "status": "completed",
+          "collision": false,
+          "task_success": true,
+          "suspected_modules": [],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_visible_mask_footprint\\20261105_150009_901419_vehicle_crossing_HardRainNoon_footprint_ORACLE"
+        },
+        "curriculum_same_controller": {
+          "status": "collision",
+          "collision": true,
+          "task_success": false,
+          "suspected_modules": [
+            "hazard_decision",
+            "perception"
+          ],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_curriculum_same_controller\\20261105_150059_434048_vehicle_crossing_HardRainNoon_reference_MODEL"
+        },
+        "curriculum_footprint": {
+          "status": "completed",
+          "collision": false,
+          "task_success": true,
+          "suspected_modules": [],
+          "run": "D:\\\u684c\u9762\\4610\\project\\outputs\\repair_natural_workflow_20261105_v2\\source1_curriculum_footprint\\20261105_150139_487587_vehicle_crossing_HardRainNoon_footprint_MODEL"
+        }
+      },
+      "natural_collision_reproduced": true,
+      "perception_substitution_alone_prevented_collision": false,
+      "real_model_repair_task_success": true,
+      "automatically_resolved_local_findings": [
+        "Perception replacement alone did not prevent collision; a perception-only diagnosis is incomplete for this configuration.",
+        "With identical visible boxes and identical 0.75s holding, the footprint hazard rule prevented collision; this isolates a hazard-policy contribution.",
+        "With identical footprint control, the real curriculum detector prevented a collision of the old detector; detector change contributes locally."
+      ],
+      "interpretation": "Only the changed interface is replaced in each comparison. Oracle success is evidence of local perception contribution, not proof that the learned detector is fixed. Ordinary-model task success is checked separately."
+    }
+  ],
+  "scope": "Finite simulator evidence, observer-assisted post-run diagnosis. Candidate attribution and local causal contribution, not universal unique root-cause identification."
+}

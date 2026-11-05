@@ -10,3 +10,6 @@ jobs:
           python-version: '3.10'
       - run: python -m compileall -q src
       - run: python -m unittest discover -s src -p test_diagnosis.py -v
+      - run: python -m unittest discover -s src -p test_repaired_diagnosis.py -v
+      - run: python -m unittest discover -s src -p test_control_modules.py -v
+      - run: python -m unittest discover -s src -p test_predictive_control.py -v

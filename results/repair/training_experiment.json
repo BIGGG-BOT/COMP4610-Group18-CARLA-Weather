@@ -1,0 +1,149 @@
+{
+  "status": "complete",
+  "config": {
+    "epochs": 50,
+    "patience": 0,
+    "imgsz": 640,
+    "batch": 8,
+    "workers": 0,
+    "device": 0,
+    "cache": false,
+    "amp": true,
+    "seed": 18,
+    "deterministic": true,
+    "optimizer": "AdamW",
+    "lr0": 0.0005,
+    "lrf": 0.1,
+    "warmup_epochs": 3,
+    "weight_decay": 0.0005,
+    "cos_lr": true,
+    "mosaic": 0.2,
+    "close_mosaic": 10,
+    "scale": 0.2,
+    "translate": 0.05,
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.2,
+    "hsv_v": 0.1,
+    "mixup": 0.0,
+    "copy_paste": 0.0,
+    "freeze": 10,
+    "save": true,
+    "save_period": 10,
+    "plots": true,
+    "verbose": false
+  },
+  "base_replay_train": 760,
+  "new_counts": {
+    "train": 600,
+    "val": 100,
+    "test": 100
+  },
+  "total_counts": {
+    "train": 1360,
+    "val": 340,
+    "test": 100
+  },
+  "weights_source_sha256": "308f1508b149b63e3b48adfabd36fc60a6b9ad30df4c5fdc21135f1188552f96",
+  "selection": "default fitness on combined validation, never Town03 test",
+  "reason": "Side/near/cropped positives plus old replay; freeze first10 layers to preserve pretrained features.",
+  "test_results": [
+    {
+      "test_set": "clear",
+      "precision": 0.8050963068531198,
+      "recall": 0.5368073657483099,
+      "mAP50": 0.6258436900234241,
+      "mAP50_95": 0.37443721177626044,
+      "per_class": [
+        {
+          "class_id": 0,
+          "name": "vehicle",
+          "precision": 0.8680569511201687,
+          "recall": 0.6150627615062761,
+          "AP50": 0.7120350675316396,
+          "AP50_95": 0.4632371898024017
+        },
+        {
+          "class_id": 1,
+          "name": "pedestrian",
+          "precision": 0.7421356625860709,
+          "recall": 0.45855196999034353,
+          "AP50": 0.5396523125152087,
+          "AP50_95": 0.2856372337501192
+        }
+      ],
+      "speed_ms_per_image": {
+        "preprocess": 0.13382434844970703,
+        "inference": 2.5345945358276367,
+        "loss": 0.0,
+        "postprocess": 0.7782888412475586
+      }
+    },
+    {
+      "test_set": "rain",
+      "precision": 0.8445966661390849,
+      "recall": 0.529657731465573,
+      "mAP50": 0.6183758978618782,
+      "mAP50_95": 0.36791008492864175,
+      "per_class": [
+        {
+          "class_id": 0,
+          "name": "vehicle",
+          "precision": 0.8516576808927924,
+          "recall": 0.6966320247760099,
+          "AP50": 0.7308469064401529,
+          "AP50_95": 0.4826710514597953
+        },
+        {
+          "class_id": 1,
+          "name": "pedestrian",
+          "precision": 0.8375356513853776,
+          "recall": 0.36268343815513626,
+          "AP50": 0.5059048892836034,
+          "AP50_95": 0.25314911839748805
+        }
+      ],
+      "speed_ms_per_image": {
+        "preprocess": 0.1994490623474121,
+        "inference": 1.5500521659851074,
+        "loss": 0.0,
+        "postprocess": 0.7809591293334961
+      }
+    },
+    {
+      "test_set": "Town03_confirmation",
+      "precision": 0.9736240799870806,
+      "recall": 0.6728687096483505,
+      "mAP50": 0.7487183615847036,
+      "mAP50_95": 0.5259556817573258,
+      "per_class": [
+        {
+          "class_id": 0,
+          "name": "vehicle",
+          "precision": 0.9472481599741611,
+          "recall": 0.48823529411764705,
+          "AP50": 0.5499564202374878,
+          "AP50_95": 0.43614795739178797
+        },
+        {
+          "class_id": 1,
+          "name": "pedestrian",
+          "precision": 1.0,
+          "recall": 0.8575021251790541,
+          "AP50": 0.9474803029319194,
+          "AP50_95": 0.6157634061228636
+        }
+      ],
+      "speed_ms_per_image": {
+        "preprocess": 0.19239425659179688,
+        "inference": 1.5727019309997559,
+        "loss": 0.019996166229248047,
+        "postprocess": 0.6176400184631348
+      }
+    }
+  ],
+  "epochs_completed": 50,
+  "best": "D:\\\u684c\u9762\\4610\\project\\training_runs\\curriculum_repair_20261105\\curriculum\\weights\\best.pt",
+  "best_sha256": "c2431c869acc3d077e0e429fec349ac0c615b8f2bf41006f102ecaf4005696b0",
+  "elapsed_s": 1466.9849724769592
+}
