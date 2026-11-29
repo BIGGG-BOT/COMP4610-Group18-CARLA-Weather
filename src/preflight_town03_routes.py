@@ -22,14 +22,14 @@ def routes(road):
         if len(points)==36:yield index,spawn,first
 
 
-def validate(world,spawn,waypoint,stationary_only=False):
+def validate(world,spawn,waypoint,stationary_only=False,families=None):
     origin=waypoint.transform.location;forward=waypoint.transform.get_forward_vector();right=waypoint.transform.get_right_vector()
     library=world.get_blueprint_library();result={}
     ego=world.try_spawn_actor(library.find('vehicle.tesla.model3'),spawn)
     if ego is None:return {'ego':{'ok':False,'reason':'spawn collision'}}
     ego.apply_control(carla.VehicleControl(brake=1.))
     try:
-        for family in (['stationary_vehicle'] if stationary_only else ['pedestrian','stationary_vehicle','lead_brake','cut_in','vehicle_crossing']):
+        for family in (families if families is not None else ['stationary_vehicle'] if stationary_only else ['pedestrian','stationary_vehicle','lead_brake','cut_in','vehicle_crossing']):
             ped=family=='pedestrian';cross=family=='vehicle_crossing';cut=family=='cut_in';lead=family=='lead_brake'
             lat=-3.2 if ped else -8. if cross else 3.5 if cut else 0.
             longitudinal=24. if cut or lead else 34.
